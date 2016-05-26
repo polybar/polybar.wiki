@@ -1,5 +1,3 @@
-## Configuration
-
 The configuration syntax is very much **WIP**. If you have any feedback or suggestions, please
 [create an issue ticket](https://github.com/jaagr/lemonbuddy/issues).
 
