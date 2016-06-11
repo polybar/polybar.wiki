@@ -9,3 +9,5 @@ $ ./patch_dsl.sh $XDG_CONFIG_HOME/lemonbuddy/config
 If the patch was successful you should have a patched config at `$XDG_CONFIG_HOME/lemonbuddy/config.patched`.
 
 You can replace the old one with it.
+
+Also note that the `.sh` extension has been dropped from `lemonbuddy_wrapper`.
