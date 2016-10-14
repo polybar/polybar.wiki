@@ -1,0 +1,74 @@
+This module shows information about the battery.
+
+### Basic settings
+  ~~~ ini
+  [module/battery]
+  type = internal/battery
+
+  ; This is useful in case the battery never reports 100% charge
+  full-at = 99
+
+  ; Use the following command to list batteries and adapters:
+  ; $ ls -1 /sys/class/power_supply/
+  battery = BAT0
+  adapter = ADP1
+
+  ; Seconds between reading battery capacity.
+  ; If set to 0, polling will be disabled.
+  ;poll-interval = 3
+  ~~~
+
+### Additional formatting
+  ~~~ ini
+  ; Available tags:
+  ;   <label-charging> (default)
+  ;   <bar-capaity>
+  ;   <ramp-capacity>
+  ;   <animation-charging>
+  format-charging = <animation-charging> <label-charging>
+
+  ; Available tags:
+  ;   <label-discharging> (default)
+  ;   <bar-capaity>
+  ;   <ramp-capacity>
+  format-discharging = <ramp-capacity> <label-discharging>
+
+  ; Available tags:
+  ;   <label-full> (default)
+  ;   <bar-capaity>
+  ;   <ramp-capacity>
+  ;format-full = <ramp-capacity> <label-full>
+
+  ; Available tokens:
+  ;   %percentage% (default)
+  label-charging = Charging %percentage%
+
+  ; Available tokens:
+  ;   %percentage% (default)
+  label-discharging = Discharging %percentage%
+
+  ; Available tokens:
+  ;   %percentage% (default)
+  label-full = Fully charged
+
+  ; Only applies if <ramp-capacity> is used
+  ramp-capacity-0 = 
+  ramp-capacity-1 = 
+  ramp-capacity-2 = 
+  ramp-capacity-3 = 
+  ramp-capacity-4 = 
+
+  ; Only applies if <bar-capacity> is used
+  bar-capacity-width = 10
+
+  ; Only applies if <animation-charging> is used
+  animation-charging-0 = 
+  animation-charging-1 = 
+  animation-charging-2 = 
+  animation-charging-3 = 
+  animation-charging-4 = 
+  ; Framerate in milliseconds
+  animation-charging-framerate = 750
+  ~~~
+
+
