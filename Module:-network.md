@@ -1,0 +1,98 @@
+This module shows information about the specified network interface.
+
+**NOTE:** If you use both a wired and a wireless network, just add 2 module definitions.
+ For example:
+
+> ~~~ ini
+> [module/wired-network]
+> type = internal/network
+> interface = eth1
+>
+> [module/wireless-network]
+> type = internal/network
+> interface = wlan1
+> ~~~
+
+### Basic settings
+  ~~~ ini
+  [module/network]
+  type = internal/network
+  interface = wlan1
+
+  ; Seconds to sleep between updates
+  ; Default: 1
+  interval = 3.0
+
+  ; Test connectivity every Nth update
+  ; A value of 0 disables the feature
+  ; Recommended minimum value: round(10 / interval)
+  ;   - which would test the connection approx. every 10th sec.
+  ; Default: 0
+  ;ping-interval = 3
+
+  ; Minimum output width of upload/download rate
+  ; Default: 3
+  udspeed-minwidth = 5
+  ~~~
+
+### Additional formatting
+  ~~~ ini
+  ; Available tags:
+  ;   <label-connected> (default)
+  ;   <ramp-signal>
+  format-connected = <ramp-signal> <label-connected>
+
+  ; Available tags:
+  ;   <label-disconnected> (default)
+  format-disconnected = <label-disconnected>
+
+  ; Available tags:
+  ;   <label-connected> (default)
+  ;   <label-packetloss>
+  ;   <animation-packetloss>
+  format-packetloss = <animation-packetloss> <label-connected>
+
+  ; Available tokens:
+  ;   %ifname%    [wireless+wired]
+  ;   %local_ip%  [wireless+wired]
+  ;   %essid%     [wireless]
+  ;   %signal%    [wireless]
+  ;   %upspeed%   [wireless+wired]
+  ;   %downspeed% [wireless+wired]
+  ;   %linkspeed% [wired]
+  ; Default: %ifname% %local_ip%
+  label-connected = %essid% %downspeed%
+  label-connected-foreground = #eefafafa
+
+  ; Available tokens:
+  ;   %ifname%    [wireless+wired]
+  ; Default: (none)
+  label-disconnected = not connected
+  label-disconnected-foreground = #66ffffff
+
+  ; Available tokens:
+  ;   %ifname%    [wireless+wired]
+  ;   %local_ip%  [wireless+wired]
+  ;   %essid%     [wireless]
+  ;   %signal%    [wireless]
+  ;   %linkspeed% [wired]
+  ; Default: (none)
+  ;label-packetloss = %essid%
+  ;label-packetloss-foreground = #eefafafa
+
+  ; Only applies if <ramp-signal> is used
+  ramp-signal-0 = 😱
+  ramp-signal-1 = 😠
+  ramp-signal-2 = 😒
+  ramp-signal-3 = 😊
+  ramp-signal-4 = 😃
+  ramp-signal-5 = 😈
+
+  ; Only applies if <animation-packetloss> is used
+  animation-packetloss-0 = ⚠
+  animation-packetloss-0-foreground = #ffa64c
+  animation-packetloss-1 = 📶
+  animation-packetloss-1-foreground = #000000
+  ; Framerate in milliseconds
+  animation-packetloss-framerate = 500
+  ~~~
