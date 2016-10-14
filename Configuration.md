@@ -1,11 +1,11 @@
 ### Application settings
-  ~~~ ini                                                                                                                       
-  [settings]                                                                                                                    
-  ; Limit the amount of update events within a set timeframe:                                                                   
-  ; - "Allow <throttle-limit> updates within <throttle-ms> of time"                                                             
-  ; Default values:                                                                                                             
-  throttle-limit = 3                                                                                                            
-  throttle-ms = 60                                                                                                              
+  ~~~ ini
+  [settings]
+  ; Limit the amount of update events within a set timeframe:
+  ; - "Allow <throttle-limit> updates within <throttle-ms> of time"
+  ; Default values:
+  throttle-limit = 3
+  throttle-ms = 60
   ~~~ 
 
 ### Bar settings
