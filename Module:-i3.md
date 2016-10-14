@@ -1,0 +1,80 @@
+This module shows information about i3 workspaces.
+
+Note that this module requires the project to be built with i3 support. For more information, see [the dependency section](#dependencies).
+
+### Basic settings
+  ~~~ ini
+  [module/i3]
+  type = internal/i3
+
+  ; Only show workspaces defined on the same output as the bar
+  ;
+  ; Useful if you want to show monitor specific workspaces
+  ; in different bars
+  ;
+  ; Default: false
+  pin-workspaces = true
+
+  ; Limit the amount of chars to output for each workspace name
+  ; Default: 0
+  wsname-maxlen = 2
+
+  ; Sort the workspaces by index instead of the default
+  ; sorting that groups the workspaces by output
+  ; Default: false
+  index-sort = true
+  ~~~
+
+### Additional formatting
+  ~~~ ini
+  ; ws-icon-[0-9]+ = label;icon
+  ws-icon-0 = 1;♚
+  ws-icon-1 = 2;♛
+  ws-icon-2 = 3;♜
+  ws-icon-3 = 4;♝
+  ws-icon-4 = 5;♞
+  ws-icon-default = ♟
+
+  ; Available tags:
+  ;   <label-state> (default) - gets replaced with <label-(focused|unfocused|visible|urgent)>
+  ;format = <label-state>
+
+  ; Available tokens:
+  ;   %name%
+  ;   %icon%
+  ;   %index%
+  ;   %output%
+  ; Default: %icon%  %name%
+  label-focused = %index%
+  label-focused-foreground = #ffffff
+  label-focused-background = #3f3f3f
+  label-focused-underline = #fba922
+  label-focused-padding = 4
+
+  ; Available tokens:
+  ;   %name%
+  ;   %icon%
+  ;   %index%
+  ; Default: %icon%  %name%
+  label-unfocused = %index%
+  label-unfocused-padding = 4
+
+  ; Available tokens:
+  ;   %name%
+  ;   %icon%
+  ;   %index%
+  ; Default: %icon%  %name%
+  label-visible = %index%
+  label-visible-underline = #555555
+  label-visible-padding = 4
+
+  ; Available tokens:
+  ;   %name%
+  ;   %icon%
+  ;   %index%
+  ; Default: %icon%  %name%
+  label-urgent = %index%
+  label-urgent-foreground = #000000
+  label-urgent-background = #bd2c40
+  label-urgent-padding = 4
+  ~~~
