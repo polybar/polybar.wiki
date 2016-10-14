@@ -1,7 +1,5 @@
 This module shows information about the current monitor backlight setting.
 
-## Module configuration
-
 ### Basic settings
   ~~~ ini
   [module/backlight]
