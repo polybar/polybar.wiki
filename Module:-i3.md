@@ -1,6 +1,6 @@
 This module shows information about i3 workspaces.
 
-Note that this module requires the project to be built with i3 support. For more information, see [the dependency section](#dependencies).
+Note that this module requires the project to be built with i3 support.
 
 ### Basic settings
   ~~~ ini
