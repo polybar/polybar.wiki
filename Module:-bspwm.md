@@ -1,0 +1,79 @@
+This module shows information about bspwm workspaces.
+
+### Basic settings
+To override the default path to the bspwm socket file, define the environment variable `BSPWM_SOCKET`.
+
+  ~~~ ini
+  [module/bspwm]
+  type = internal/bspwm
+  ~~~
+
+### Additional formatting
+  ~~~ ini
+  ; ws-icon-[0-9]+ = label;icon
+  ws-icon-0 = code;♚
+  ws-icon-1 = office;♛
+  ws-icon-2 = graphics;♜
+  ws-icon-3 = mail;♝
+  ws-icon-4 = web;♞
+  ws-icon-default = ♟
+
+  ; Available tags:
+  ;   <label-state> (default) - gets replaced with <label-(active|urgent|occupied|empty)>
+  ;   <label-mode> - gets replaced with <label-(monocle|tiled|fullscreen|floating|locked|sticky|private)>
+  format = <label-state> <label-mode>
+
+  ; If any values for label-dimmed-N area defined, the workspace/mode colors will get overridden
+  ; with those values if the monitor is out of focus
+  label-dimmed-foreground = #555
+  label-dimmed-underline = ${bar/top.background}
+
+  ; Available tokens:
+  ;   %name%
+  ;   %icon%
+  ;   %index%
+  ; Default: %icon%  %name%
+  label-active = %icon%
+  label-active-foreground = #ffffff
+  label-active-background = #3f3f3f
+  label-active-underline = #fba922
+
+  ; Available tokens:
+  ;   %name%
+  ;   %icon%
+  ;   %index%
+  ; Default: %icon%  %name%
+  label-occupied = %icon%
+  label-occupied-underline = #555555
+
+  ; Available tokens:
+  ;   %name%
+  ;   %icon%
+  ;   %index%
+  ; Default: %icon%  %name%
+  label-urgent = %icon%
+  label-urgent-foreground = #000000
+  label-urgent-background = #bd2c40
+  label-urgent-underline = #9b0a20
+
+  ; Available tokens:
+  ;   %name%
+  ;   %icon%
+  ;   %index%
+  ; Default: %icon%  %name%
+  label-empty = %icon%
+  label-empty-foreground = #55
+
+  ; Available tokens:
+  ;   None
+  ;label-monocle = 
+  ;label-tiled = 
+  ;label-fullscreen = 
+  ;label-floating = 
+  ;label-locked = 
+  ;label-locked-foreground = #bd2c40
+  ;label-sticky = 
+  ;label-sticky-foreground = #fba922
+  ;label-private = 
+  ;label-private-foreground = #bd2c40
+  ~~~
