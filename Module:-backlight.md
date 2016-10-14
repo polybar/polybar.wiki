@@ -16,7 +16,7 @@ This module shows information about the current monitor backlight setting.
   ;   <label> (default)
   ;   <ramp>
   ;   <bar>
-  ;format = <label> <ramp>
+  format = <label>
 
   ; Available tokens:
   ;   %percentage% (default)
