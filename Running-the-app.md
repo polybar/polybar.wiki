@@ -1,28 +1,3 @@
-## Running
-
-Before customizing the bar, make sure everything works as expected by trying
-out one of the example configurations installed with the application.
-The following code will get you started:
-
-  ~~~ sh
-  # Create the config root directory
-  $ mkdir -p ${XDG_CONFIG_HOME:-$HOME/.config}/lemonbuddy
-  $ cd ${XDG_CONFIG_HOME:-$HOME/.config}/lemonbuddy
-
-  # Copy sample config for the running wm (uses a wm agnostic config as fallback)
-  $ __wm=$(pgrep -l -x "(bspwm|i3)"); __prefix=$(which lemonbuddy)
-  $ cp "${__prefix%%/bin*}/share/examples/lemonbuddy/config${__wm:+.${__wm##* }}" config
-
-  # Launch the bar
-  # (where "example" is the name of the bar as defined by [bar/NAME] in the config)
-  $ lemonbuddy example
-  ~~~
-
-> **NOTE:** In case the bar output looks odd, it's probably because you're
-> missing he fonts defined in the config. Update the config or install the
-> missing fonts.
-
-
 ## Launching the bar in your wm's bootstrap routine
 
 Create an executable file containing the startup logic, for example `$HOME/.config/lemonbuddy/launch.sh`:
