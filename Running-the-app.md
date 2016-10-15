@@ -13,6 +13,8 @@ Usage: lemonbuddy bar_name [OPTION...]
   -s, --stdout            Output data to stdout instead of drawing the X window
 ~~~
 
+**NOTE**: It's recommended to only use the `--reload` flag while setting up the bar.
+
 ## Launching the bar in your wm's bootstrap routine
 
 Create an executable file containing the startup logic, for example `$HOME/.config/lemonbuddy/launch.sh`:
