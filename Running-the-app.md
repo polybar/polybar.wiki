@@ -1,3 +1,18 @@
+~~~
+Usage: lemonbuddy bar_name [OPTION...]
+
+  -h, --help              Show help options
+  -v, --version           Print version information
+  -l, --log=LEVEL         Set the logging verbosity (default: WARNING)
+                          LEVEL is one of: warning, info, trace
+  -q, --quiet             Be quiet (will override -l)
+  -c, --config=FILE       Path to the configuration file
+  -r, --reload            Reload when the configuration has been modified
+  -d, --dump=PARAM        Show value of PARAM in section [bar_name]
+  -w, --print-wmname      Print the generated WM_NAME
+  -s, --stdout            Output data to stdout instead of drawing the X window
+~~~
+
 ## Launching the bar in your wm's bootstrap routine
 
 Create an executable file containing the startup logic, for example `$HOME/.config/lemonbuddy/launch.sh`:
