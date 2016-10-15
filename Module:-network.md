@@ -26,7 +26,8 @@ This module shows information about the specified network interface.
   ; Test connectivity every Nth update
   ; A value of 0 disables the feature
   ; Recommended minimum value: round(10 / interval)
-  ;   - which would test the connection approx. every 10th sec.
+  ;   - which would test the connection approx. every
+  ;     10th sec using the default interval of 1.
   ; Default: 0
   ;ping-interval = 3
 
