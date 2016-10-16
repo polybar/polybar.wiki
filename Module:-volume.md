@@ -1,19 +1,28 @@
-This module shows information about the current volume.
+This module shows volume and mute state for ALSA mixers.
+
+Note that this module requires the project to be built with ALSA support.
 
 ### Basic settings
   ~~~ ini
   [module/volume]
   type = internal/volume
-  ;master-mixer = Master
 
+  ; Name of the master mixer
+  ; Default: Master
+  master-mixer = Master
+
+  ; Optionally define speaker and headphone mixers
   ; Use the following command to list available mixer controls:
   ; $ amixer scontrols | sed -nr "s/.*'([[:alnum:]]+)'.*/\1/p"
+  ; Default: none
   speaker-mixer = Speaker
+  ; Default: none
   headphone-mixer = Headphone
 
   ; NOTE: This is required if headphone_mixer is defined
   ; Use the following command to list available device controls
   ; $ amixer controls | sed -r "/CARD/\!d; s/.*=([0-9]+).*name='([^']+)'.*/printf '%3.0f: %s\n' '\1' '\2'/e" | sort
+  ; Default: none
   headphone-id = 9
   ~~~
 
