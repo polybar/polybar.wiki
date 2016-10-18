@@ -10,12 +10,11 @@ This module executes the defined script and displays its output.
   ; Command to be executed (using "/usr/bin/env sh -c [command]")
   exec = checkforupdates
 
-  ; Should we keep listening for output from the command?
+  ; Will the script output continous content?
   ; Default: false
-  ;tail = true
+  tail = true
 
   ; Seconds to sleep between updates
-  ; Will be ignored if `tail = true`
   ; Default: 1
   interval = 90
 
