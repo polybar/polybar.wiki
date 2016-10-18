@@ -61,3 +61,4 @@ This module executes the defined script and displays its output.
   exec = xtitle -s
   tail = true
   maxlen = 40
+  ~~~
