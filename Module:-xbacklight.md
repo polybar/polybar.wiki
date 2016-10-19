@@ -1,4 +1,4 @@
-:grey_exclamation: **This module will replace the old backlight module**
+:small_blue_diamond: **This module will replace the old backlight module** :small_blue_diamond:
 
 ---
 
