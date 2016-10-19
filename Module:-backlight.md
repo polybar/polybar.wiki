@@ -1,3 +1,7 @@
+:exclamation: **This module is deprecated in favor of the new xbacklight module**
+
+---
+
 This module shows information about the current monitor backlight setting.
 
 ### Basic settings
