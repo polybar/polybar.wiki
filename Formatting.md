@@ -1,3 +1,7 @@
+Make sure you read the [Configuration wiki page](https://github.com/jaagr/lemonbuddy/wiki/Configuration).
+
+## Formats
+
 Most modules define a `format-NAME` field, which lets you configure the output format of the module.
 
 For example, the mpd module defines the following formats that will be used depending on connection state:w
@@ -29,6 +33,7 @@ format-NAME-offset  = N
 ~~~
 _TODO: Improve section_
 
+## Format tags
 ### Label
 _TODO: Improve section_
 ~~~dosini
