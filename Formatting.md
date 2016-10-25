@@ -1,0 +1,93 @@
+Most modules define a `format-NAME` field, which lets you configure the output format of the module.
+
+For example, the mpd module defines the following formats that will be used depending on connection state:w
+
+~~~dosini
+[module/mpd]
+format-online = ...
+format-offline = ...
+~~~
+
+All formats can be configured using the following parameters:
+~~~dosini
+format-NAME = ...
+
+; By only specifying alpha value, it will be
+; applied to the bar's default foreground/background color
+format-NAME-foreground = #aa[rrggbb]
+format-NAME-background = #aa[rrggbb]
+format-NAME-underline  = #aa[rrggbb]
+format-NAME-overline   = #aa[rrggbb]
+
+; Number of whitespaces
+format-NAME-padding = N
+format-NAME-margin  = N
+format-NAME-spacing = N
+
+; Displace the format block horizontally by +/-N pixels
+format-NAME-offset  = N
+~~~
+_TODO: Improve section_
+
+### Label
+_TODO: Improve section_
+~~~dosini
+label-NAME = foobar
+;label-NAME-foreground = #aarrggbb
+;label-NAME-background = #aarrggbb
+;label-NAME-overline = #aarrggbb
+;label-NAME-underline = #aarrggbb
+;label-NAME-font = N
+;label-NAME-padding = N
+;label-NAME-margin = N
+;label-NAME-maxlen = N
+;label-NAME-ellipsis = true|false
+~~~
+
+### Icon
+`<icon>` contains the same properties as `<label>`.
+
+### Progressbar
+_TODO: Improve section_
+~~~dosini
+bar-NAME-format = %fill%%indicator%%empty%
+bar-NAME-width = 10
+
+bar-NAME-gradient = true
+bar-NAME-foreground-0 = #00ff00
+bar-NAME-foreground-1 = #ff9900
+bar-NAME-foreground-2 = #ff0000
+
+; The fill, indicator and empty icon can be configured like any <icon>
+bar-NAME-fill = x
+bar-NAME-indicator = x
+bar-NAME-empty = x
+~~~
+
+### Ramp
+_TODO: Improve section_
+~~~dosini
+ramp-NAME-0 = 🔈
+ramp-NAME-1 = 🔉
+ramp-NAME-2 = 🔊
+~~~
+
+Ramp entries are based on labels which means that you can define all properties that are available for a `<label>`, for example:
+~~~dosini
+ramp-NAME-0-foreground = #00f
+ramp-NAME-1-background = #f90
+~~~
+
+To avoid repetition it's possible to define default values for each entry on the `<ramp>` itself.
+The following would set the background/foreground color for all entries with a custom foreground color for `ramp-NAME-0`.
+~~~dosini
+ramp-NAME-background = #fff
+ramp-NAME-foreground = #000
+ramp-NAME-0 = A
+ramp-NAME-0-foreground = #f00
+ramp-NAME-1 = B
+ramp-NAME-2 = C
+~~~
+
+### Animation
+_TODO: Improve section_
