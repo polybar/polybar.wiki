@@ -11,6 +11,7 @@ To override the default path to the bspwm socket file, define the environment va
 ### Additional formatting
   ~~~ ini
   ; ws-icon-[0-9]+ = label;icon
+  ; Note that the label needs to correspond with the bspwm workspace name
   ws-icon-0 = code;♚
   ws-icon-1 = office;♛
   ws-icon-2 = graphics;♜
