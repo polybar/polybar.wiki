@@ -1,5 +1,7 @@
 This module shows information about bspwm workspaces.
 
+Note that the module only will display workspaces for the same monitor as the bar.
+
 ### Basic settings
 To override the default path to the bspwm socket file, define the environment variable `BSPWM_SOCKET`.
 
