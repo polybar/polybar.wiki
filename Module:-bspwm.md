@@ -65,6 +65,9 @@ To override the default path to the bspwm socket file, define the environment va
   label-empty = %icon%
   label-empty-foreground = #55
 
+  ; The following labels will be used to indicate the layout/mode
+  ; for the focused workspace. Requires <label-mode>
+  ;
   ; Available tokens:
   ;   None
   ;label-monocle = 
