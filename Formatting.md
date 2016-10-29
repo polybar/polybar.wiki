@@ -33,7 +33,7 @@ format-NAME-offset  = N
 ~~~
 _TODO: Improve section_
 
-## Format tags
+## Content types
 ### Label
 _TODO: Improve section_
 ~~~dosini
@@ -96,3 +96,35 @@ ramp-NAME-2 = C
 
 ### Animation
 _TODO: Improve section_
+
+## Format tags
+
+The bar has support for lemonbar tags. 
+
+_TODO: Extend section_
+
+### Foreground color `%{F}`
+~~~
+%{F#f00} red text %{F-} default text
+~~~
+
+### Background color `%{B}`
+~~~
+%{B#f00 F#000} black text on red background %{B- F-}
+~~~
+
+### Under-/overline color `%{U}`
+~~~
+%{U#ff9900 +u +o} orange lines %{U#0000ff} blue lines %{U-} default line color
+~~~
+
+### Offset `%{O}`
+~~~
+%{O10} pushed 10 pixels to the right %{O-5} 5 pixels to the left
+~~~
+
+### Action `%{A}`
+Actions handlers are defined using the following syntax: `%{A<button-index><colon><command><colon>}<inner-text>%{A}`
+~~~
+%{A1:command:} clickable text %{A}
+~~~
