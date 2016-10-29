@@ -1,0 +1,30 @@
+Make sure you read the [Configuration wiki page](https://github.com/jaagr/lemonbuddy/wiki/Configuration) on how to define the list of fonts to use.
+
+## Fonts
+
+If you don't explicitilly set the font-index for a tag, the bar will iterate the font list and pick the first one that is able to draw the character. [Read more on the wiki page about Formatting](https://github.com/jaagr/lemonbuddy/wiki/Formatting) about what tags that allow you to define a specific font index.
+
+**NOTE**: The `-font` property is a 1-based index of available fonts (which means that 1 is the first font).
+
+~~~dosini
+[bar/example]
+....
+font-0 = Tamsyn:pixelsize=12
+font-1 = Roboto:size=11:weight=bold
+font-2 = -*-gohufont-medium-*-*-*-11-*-*-*-*-*-*-*
+...
+
+[module/example]
+...
+label-active = %token%
+
+; This tells the bar to use Tamsyn when rendering the label
+label-active-font = 1
+
+; Using raw formatting tags, you can mix fonts.
+; %{T3} tells the bar to use gohufont and %{T-} tells it to go back to auto-mode.
+label-inactive = %{T3}Inactive%{T-} %time%
+...
+~~~
+
+When using icon fonts, you normally won't have to specify a font index because the other fonts probably doesn't contain the icon glyph. But in case the icon doesn't show up or the result looks odd, you should manually specify the font to be used.
