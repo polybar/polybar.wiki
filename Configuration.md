@@ -82,7 +82,9 @@ The following configuration defines a bar named `mybar`.
   ; Default: 2
   module-margin-right = 3
 
-  ; Fonts are defined using: <FontName>;<Offset>
+  ; Fonts are defined using <FontName>;<Offset>
+  ; Font names can be specified using a fontconfig matching rule or a XLFD string.
+  ; The offset value sets the fonts vertical offset (negative values will move the text up).
   font-0 = NotoSans-Regular:size=8;0
   font-1 = MaterialIcons:size=10;0
   font-2 = Termsynu:size=8;-1
