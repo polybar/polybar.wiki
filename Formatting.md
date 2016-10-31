@@ -43,10 +43,10 @@ label-NAME = foobar
 ;label-NAME-overline = #aarrggbb
 ;label-NAME-underline = #aarrggbb
 ;label-NAME-font = N
-;label-NAME-padding = N
-;label-NAME-margin = N
-;label-NAME-maxlen = N
-;label-NAME-ellipsis = true|
+
+; Apply left and right padding to the label contents
+; Default: 0
+label-NAME-padding = N
 
 ; Truncate text if it exceeds given limit. 
 ; Default: 0
