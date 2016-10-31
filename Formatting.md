@@ -46,7 +46,15 @@ label-NAME = foobar
 ;label-NAME-padding = N
 ;label-NAME-margin = N
 ;label-NAME-maxlen = N
-;label-NAME-ellipsis = true|false
+;label-NAME-ellipsis = true|
+
+; Truncate text if it exceeds given limit. 
+; Default: 0
+label-NAME-maxlen = 30
+
+; Optionally append ... to the truncated string.
+; Default: true
+label-NAME-ellipsis = false
 ~~~
 
 ### Icon
