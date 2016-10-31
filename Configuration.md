@@ -109,11 +109,33 @@ The following configuration defines a bar named `mybar`.
 
   ; Position of the tray container
   ; If undefined, tray support will be disabled
+  ; NOTE: A center aligned tray will cover center aligned modules.
   ;
   ; Available positions:
   ;   left
+  ;   center
   ;   right
   tray-position = right
+
+  ; If true, the bar will not shift its
+  ; contents when the tray changes
+  tray-detached = false
+
+  ; Tray icon max size
+  tray-maxsize = 16
+
+  ; Background color for the tray container
+  tray-background = #dd423885
+
+  ; Offset tray position
+  tray-offset-x = 0
+  tray-offset-y = 0
+
+  ; Pad the sides of each tray icon 
+  tray-padding = 4
+
+  ; Scale factor for tray clients
+  tray-scale = 1.0
 
   ; Restack the bar window and put it above the
   ; selected window manager's root
