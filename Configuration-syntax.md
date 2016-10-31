@@ -10,14 +10,17 @@ The configuration syntax is based on the `ini` file format.
   int = 10
   float = 10.0
 
+  ; You can reference a value in another section, using:
+  key = ${name-of-section.key}
+
+  ; Values in the same section can be referenced using:
+  key = ${self.key}
+
   ; Values for a defined bar can be referenced using:
   key = ${bar/top.foreground}
 
   ; Values for the current bar can be referenced using:
   key = ${BAR.foreground}
-
-  ; Other values can be referenced using:
-  key = ${section.key}
 
  ; Environment variables can be referenced using:
   key = ${env:MY_VAR}
