@@ -1,6 +1,5 @@
 The configuration syntax is based on the `ini` file format.
 
-## Basic
   ~~~ ini
   [section/name]
   str = My string
