@@ -1,5 +1,6 @@
 The configuration syntax is based on the `ini` file format.
 
+## Basic
   ~~~ ini
   [section/name]
   str = My string
@@ -10,6 +11,15 @@ The configuration syntax is based on the `ini` file format.
   int = 10
   float = 10.0
 
+  ; Lists sare defined using a 0-based index
+  mylist-0 = value
+  mylist-1 = value
+  mylist-2 = value
+
+~~~
+
+## Referencing other values
+~~~dosini
   ; You can reference a value in another section, using:
   key = ${name-of-section.key}
 
