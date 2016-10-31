@@ -1,16 +1,4 @@
-### Application settings
-  ~~~ ini
-  [settings]
-  ; Limit the amount of update events within a set timeframe:
-  ; - "Allow <throttle-limit> updates within <throttle-ms> of time"
-  ; Default values:
-  throttle-limit = 3
-  throttle-ms = 60
-  ~~~ 
-
 ### Bar settings
-
-The following configuration defines a bar named `mybar`.
 
   ~~~ ini
   [bar/mybar]
@@ -149,3 +137,19 @@ The following configuration defines a bar named `mybar`.
   ; Default: none
   wm-restack = bspwm
   ~~~
+
+### Application settings
+  ~~~ ini
+  [settings]
+  ; The throttle settings lets the eventloop swallow up til X events
+  ; if they happen within Y millisecond after first event was received.
+  ; This is done to prevent flood of update event.
+  ;
+  ; For example if 5 modules emit an update event at the same time, we really
+  ; just care about the last one. But if we wait too long for events to swallow
+  ; bar would appear sluggish so we continue if timeout expires or limit is reached.
+  ;
+  ; Default values:
+  throttle-ms = 10
+  throttle-limit = 5
+  ~~~ 
