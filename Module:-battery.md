@@ -15,7 +15,8 @@ This module shows information about the battery.
 
   ; Seconds between reading battery capacity.
   ; If set to 0, polling will be disabled.
-  ;poll-interval = 3
+  ; Default: 5
+  poll-interval = 5
   ~~~
 
 ### Additional formatting
