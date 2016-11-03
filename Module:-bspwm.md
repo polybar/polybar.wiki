@@ -1,13 +1,15 @@
 This module shows information about bspwm workspaces.
 
-Note that the module only will display workspaces for the same monitor as the bar.
-
 ### Basic settings
 To override the default path to the bspwm socket file, define the environment variable `BSPWM_SOCKET`.
 
   ~~~ ini
   [module/bspwm]
   type = internal/bspwm
+
+  ; Only show workspaces defined on the same output as the bar
+  ; Default: true
+  pin-workspaces = true
   ~~~
 
 ### Additional formatting
@@ -22,9 +24,16 @@ To override the default path to the bspwm socket file, define the environment va
   ws-icon-default = ♟
 
   ; Available tags:
-  ;   <label-state> (default) - gets replaced with <label-(active|urgent|occupied|empty)>
+  ;   <label-monitor>
+  ;   <label-state> - gets replaced with <label-(active|urgent|occupied|empty)>
   ;   <label-mode> - gets replaced with <label-(monocle|tiled|fullscreen|floating|locked|sticky|private)>
+  ; Default: <label-state>
   format = <label-state> <label-mode>
+
+  ; Available tokens:
+  ;   %name%
+  ; Default: %name%
+  label-monitor = %name%
 
   ; If any values for label-dimmed-N area defined, the workspace/mode colors will get overridden
   ; with those values if the monitor is out of focus
