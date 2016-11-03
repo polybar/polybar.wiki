@@ -13,8 +13,14 @@ This module shows information about the battery.
   battery = BAT0
   adapter = ADP1
 
-  ; Seconds between reading battery capacity.
-  ; If set to 0, polling will be disabled.
+  ; If an inotify event haven't been reported in this many
+  ; seconds, manually poll for new values.
+  ;
+  ; Needed as a fallback for systems that don't report events
+  ; on sysfs/procfs.
+  ;
+  ; Disable polling by setting the interval to 0.
+  ;
   ; Default: 5
   poll-interval = 5
   ~~~
