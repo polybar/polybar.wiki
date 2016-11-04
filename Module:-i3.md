@@ -1,4 +1,4 @@
-This module shows information about i3 workspaces.
+This module shows information about i3 workspaces. See the [Configuration wiki page](https://github.com/jaagr/lemonbuddy/wiki/Configuration/_edit#global-wm-settings) for details on how to configure the _NET_WM_STRUT_PARTIAL values.
 
 Note that this module requires the project to be built with i3 support.
 
