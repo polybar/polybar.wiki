@@ -1,4 +1,4 @@
-This module shows information about bspwm workspaces.
+This module shows information about bspwm workspaces. See the [Configuration wiki page](https://github.com/jaagr/lemonbuddy/wiki/Configuration/_edit#global-wm-settings) for details on how to configure the _NET_WM_STRUT_PARTIAL values.
 
 ### Basic settings
 To override the default path to the bspwm socket file, define the environment variable `BSPWM_SOCKET`.
