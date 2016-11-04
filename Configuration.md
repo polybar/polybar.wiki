@@ -147,6 +147,17 @@
   wm-restack = bspwm
   ~~~
 
+### Global WM settings
+  ~~~ ini
+  [global/wm]
+  ; If your WM's supports _NET_WM_STRUT_PARTIAL you can adjust the
+  ; values by setting these values
+  margin-top = 8
+  margin-bottom = 8
+  margin-left = 8
+  margin-right = 8
+  ~~~
+
 ### Application settings
   ~~~ ini
   [settings]
