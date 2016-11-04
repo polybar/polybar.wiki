@@ -112,7 +112,16 @@
   ; Tray icon max size
   tray-maxsize = 16
 
+  ; Pseudo transparency is supported and can be activated
+  ; by setting this to true. It will also be activated if 
+  ; a fully transparent #ARGB is defined as the background
+  ; Default: false
+  tray-transparent = true
+
   ; Background color for the tray container
+  ; By default the tray container will use the bar
+  ; background color.
+  ; Note: 32 bit alpha blending is not supported.
   tray-background = #dd423885
 
   ; Offset tray position
