@@ -24,6 +24,10 @@ Note that this module requires the project to be built with ALSA support.
   ; $ amixer controls | sed -r "/CARD/\!d; s/.*=([0-9]+).*name='([^']+)'.*/printf '%3.0f: %s\n' '\1' '\2'/e" | sort
   ; Default: none
   headphone-id = 9
+
+  ; Use volume mapping (similar to amixer -M and alsamixer), where the increase in volume is linear to the ear
+  ; Default: false
+  mapping = true
   ~~~
 
 ### Additional formatting
