@@ -1,5 +1,4 @@
 This module shows the information about the current temperature.
-To list all the zone types, run `for i in /sys/class/thermal/thermal_zone*; do cat $i/type; done`.
 ### Basic settings
   ~~~ ini
   [module/temperature]
@@ -10,6 +9,8 @@ To list all the zone types, run `for i in /sys/class/thermal/thermal_zone*; do c
   interval = 0.5
 
   ; Thermal zone to use
+  ; To list all the zone types, run 
+  ; $ for i in /sys/class/thermal/thermal_zone*; do cat $i/type; done
   ; Default: 0
   thermal_zone = 0;
 
