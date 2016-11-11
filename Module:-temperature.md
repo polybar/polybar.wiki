@@ -12,7 +12,7 @@ This module shows the information about the current temperature.
   ; To list all the zone types, run 
   ; $ for i in /sys/class/thermal/thermal_zone*; do echo "$i: $(<$i/type)"; done
   ; Default: 0
-  thermal_zone = 0;
+  thermal_zone = 0
 
   ; Threshold temperature to display warning label
   ; Default: 80
@@ -35,5 +35,6 @@ This module shows the information about the current temperature.
 
   ; Available tokens:
   ;   %temperature% (default)
-  label-warn = %{F#f00} TEMP %temperature%
+  label-warn = TEMP %temperature%
+  label-warn-foreground = #f00
   ~~~
