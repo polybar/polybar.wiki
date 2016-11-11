@@ -28,3 +28,12 @@ label-inactive = %{T3}Inactive%{T-} %time%
 ~~~
 
 When using icon fonts, you normally won't have to specify a font index because the other fonts probably doesn't contain the icon glyph. But in case the icon doesn't show up or the result looks odd, you should manually specify the font to be used.
+
+
+## Freetype fonts
+
+Lemonbuddy uses fontconfig to match font descriptions to a specific font. To make sure that the correct font gets loaded you can test your pattern using `fc-match`, for example:
+
+~~~ sh
+$ fc-match myfont:weight=bold:size=14
+~~~
