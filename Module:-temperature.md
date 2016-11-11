@@ -10,7 +10,7 @@ This module shows the information about the current temperature.
 
   ; Thermal zone to use
   ; To list all the zone types, run 
-  ; $ for i in /sys/class/thermal/thermal_zone*; do cat $i/type; done
+  ; $ for i in /sys/class/thermal/thermal_zone*; do echo "$i: $(<$i/type)"; done
   ; Default: 0
   thermal_zone = 0;
 
