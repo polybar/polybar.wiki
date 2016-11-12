@@ -11,7 +11,11 @@ This module shows information about the defined output's backlight level.
 
   ; XRandR output to get get values from
   ; Default: the monitor defined for the running bar
-  output = HDMI-1 
+  output = HDMI-1
+
+  ; Create scroll handlers used to set the backlight value
+  ; Default: true
+  enable-scroll = false
   ~~~
 
 ### Additional formatting
