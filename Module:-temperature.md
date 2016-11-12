@@ -1,4 +1,5 @@
 This module shows the information about the current temperature.
+
 ### Basic settings
   ~~~ ini
   [module/temperature]
@@ -12,7 +13,7 @@ This module shows the information about the current temperature.
   ; To list all the zone types, run 
   ; $ for i in /sys/class/thermal/thermal_zone*; do echo "$i: $(<$i/type)"; done
   ; Default: 0
-  thermal_zone = 0
+  thermal-zone = 0
 
   ; Threshold temperature to display warning label
   ; Default: 80
@@ -23,11 +24,13 @@ This module shows the information about the current temperature.
   ~~~ ini
   ; Available tags:
   ;   <label> (default)
-  format = <label>
+  ;   <ramp>
+  format = <ramp> <label>
 
   ; Available tags:
   ;   <label> (default)
-  format-warn = <label>
+  ;   <ramp>
+  format-warn = <ramp> <label>
 
   ; Available tokens:
   ;   %temperature% (default)
@@ -37,4 +40,12 @@ This module shows the information about the current temperature.
   ;   %temperature% (default)
   label-warn = TEMP %temperature%
   label-warn-foreground = #f00
+
+  ; Requires the <ramp> tag
+  ; The icon selection will range from 0 to `warn-temperature`
+  ; with the current temperature as index.
+  ramp-0 = A
+  ramp-1 = B
+  ramp-2 = C
+  ramp-foreground = #55
   ~~~
