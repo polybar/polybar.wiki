@@ -10,6 +10,14 @@ To override the default path to the bspwm socket file, define the environment va
   ; Only show workspaces defined on the same output as the bar
   ; Default: true
   pin-workspaces = true
+
+  ; Create click handler used to focus workspace
+  ; Default: true
+  enable-click = false
+
+  ; Create scroll handlers used to cycle workspaces
+  ; Default: true
+  enable-scroll = false
   ~~~
 
 ### Additional formatting
