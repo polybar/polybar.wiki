@@ -1,16 +1,17 @@
 This module shows information about mounted filesystems.
 
+**NOTE:** The module is currently limited to mountpoints.
+
 ### Basic settings
+
   ~~~ ini
   [module/filesystem]
   type = internal/fs
 
   ; Mountpoints to display
-  ; NOTE: disk was a poor choice of words but the
-  ; module will support block devices later as well
-  disk-0 = /
-  disk-1 = /home
-  disk-2 = /var
+  mount-0 = /
+  mount-1 = /home
+  mount-2 = /var
 
   ; Seconds to sleep between updates
   ; Default: 30
