@@ -150,8 +150,8 @@
 ### Global WM settings
   ~~~ ini
   [global/wm]
-  ; If your WM's supports _NET_WM_STRUT_PARTIAL you can adjust the
-  ; values by setting these values
+  ; If your WM supports _NET_WM_STRUT_PARTIAL you can adjust the
+  ; values by setting these values (experimental)
   margin-top = 8
   margin-bottom = 8
   margin-left = 8
