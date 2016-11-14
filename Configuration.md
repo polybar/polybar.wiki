@@ -7,14 +7,14 @@
   ; $ xrandr -q | grep " connected" | cut -d ' ' -f1
   monitor = HDMI1
 
-  ; Omit the % to specify the width in pixels
+  ; Dimensions defined as pixel value or percentage
   width = 100%
   height = 30
 
-  ; Offset value defined in pixels
+  ; Offset defined as pixel value or percentage
   ; Default: 0
-  offset-x = 0
-  offset-y = 0
+  offset-x = 10%
+  offset-y = 25
 
   ; Put the bar at the bottom of the screen
   ; Default: false
@@ -52,19 +52,19 @@
   ; Color to be used for all borders
   border-color = #ff9900
   ; Per-border values
-  ;border-top = 1
-  ;border-top-color = #ff9900
-  ;border-bottom = 2
-  ;border-bottom-color = #5d00ff
-  ;border-left = 3
-  ;border-right-color = #ff0059
+  border-top = 1
+  border-top-color = #ff9900
+  border-bottom = 2
+  border-bottom-color = #5d00ff
+  border-left = 3
+  border-right-color = #ff0059
 
   ; Number of spaces to add at the beginning/end of the bar
   ; Default: 0
   padding-left = 5
   padding-right = 2
 
-  ; Amount of spaces to add before/after each module
+  ; Number of spaces to add before/after each module
   ; Default: 0
   module-margin-left = 3
   ; Default: 2
@@ -73,6 +73,7 @@
   ; Fonts are defined using <FontName>;<Offset>
   ; Font names can be specified using a fontconfig matching rule or a XLFD string.
   ; The offset value sets the fonts vertical offset (negative value to pull up).
+  ; See the Fonts wiki page for more details
   font-0 = NotoSans-Regular:size=8;0
   font-1 = MaterialIcons:size=10;0
   font-2 = Termsynu:size=8;-1
@@ -112,9 +113,9 @@
   ; Tray icon max size
   tray-maxsize = 16
 
-  ; Pseudo transparency is supported and can be activated
-  ; by setting this to true. It will also be activated if 
-  ; a fully transparent #ARGB is defined as the background
+  ; Enable pseudo transparency
+  ; Will automatically be enabled if a fully transparent
+  ; background color is defined using `tray-background`
   ; Default: false
   tray-transparent = true
 
@@ -124,7 +125,7 @@
   ; Note: 32 bit alpha blending is not supported.
   tray-background = #dd423885
 
-  ; Offset tray position
+  ; Offset defined as pixel value or percentage
   tray-offset-x = 0
   tray-offset-y = 0
 
@@ -142,9 +143,14 @@
   ;
   ; Currently supported WM's:
   ;   bspwm
-  ;   i3
+  ;   i3 (when using: dock = true)
   ; Default: none
   wm-restack = bspwm
+
+  ; Enable support for inter-process messaging
+  ; See the Messaging wiki page for more details.
+  ; Default: false
+  enable-ipc = true
   ~~~
 
 ### Global WM settings
