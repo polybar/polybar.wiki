@@ -31,6 +31,11 @@ This module shows information about the specified network interface.
   ; Minimum output width of upload/download rate
   ; Default: 3
   udspeed-minwidth = 5
+
+  ; Accumulate values from all interfaces
+  ; when querying for up/downspeed rate
+  ; Default: false
+  accumulate-stats = true
   ~~~
 
 ### Additional formatting
