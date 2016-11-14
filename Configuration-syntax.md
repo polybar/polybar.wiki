@@ -1,42 +1,55 @@
 The configuration syntax is based on the `ini` file format.
 
-  ~~~ ini
-  [section/name]
-  str = My string
-  ; Hint: Quote the value to keep the spaces
-  str = "   My string"
-  bool = true
-  bool = on
-  int = 10
-  float = 10.0
+~~~ ini
+[section/name]
+str = My string
+; Hint: Quote the value to keep the spaces
+str = "   My string"
+bool = true
+bool = on
+int = 10
+float = 10.0
 
-  ; Lists sare defined using a 0-based index
-  mylist-0 = value
-  mylist-1 = value
-  mylist-2 = value
-
+; Lists sare defined using a 0-based index
+mylist-0 = value
+mylist-1 = value
+mylist-2 = value
 ~~~
 
 ## Referencing other values
-~~~dosini
-  ; You can reference a value in another section, using:
-  key = ${name-of-section.key}
+~~~ ini
+; You can reference a value in another section, using:
+key = ${name-of-section.key}
 
-  ; Values in the same section can be referenced using:
-  key = ${self.key}
+; Values in the same section can be referenced using:
+key = ${self.key}
 
-  ; Values for a defined bar can be referenced using:
-  key = ${bar/top.foreground}
+; Values for a defined bar can be referenced using:
+key = ${bar/top.foreground}
 
-  ; Values for the current bar can be referenced using:
-  key = ${BAR.foreground}
+; Values for the current bar can be referenced using:
+key = ${BAR.foreground}
 
- ; Environment variables can be referenced using:
-  key = ${env:MY_VAR}
+; Environment variables can be referenced using:
+key = ${env:MY_VAR}
 
- ; Values in the X resources db can be referenced using:
-  key = ${xrdb:NAME_OF_VALUEKEY}
-  ~~~
+; Values in the X resources db can be referenced using:
+key = ${xrdb:NAME_OF_VALUEKEY}
+~~~
+
+## Custom variables
+You can create your own local variables to avoid repetition. For exmple:
+~~~ ini
+[colors]
+black = #000
+white = #fff
+blue = #00f
+green = #0f0
+
+[modules/tmp]
+format-background = ${colors.black}
+format-foreground = ${colors.white}
+~~~
 
 ## Planned features
 - Block inheritance
