@@ -24,6 +24,21 @@ This module shows information about mounted filesystems.
   ; Spacing between entries
   ; Default: 2
   spacing = 4
+  
+  bar-used-width = 10
+  bar-used-foreground-0 = #55aa55
+  bar-used-foreground-1 = #55aa55
+  bar-used-foreground-2 = #f5a70a
+  bar-used-foreground-3 = #ff5555
+  bar-used-gradient = false
+  bar-used-indicator = │
+  bar-used-indicator-font = 2
+  bar-used-indicator-foreground = #ff
+  bar-used-fill = ─
+  bar-used-fill-font = 2
+  bar-used-empty = ─
+  bar-used-empty-font = 2
+  bar-used-empty-foreground = #55
   ~~~
 
 ### Additional formatting
