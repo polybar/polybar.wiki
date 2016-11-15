@@ -43,10 +43,16 @@ To override the default path to the bspwm socket file, define the environment va
   ; Default: %name%
   label-monitor = %name%
 
-  ; If any values for label-dimmed-N area defined, the workspace/mode colors will get overridden
-  ; with those values if the monitor is out of focus
+  ; If any values for label-dimmed-N are defined, the workspace/mode
+  ; colors will get overridden with those values if the monitor is out of focus
+  ; To only override workspaces in a specific state, use:
+  ;   label-dimmed-active
+  ;   label-dimmed-occupied
+  ;   label-dimmed-urgent
+  ;   label-dimmed-empty
   label-dimmed-foreground = #555
   label-dimmed-underline = ${bar/top.background}
+  label-dimmed-active-background = #f00
 
   ; Available tokens:
   ;   %name%
