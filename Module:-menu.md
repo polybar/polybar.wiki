@@ -1,4 +1,6 @@
-This module lets you create text menu's.
+This module lets you create text menus. It is possible to control the menu using [Inter-process messaging](https://github.com/jaagr/lemonbuddy/wiki/Inter-process-messaging).
+
+**NOTE:** Currently there can only be one menu defined for each bar.
 
 ### Basic settings
   ~~~ ini
