@@ -7,7 +7,7 @@ See the [Configuration syntax wiki page](https://github.com/jaagr/lemonbuddy/wik
   ; If unspecified, the application will pick the first one it finds.
   ; $ xrandr -q | grep " connected" | cut -d ' ' -f1
   monitor = HDMI1
-]
+
   ; Dimensions defined as pixel value or percentage
   width = 100%
   height = 30
