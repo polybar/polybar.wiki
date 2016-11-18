@@ -1,4 +1,4 @@
-See the [Configuration syntax wiki page](https://github.com/jaagr/lemonbuddy/wiki/Configuration-syntax) for details on how to use environment variables, value references, etc.
+See the [Configuration syntax wiki page](https://github.com/jaagr/lemonbuddy/wiki/Configuration-syntax) for details on how to use environment variables, xrdb values, local references, etc.
 
 ### Bar settings
 
