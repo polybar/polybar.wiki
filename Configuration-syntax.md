@@ -19,7 +19,7 @@ mylist-2 = value
 ## Referencing other values
 ~~~ ini
 ; You can reference a value in another section, using:
-key = ${name-of-section.key}
+key = ${section.key}
 
 ; Values in the same section can be referenced using:
 key = ${self.key}
