@@ -1,7 +1,6 @@
 See the [Configuration syntax wiki page](https://github.com/jaagr/lemonbuddy/wiki/Configuration-syntax) for details on how to use environment variables, xrdb values, local references, etc.
 
 ### Bar settings
-
   ~~~ ini
   [bar/mybar]
   ; Use the following command to list available outputs:
@@ -158,12 +157,10 @@ See the [Configuration syntax wiki page](https://github.com/jaagr/lemonbuddy/wik
 ### Global WM settings
   ~~~ ini
   [global/wm]
-  ; If your WM supports _NET_WM_STRUT_PARTIAL you can adjust the
-  ; values by setting these values (experimental)
-  margin-top = 8
+  ; Adjust the _NET_WM_STRUT_PARTIAL top value (top aligned bars)
   margin-bottom = 8
-  margin-left = 8
-  margin-right = 8
+  ; Adjust the _NET_WM_STRUT_PARTIAL bottom value (bottom aligned bars)
+  margin-top = -4
   ~~~
 
 ### Application settings
