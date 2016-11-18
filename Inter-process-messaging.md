@@ -7,6 +7,14 @@ Format: `hook:module/<module-name>/<hook-id>`
 
 See the [module wiki page](https://github.com/jaagr/lemonbuddy/wiki/Module:-ipc) for more details on how to setup message hooks.
 
+### Action message to simulate mouse action
+Format: `action:<message>`
+
+This could be used to control a menu module, for example:
+~~~ sh
+$ echo action:menu-open-1 >/tmp/lemonbuddy_mqueue.<pid>
+$ echo action:menu-close >/tmp/lemonbuddy_mqueue.<pid>
+~~~
 
 ## Sending messages
 
