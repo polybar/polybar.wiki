@@ -7,7 +7,7 @@ See the [Configuration syntax wiki page](https://github.com/jaagr/lemonbuddy/wik
   ; If unspecified, the application will pick the first one it finds.
   ; $ xrandr -q | grep " connected" | cut -d ' ' -f1
   monitor = HDMI1
-
+]
   ; Dimensions defined as pixel value or percentage
   width = 100%
   height = 30
@@ -157,9 +157,12 @@ See the [Configuration syntax wiki page](https://github.com/jaagr/lemonbuddy/wik
 ### Global WM settings
   ~~~ ini
   [global/wm]
-  ; Adjust the _NET_WM_STRUT_PARTIAL top value (top aligned bars)
+  ; Adjust the _NET_WM_STRUT_PARTIAL top value
+  ;   Used for top aligned bars
   margin-bottom = 8
-  ; Adjust the _NET_WM_STRUT_PARTIAL bottom value (bottom aligned bars)
+
+  ; Adjust the _NET_WM_STRUT_PARTIAL bottom value
+  ;   Used for bottom aligned bars
   margin-top = -4
   ~~~
 
