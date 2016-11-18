@@ -28,13 +28,13 @@ key = ${self.key}
 key = ${bar/top.foreground}
 
 ; Values for the current bar can be referenced using:
-key = ${BAR.foreground}
+key = ${root.foreground}
 
 ; Environment variables can be referenced using:
-key = ${env:MY_VAR}
+key = ${env:VAR:fallback value}
 
 ; Values in the X resources db can be referenced using:
-key = ${xrdb:NAME_OF_VALUEKEY}
+key = ${xrdb:KEY:fallback value}
 ~~~
 
 ## Custom variables
