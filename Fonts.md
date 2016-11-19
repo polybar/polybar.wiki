@@ -1,8 +1,8 @@
-Make sure you read the [Configuration wiki page](https://github.com/jaagr/lemonbuddy/wiki/Configuration) on how to define the list of fonts to use.
+Make sure you read the [Configuration wiki page](https://github.com/jaagr/polybar/wiki/Configuration) on how to define the list of fonts to use.
 
 ## Fonts
 
-If you don't explicitly set the font-index for a tag, the bar will iterate the font list and pick the first one that is able to draw the character. [Read more on the wiki page about Formatting](https://github.com/jaagr/lemonbuddy/wiki/Formatting) about what tags that allow you to define a specific font index.
+If you don't explicitly set the font-index for a tag, the bar will iterate the font list and pick the first one that is able to draw the character. [Read more on the wiki page about Formatting](https://github.com/jaagr/polybar/wiki/Formatting) about what tags that allow you to define a specific font index.
 
 **NOTE**: The `-font` property is a 1-based index of available fonts (which means that 1 is the first font).
 
@@ -32,7 +32,7 @@ When using icon fonts, you normally won't have to specify a font index because t
 
 ## Freetype fonts
 
-Lemonbuddy uses fontconfig to match font descriptions to a specific font. To make sure that the correct font gets loaded you can test your pattern using `fc-match`, for example:
+Polybar uses fontconfig to match font descriptions to a specific font. To make sure that the correct font gets loaded you can test your pattern using `fc-match`, for example:
 
 ~~~ sh
 $ fc-match myfont:weight=bold:size=14

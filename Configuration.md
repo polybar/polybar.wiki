@@ -1,4 +1,4 @@
-See the [Configuration syntax wiki page](https://github.com/jaagr/lemonbuddy/wiki/Configuration-syntax) for details on how to use environment variables, xrdb values, local references, etc.
+See the [Configuration syntax wiki page](https://github.com/jaagr/polybar/wiki/Configuration-syntax) for details on how to use environment variables, xrdb values, local references, etc.
 
 ### Bar settings
   ~~~ ini
@@ -86,7 +86,7 @@ See the [Configuration syntax wiki page](https://github.com/jaagr/lemonbuddy/wik
   separator = |
 
   ; Value to be used to set the WM_NAME atom
-  ; Default: lemonbuddy-[BAR]_[MONITOR]
+  ; Default: polybar-[BAR]_[MONITOR]
   wm-name = mybar
 
   ; Locale used to localize module output (for example date)

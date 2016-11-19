@@ -1,4 +1,4 @@
-Make sure you read the [Configuration wiki page](https://github.com/jaagr/lemonbuddy/wiki/Configuration).
+Make sure you read the [Configuration wiki page](https://github.com/jaagr/polybar/wiki/Configuration).
 
 ## Formats
 
