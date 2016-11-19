@@ -1,5 +1,7 @@
 This module show the title of the currently focused window.
 
+**NOTE**: Requires a WM that supports the EWMH atom _NET_ACTIVE_DESKTOP.
+
 ### Basic settings
   ~~~ ini
   [module/title]
