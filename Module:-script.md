@@ -51,14 +51,3 @@ This module executes the defined script and displays its output.
   scroll-up = echo scroll up %counter%
   scroll-down = echo scroll down %counter%
   ~~~
-
-### Useful example
-  Show title of the currently focused window.
-
-  ~~~ ini
-  [module/xtitle]
-  type = custom/script
-  exec = xtitle -s
-  tail = true
-  maxlen = 40
-  ~~~
