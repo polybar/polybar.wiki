@@ -48,3 +48,16 @@ If you are using **i3**, add the following line to your configuration:
   ~~~ sh
   exec_always --no-startup-id $HOME/.config/lemonbuddy/launch.sh
   ~~~
+
+
+## Override monitor
+
+By defining a reference to an environment variable you could override the monitor at launch:
+  ~~~ dosini
+  [bar/mybar]
+  monitor = ${env:MONITOR:fallback-value}
+  ....
+  ~~~
+  ~~~ sh
+  $ MONITOR=override-value lemonbuddy mybar
+  ~~~
