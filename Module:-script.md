@@ -15,7 +15,7 @@ This module executes the defined script and displays its output.
   tail = true
 
   ; Seconds to sleep between updates
-  ; Default: 1
+  ; Default: 2
   interval = 90
 
   ; Limit the length of the output string
