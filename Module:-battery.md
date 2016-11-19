@@ -48,10 +48,12 @@ This module shows information about the battery.
 
   ; Available tokens:
   ;   %percentage% (default)
+  ;   %time%
   label-charging = Charging %percentage%
 
   ; Available tokens:
   ;   %percentage% (default)
+  ;   %time%
   label-discharging = Discharging %percentage%
 
   ; Available tokens:
