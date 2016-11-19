@@ -21,8 +21,9 @@ See the [Configuration syntax wiki page](https://github.com/jaagr/lemonbuddy/wik
   ; Default: false
   bottom = true
 
-  ; Weather to force docking mode or not
-  ; If you are using i3wm it's recommended to use the default value
+  ; Force docking mode
+  ; It is recommended to use the default value (false) if you are
+  ; using a WM that supports the EWMH atom _NET_WM_STRUT_PARTIAL
   ; Default: false
   dock = true
 
