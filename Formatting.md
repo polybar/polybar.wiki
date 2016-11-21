@@ -33,6 +33,22 @@ format-NAME-offset  = N
 ~~~
 _TODO: Improve section_
 
+
+## Tokens
+
+Modules define tokens that you can use as placeholders for content values.
+
+~~~dosini
+label = %token%
+
+; Set value min width
+label = %token:3%
+
+; Set value max width
+label = %token:0:10%
+~~~
+
+
 ## Content types
 ### Label
 _TODO: Improve section_
