@@ -45,6 +45,7 @@ label = %token%
 label = %token:3%
 
 ; Set value max width
+; NOTE: the length of the token includes suffixes appended internally (KB/s, %, etc.)
 label = %token:0:10%
 ~~~
 
