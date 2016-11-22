@@ -29,6 +29,7 @@ This module shows information about the specified network interface.
   ; Default: 0
   ;ping-interval = 3
 
+  ; @deprecated: Define min width using token specifiers (%downspeed:min% and %upspeed:min%)
   ; Minimum output width of upload/download rate
   ; Default: 3
   udspeed-minwidth = 5
@@ -65,7 +66,7 @@ This module shows information about the specified network interface.
   ;   %downspeed% [wireless+wired]
   ;   %linkspeed% [wired]
   ; Default: %ifname% %local_ip%
-  label-connected = %essid% %downspeed%
+  label-connected = %essid% %downspeed:9%
   label-connected-foreground = #eefafafa
 
   ; Available tokens:
