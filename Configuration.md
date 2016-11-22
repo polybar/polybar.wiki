@@ -8,6 +8,10 @@ See the [Configuration syntax wiki page](https://github.com/jaagr/polybar/wiki/C
   ; $ xrandr -q | grep " connected" | cut -d ' ' -f1
   monitor = HDMI1
 
+  ; Put the bar at the bottom of the screen
+  ; Default: false
+  bottom = true
+
   ; Dimensions defined as pixel value or percentage
   width = 100%
   height = 30
@@ -17,49 +21,43 @@ See the [Configuration syntax wiki page](https://github.com/jaagr/polybar/wiki/C
   offset-x = 10%
   offset-y = 25
 
-  ; Put the bar at the bottom of the screen
-  ; Default: false
-  bottom = true
-
-  ; Force docking mode
-  ; It is recommended to use the default value (false) if you are
-  ; using a WM that supports the EWMH atom _NET_WM_STRUT_PARTIAL
-  ; Default: false
-  dock = true
-
-  ; This value is used as a multiplier when adding spaces between elements
-  ; Default: 0
-  spacing = 3
-
-  ; Height of under-/overline
-  ; Default: 0
-  lineheight = 14
-
   ; Background color
   ; Default: #ffffffff
   background = #ee222222
 
   ; Foreground color
-  ; Default: #ff000000
+  ; Default: #000
   foreground = #eefafafa
 
-  ; Under-/overline color
-  ; Default: #ff000000
-  linecolor = ${bar/mybar.background}
+  ; @deprecated: Use `{underline,overline}-color` instead
+  linecolor = #f00
+  ; @deprecated: Use `{underline,overline}-size` instead
+  lineheight = 1
 
-  ; Borders
-  ; Size to be used for all borders
+  ; Under- and overline values
+  ; Default: 1
+  underline-size = 2
+  ; Default: #f00
+  underline-color = #00f
+  ; Default: 1
+  overline-size = 2
+  ; Default: #f00
+  overline-color = #0f0
+
+  ; Size applied to all borders
   ; Default: 0
   border-size = 2
-  ; Color to be used for all borders
+  ; Color applied to all borders
   border-color = #ff9900
-  ; Per-border values
-  border-top = 1
-  border-top-color = #ff9900
-  border-bottom = 2
-  border-bottom-color = #5d00ff
-  border-left = 3
-  border-right-color = #ff0059
+  ; Per border values can be specified using:
+  ;   border-top
+  ;   border-top-color
+  ;   border-bottom
+  ;   border-bottom-color
+  ;   border-left
+  ;   border-left-color
+  ;   border-right
+  ;   border-right-color
 
   ; Number of spaces to add at the beginning/end of the bar
   ; Default: 0
@@ -72,7 +70,7 @@ See the [Configuration syntax wiki page](https://github.com/jaagr/polybar/wiki/C
   ; Default: 2
   module-margin-right = 3
 
-  ; Fonts are defined using <FontName>;<Offset>
+  ; Fonts are defined using <font-name>;<vertical-offset>
   ; Font names can be specified using a fontconfig matching rule or a XLFD string.
   ; The offset value sets the fonts vertical offset (negative value to pull up).
   ; See the Fonts wiki page for more details
@@ -81,9 +79,24 @@ See the [Configuration syntax wiki page](https://github.com/jaagr/polybar/wiki/C
   font-2 = Termsynu:size=8;-1
   font-3 = FontAwesome:size=10;0
 
+  ; Define what modules to output
+  modules-left = cpu ram
+  modules-center = label
+  modules-right = clock
+
   ; The separator will be inserted between the output of each module
   ; Default: none
   separator = |
+
+  ; Force docking mode
+  ; It is recommended to use the default value (false) if you are
+  ; using a WM that supports the EWMH atom _NET_WM_STRUT_PARTIAL
+  ; Default: false
+  dock = true
+
+  ; This value is used as a multiplier when adding spaces between elements
+  ; Default: 0
+  spacing = 3
 
   ; Value to be used to set the WM_NAME atom
   ; Default: polybar-[BAR]_[MONITOR]
@@ -92,11 +105,6 @@ See the [Configuration syntax wiki page](https://github.com/jaagr/polybar/wiki/C
   ; Locale used to localize module output (for example date)
   ; Default: none
   locale = sv_SE.UTF-8
-
-  ; Define what modules to output
-  modules-left = cpu ram
-  modules-center = label
-  modules-right = clock
 
   ; Position of the tray container
   ; If undefined, tray support will be disabled
