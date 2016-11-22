@@ -22,8 +22,8 @@ See the [Configuration syntax wiki page](https://github.com/jaagr/polybar/wiki/C
   offset-y = 25
 
   ; Background color
-  ; Default: #ffffffff
-  background = #ee222222
+  ; Default: #fff
+  background = #ee2255ff
 
   ; Foreground color
   ; Default: #000
