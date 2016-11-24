@@ -1,5 +1,7 @@
 This module executes the defined script and displays its output.
 
+**NOTE**: The module will wait for the script to finish until updating its contents. If you are launching an application, make sure you are sending it to the background by appending `&` after the line that executes the application.
+
 ### Basic settings
   ~~~ ini
   [module/pkgupdates-available]
