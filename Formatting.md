@@ -124,7 +124,9 @@ _TODO: Improve section_
 
 ## Format tags
 
-The bar has support for lemonbar tags. 
+The bar has support for basic lemonbar tags
+
+**NOTE**: The `%{U}` tag has been replaced by `%{u#hex}` and `%{o#hex}` so allow changing under- and overline color independently.
 
 _TODO: Extend section_
 
@@ -138,9 +140,14 @@ _TODO: Extend section_
 %{B#f00 F#000} black text on red background %{B- F-}
 ~~~
 
-### Under-/overline color `%{U}`
+### Underline color `%{u}`
 ~~~
-%{U#ff9900 +u +o} orange lines %{U#0000ff} blue lines %{U-} default line color
+%{u#ff9900 +u} orange underline %{u#0000ff} blue underline %{u-} default underline color %{-u} underline disabled
+~~~
+
+### Overline color `%{o}`
+~~~
+%{o#ff9900 +o} orange overline %{o#0000ff} blue overline %{o-} default overline color %{-o} overline disabled
 ~~~
 
 ### Offset `%{O}`
