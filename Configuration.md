@@ -1,5 +1,4 @@
 ## Syntax and DSL
-
 The configuration uses the [INI file format](https://en.wikipedia.org/wiki/INI_file).
 
 ~~~ ini
@@ -21,7 +20,7 @@ mylist-2 = value
 
 ## Referencing values
 ~~~ ini
-; You can reference a value in another section, using:
+; You can reference a value in another section using:
 key = ${section.key}
 
 ; Values in the same section can be referenced using:
@@ -41,9 +40,9 @@ key = ${xrdb:KEY:fallback value}
 ~~~
 
 ## Custom variables
-You can create your own local variables, for example:
-
 ~~~ ini
+; You can create your own local variables, for example:
+
 [colors]
 black = #000
 white = #fff
@@ -240,7 +239,8 @@ margin-top = -4
 ;
 ; For example if 5 modules emit an update event at the same time, we really
 ; just care about the last one. But if we wait too long for events to swallow
-; bar would appear sluggish so we continue if timeout expires or limit is reached.
+; the bar would appear sluggish so we continue if timeout
+; expires or limit is reached.
 ;
 ; Default values:
 throttle-ms = 10
