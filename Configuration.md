@@ -1,3 +1,5 @@
+The parameters below are using the default values unless stated otherwise. If the key is undefined (commented out) or its value is empty, it means there are no default value for the given parameter.
+
 ## Syntax and DSL
 The configuration uses the [INI file format](https://en.wikipedia.org/wiki/INI_file).
 
@@ -60,115 +62,107 @@ format-foreground = ${colors.white}
 ; Use the following command to list available outputs:
 ; If unspecified, the application will pick the first one it finds.
 ; $ xrandr -q | grep " connected" | cut -d ' ' -f1
-monitor = HDMI1
+monitor =
 
 ; Put the bar at the bottom of the screen
-; Default: false
-bottom = true
+bottom = false
 
-; Dimensions defined as pixel value or percentage
-width = 100%
-height = 30
+; Dimensiosn defined as pixel value (e.g. 35) or percentage (e.g. 50%)
+width =
+height =
 
-; Offset defined as pixel value or percentage
-; Default: 0
-offset-x = 10%
-offset-y = 25
+; Offset defined as pixel value (e.g. 35) or percentage (e.g. 50%)
+offset-x = 0
+offset-y = 0
 
-; Background color
-; Default: #fff
-background = #ee2255ff
+; Background rgba color (e.g. #f00, #ff992a, #ddff1023)
+background = #fff
 
-; Foreground color
-; Default: #000
-foreground = #eefafafa
+; Foreground rgba color (e.g. #f00, #ff992a, #ddff1023)
+foreground = #000
 
-; @deprecated: Use `{underline,overline}-color` instead
-linecolor = #f00
-; @deprecated: Use `{underline,overline}-size` instead
-lineheight = 1
+; Underline size in pixels
+underline-size = 1
+; Underline rgba color
+underline-color = #f00
 
-; Under- and overline values
-; Default: 1
-underline-size = 2
-; Default: #f00
-underline-color = #00f
-; Default: 1
-overline-size = 2
-; Default: #f00
-overline-color = #0f0
+; Overline size in pixels
+overline-size = 1
+; Overline rgba color
+overline-color = #f00
 
-; Size applied to all borders
-; Default: 0
-border-size = 2
-; Color applied to all borders
-border-color = #ff9900
-; Per border values can be specified using:
-;   border-top
-;   border-top-color
-;   border-bottom
-;   border-bottom-color
-;   border-left
-;   border-left-color
-;   border-right
-;   border-right-color
+; Values applied to all borders
+border-size =
+border-color =
+; Values applied to top border
+border-top = 
+border-top-color = 
+; Values applied to bottom border
+border-bottom = 
+border-bottom-color = 
+; Values applied to left border
+border-left = 
+border-left-color = 
+; Values applied to right border
+border-right = 
+border-right-color = 
 
 ; Number of spaces to add at the beginning/end of the bar
-; Default: 0
-padding-left = 5
-padding-right = 2
+padding-left = 0
+padding-right = 0
 
 ; Number of spaces to add before/after each module
-; Default: 0
-module-margin-left = 3
-; Default: 2
-module-margin-right = 3
+module-margin-left = 0
+module-margin-right = 2
 
 ; Fonts are defined using <font-name>;<vertical-offset>
-; Font names can be specified using a fontconfig matching rule or a XLFD string.
-; The offset value sets the fonts vertical offset (negative value to pull up).
+; Font names can be specified using a fontconfig pattern or a XLFD string.
+;   font-0 = NotoSans-Regular:size=8;0
+;   font-1 = MaterialIcons:size=10;0
+;   font-2 = Termsynu:size=8;-1
+;   font-3 = FontAwesome:size=10;0
+;
 ; See the Fonts wiki page for more details
-font-0 = NotoSans-Regular:size=8;0
-font-1 = MaterialIcons:size=10;0
-font-2 = Termsynu:size=8;-1
-font-3 = FontAwesome:size=10;0
+font-0 =
 
-; Define what modules to output
-modules-left = cpu ram
-modules-center = label
-modules-right = clock
+; Modules are added to one of the available blocks
+;   modules-left = cpu ram
+;   modules-center = xwindow xbacklight
+;   modules-right = ipc clock
+modules-left =
+modules-center =
+modules-left =
 
 ; The separator will be inserted between the output of each module
-; Default: none
-separator = |
+separator =
 
 ; Force docking mode
 ; It is recommended to use the default value (false) if you are
 ; using a WM that supports the EWMH atom _NET_WM_STRUT_PARTIAL
-; Default: false
-dock = true
+dock = false
 
 ; This value is used as a multiplier when adding spaces between elements
-; Default: 0
-spacing = 3
+spacing = 0
 
 ; Value to be used to set the WM_NAME atom
-; Default: polybar-[BAR]_[MONITOR]
-wm-name = mybar
+; If the value is empty or undefined, the atom value
+; will be created from the following template: polybar-[BAR]_[MONITOR]
+; NOTE: The placeholders are not available for custom values
+wm-name =
 
-; Locale used to localize module output (for example date)
-; Default: none
-locale = sv_SE.UTF-8
+; Locale used to localize various module data (e.g. date)
+; Expects a valid libc locale, for example: sv_SE.UTF-8
+locale = 
 
-; Position of the tray container
-; If undefined, tray support will be disabled
-; NOTE: A center aligned tray will cover center aligned modules.
+; Position of the system tray window
+; If empty or undefined, tray support will be disabled
+; NOTE: A center aligned tray will cover center aligned modules
 ;
 ; Available positions:
 ;   left
 ;   center
 ;   right
-tray-position = right
+tray-position =
 
 ; If true, the bar will not shift its
 ; contents when the tray changes
@@ -180,21 +174,20 @@ tray-maxsize = 16
 ; Enable pseudo transparency
 ; Will automatically be enabled if a fully transparent
 ; background color is defined using `tray-background`
-; Default: false
-tray-transparent = true
+tray-transparent = false
 
 ; Background color for the tray container
 ; By default the tray container will use the bar
 ; background color.
 ; Note: 32 bit alpha blending is not supported.
-tray-background = #dd423885
+tray-background = ${root.background}
 
-; Offset defined as pixel value or percentage
+; Tray offset defined as pixel value (e.g. 35) or percentage (e.g. 50%)
 tray-offset-x = 0
 tray-offset-y = 0
 
 ; Pad the sides of each tray icon
-tray-padding = 4
+tray-padding = 0
 
 ; Scale factor for tray clients
 tray-scale = 1.0
@@ -208,13 +201,11 @@ tray-scale = 1.0
 ; Currently supported WM's:
 ;   bspwm
 ;   i3 (when using: dock = true)
-; Default: none
-wm-restack = bspwm
+wm-restack =
 
 ; Enable support for inter-process messaging
 ; See the Messaging wiki page for more details.
-; Default: false
-enable-ipc = true
+enable-ipc = false
 ~~~
 
 
@@ -223,11 +214,11 @@ enable-ipc = true
 [global/wm]
 ; Adjust the _NET_WM_STRUT_PARTIAL top value
 ;   Used for top aligned bars
-margin-bottom = 8
+margin-bottom = 0
 
 ; Adjust the _NET_WM_STRUT_PARTIAL bottom value
 ;   Used for bottom aligned bars
-margin-top = -4
+margin-top = 0
 ~~~
 
 ## Application settings
