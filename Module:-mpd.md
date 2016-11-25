@@ -1,5 +1,7 @@
 This module shows information related to [MPD](https://www.musicpd.org).
 
+**NOTE**: The module won't be displayed if the current playlist is empty.
+
 ### Basic settings
   ~~~ ini
   [module/mpd]
