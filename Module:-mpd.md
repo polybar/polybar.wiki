@@ -23,6 +23,7 @@ This module shows information related to [MPD](https://www.musicpd.org).
   ;   <label-time>
   ;   <bar-progress>
   ;   <toggle> - gets replaced with <icon-(pause|play)>
+  ;   <toggle-stop> - gets replaced with <icon-(stop|play)>
   ;   <icon-random>
   ;   <icon-repeat>
   ;   <icon-repeatone>
