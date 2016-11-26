@@ -1,5 +1,12 @@
 ### ❗️ The module is still in development
 
+Things to be done:
+- Occupied state
+- Urgent state
+- Monitor support
+- Click event handlers
+- Filtering (only display workspaces with defined name/index/range)
+
 ---
 
 This module displays EWMH desktops configured by the window manager.
