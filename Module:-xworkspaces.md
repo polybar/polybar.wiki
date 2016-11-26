@@ -1,10 +1,10 @@
-This module displays the EWMH desktops configured by the window manager.
+This module displays EWMH desktops configured by the window manager.
 
-**NOTE**: Requires a window manager that supports desktop hints.
+**NOTE**: Requires a EWMH compatible window manager.
 
 ### Basic settings
   ~~~ ini
-  [module/bspwm]
+  [module/ewmh]
   type = internal/xworkspaces
   ~~~
 
