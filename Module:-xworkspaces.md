@@ -1,0 +1,64 @@
+This module displays the EWMH desktops configured by the window manager.
+
+**NOTE**: Requires a window manager that supports desktop hints.
+
+### Basic settings
+  ~~~ ini
+  [module/bspwm]
+  type = internal/xworkspaces
+  ~~~
+
+### Additional formatting
+  ~~~ ini
+  ; icon-[0-9]+ = <desktop-name>;<icon>
+  ; NOTE: The desktop name needs to match the name configured by the WM
+  ; You can get a list of the defined desktops using:
+  ; $ xprop -root _NET_DESKTOP_NAMES
+  icon-0 = code;♚
+  icon-1 = office;♛
+  icon-2 = graphics;♜
+  icon-3 = mail;♝
+  icon-4 = web;♞
+  icon-default = ♟
+
+  ; Available tags:
+  ;   <label> - gets replaced with <label-(active|urgent|occupied|empty)>
+  ; Default: <label>
+  format = <label>
+
+  ; Available tokens:
+  ;   %name%
+  ;   %icon%
+  ;   %index%
+  ; Default: %icon%  %name%
+  label-active = %icon%
+  label-active-foreground = #ffffff
+  label-active-background = #3f3f3f
+  label-active-underline = #fba922
+
+  ; Available tokens:
+  ;   %name%
+  ;   %icon%
+  ;   %index%
+  ; Default: %icon%  %name%
+  label-occupied = %icon%
+  label-occupied-underline = #555555
+
+  ; Available tokens:
+  ;   %name%
+  ;   %icon%
+  ;   %index%
+  ; Default: %icon%  %name%
+  label-urgent = %icon%
+  label-urgent-foreground = #000000
+  label-urgent-background = #bd2c40
+  label-urgent-underline = #9b0a20
+
+  ; Available tokens:
+  ;   %name%
+  ;   %icon%
+  ;   %index%
+  ; Default: %icon%  %name%
+  label-empty = %icon%
+  label-empty-foreground = #55
+  ~~~
