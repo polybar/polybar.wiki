@@ -10,7 +10,7 @@ Note that this module requires the project to be built with i3 support.
   ; Only show workspaces defined on the same output as the bar
   ;
   ; Useful if you want to show monitor specific workspaces
-  ; in different bars
+  ; on different bars
   ;
   ; Default: false
   pin-workspaces = true

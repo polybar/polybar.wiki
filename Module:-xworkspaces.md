@@ -3,7 +3,6 @@
 Things to be done:
 - Occupied state
 - Urgent state
-- Monitor support
 - Click event handlers
 - Filtering (only display workspaces with defined name/index/range)
 
@@ -17,6 +16,14 @@ This module displays EWMH desktops configured by the window manager.
   ~~~ ini
   [module/ewmh]
   type = internal/xworkspaces
+
+  ; Only show workspaces defined on the same output as the bar
+  ;
+  ; Useful if you want to show monitor specific workspaces
+  ; on different bars
+  ;
+  ; Default: false
+  pin-workspaces = true
   ~~~
 
 ### Additional formatting
@@ -33,9 +40,16 @@ This module displays EWMH desktops configured by the window manager.
   icon-default = ♟
 
   ; Available tags:
+  ;   <label-monitor>
   ;   <label> - gets replaced with <label-(active|urgent|occupied|empty)>
   ; Default: <label>
   format = <label>
+
+  ; Available tokens:
+  ;   %name%
+  ; Default: %name%
+  label-monitor = %name%
+
 
   ; Available tokens:
   ;   %name%
