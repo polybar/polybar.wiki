@@ -1,3 +1,7 @@
+### ❗️ The module is still in development
+
+---
+
 This module displays EWMH desktops configured by the window manager.
 
 **NOTE**: Requires a EWMH compatible window manager.
