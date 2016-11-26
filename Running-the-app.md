@@ -1,1 +1,0 @@
-### Moved to [Home](https://github.com/jaagr/polybar/wiki)
