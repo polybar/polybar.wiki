@@ -1,6 +1,6 @@
-This module shows volume and mute state for ALSA mixers.
+This module shows volume and mute state for ALSA mixers. It should work with pulesaudio as long as you are using an alsa backend.
 
-Note that this module requires the project to be built with ALSA support.
+**NOTE**: This module requires the project to be built with ALSA support.
 
 ### Basic settings
   ~~~ ini
