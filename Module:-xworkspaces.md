@@ -24,6 +24,14 @@ This module displays EWMH desktops configured by the window manager.
   ;
   ; Default: false
   pin-workspaces = true
+
+  ; Create click handler used to focus desktop
+  ; Default: true
+  enable-click = false
+
+  ; Create scroll handlers used to cycle desktops
+  ; Default: true
+  enable-scroll = false
   ~~~
 
 ### Additional formatting
