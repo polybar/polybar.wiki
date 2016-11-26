@@ -1,7 +1,3 @@
-:small_blue_diamond: **This module will replace the old backlight module** :small_blue_diamond:
-
----
-
 This module shows information about the defined output's backlight level.
 
 ### Basic settings
