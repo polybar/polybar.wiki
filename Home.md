@@ -34,46 +34,46 @@ Usage: polybar bar_name [OPTION...]
 ## Launching the bar in your wm's bootstrap routine
 
 Create an executable file containing the startup logic, for example `$HOME/.config/polybar/launch.sh`:
-  ~~~ sh
-  #!/usr/bin/env sh
+~~~ sh
+#!/usr/bin/env sh
 
-  # Terminate already running bar instances
-  killall -q polybar
+# Terminate already running bar instances
+killall -q polybar
 
-  # Wait until the processes have been shut down
-  while pgrep -x polybar >/dev/null; do sleep 1; done
+# Wait until the processes have been shut down
+while pgrep -x polybar >/dev/null; do sleep 1; done
 
-  # Launch bar1 and bar2
-  polybar bar1 &
-  polybar bar2 &
+# Launch bar1 and bar2
+polybar bar1 &
+polybar bar2 &
 
-  echo "Bars launched..."
-  ~~~
+echo "Bars launched..."
+~~~
 
 Make it executable:
-  ~~~ sh
-  $ chmod +x $HOME/.config/polybar/launch.sh
-  ~~~
+~~~ sh
+$ chmod +x $HOME/.config/polybar/launch.sh
+~~~
 
 If you are using **bspwm**, add the following line to `bspwmrc`:
-  ~~~ sh
-  $HOME/.config/polybar/launch.sh
-  ~~~
+~~~ sh
+$HOME/.config/polybar/launch.sh
+~~~
 
 If you are using **i3**, add the following line to your configuration:
-  ~~~ sh
-  exec_always --no-startup-id $HOME/.config/polybar/launch.sh
-  ~~~
+~~~ sh
+exec_always --no-startup-id $HOME/.config/polybar/launch.sh
+~~~
 
 
 ## Override monitor
 
 By defining a reference to an environment variable you could override the monitor at launch:
-  ~~~ dosini
-  [bar/mybar]
-  monitor = ${env:MONITOR:fallback-value}
-  ....
-  ~~~
-  ~~~ sh
-  $ MONITOR=override-value polybar mybar
-  ~~~
+~~~ dosini
+[bar/mybar]
+monitor = ${env:MONITOR:fallback-value}
+....
+~~~
+~~~ sh
+$ MONITOR=override-value polybar mybar
+~~~

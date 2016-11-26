@@ -3,65 +3,65 @@ This module shows volume and mute state for ALSA mixers. It should work with pul
 **NOTE**: This module requires the project to be built with ALSA support.
 
 ### Basic settings
-  ~~~ ini
-  [module/volume]
-  type = internal/volume
+~~~ ini
+[module/volume]
+type = internal/volume
 
-  ; Name of the master mixer
-  ; Default: Master
-  master-mixer = Master
+; Name of the master mixer
+; Default: Master
+master-mixer = Master
 
-  ; Optionally define speaker and headphone mixers
-  ; Use the following command to list available mixer controls:
-  ; $ amixer scontrols | sed -nr "s/.*'([[:alnum:]]+)'.*/\1/p"
-  ; Default: none
-  speaker-mixer = Speaker
-  ; Default: none
-  headphone-mixer = Headphone
+; Optionally define speaker and headphone mixers
+; Use the following command to list available mixer controls:
+; $ amixer scontrols | sed -nr "s/.*'([[:alnum:]]+)'.*/\1/p"
+; Default: none
+speaker-mixer = Speaker
+; Default: none
+headphone-mixer = Headphone
 
-  ; NOTE: This is required if headphone_mixer is defined
-  ; Use the following command to list available device controls
-  ; $ amixer controls | sed -r "/CARD/\!d; s/.*=([0-9]+).*name='([^']+)'.*/printf '%3.0f: %s\n' '\1' '\2'/e" | sort
-  ; Default: none
-  headphone-id = 9
+; NOTE: This is required if headphone_mixer is defined
+; Use the following command to list available device controls
+; $ amixer controls | sed -r "/CARD/\!d; s/.*=([0-9]+).*name='([^']+)'.*/printf '%3.0f: %s\n' '\1' '\2'/e" | sort
+; Default: none
+headphone-id = 9
 
-  ; Use volume mapping (similar to amixer -M and alsamixer), where the increase in volume is linear to the ear
-  ; Default: false
-  mapping = true
-  ~~~
+; Use volume mapping (similar to amixer -M and alsamixer), where the increase in volume is linear to the ear
+; Default: false
+mapping = true
+~~~
 
 ### Additional formatting
-  ~~~ ini
-  ; Available tags:
-  ;   <label-volume> (default)
-  ;   <ramp-volume>
-  ;   <bar-volume>
-  format-volume = <ramp-volume> <label-volume>
+~~~ ini
+; Available tags:
+;   <label-volume> (default)
+;   <ramp-volume>
+;   <bar-volume>
+format-volume = <ramp-volume> <label-volume>
 
-  ; Available tags:
-  ;   <label-muted> (default)
-  ;   <ramp-volume>
-  ;   <bar-volume>
-  ;format-muted = <label-muted>
+; Available tags:
+;   <label-muted> (default)
+;   <ramp-volume>
+;   <bar-volume>
+;format-muted = <label-muted>
 
-  ; Available tokens:
-  ;   %percentage% (default)
-  ;label-volume = %percentage%
+; Available tokens:
+;   %percentage% (default)
+;label-volume = %percentage%
 
-  ; Available tokens:
-  ;   %percentage% (default)
-  label-muted = 🔇 muted
-  label-muted-foreground = #66
+; Available tokens:
+;   %percentage% (default)
+label-muted = 🔇 muted
+label-muted-foreground = #66
 
-  ; Only applies if <ramp-volume> is used
-  ramp-volume-0 = 🔈
-  ramp-volume-1 = 🔉
-  ramp-volume-2 = 🔊
+; Only applies if <ramp-volume> is used
+ramp-volume-0 = 🔈
+ramp-volume-1 = 🔉
+ramp-volume-2 = 🔊
 
-  ; If defined, it will replace <ramp-volume> when
-  ; headphones are plugged in to `headphone_control_numid`
-  ; If undefined, <ramp-volume> will be used for both
-  ; Only applies if <ramp-volume> is used
-  ramp-headphones-0 = 
-  ramp-headphones-1 = 
-  ~~~
+; If defined, it will replace <ramp-volume> when
+; headphones are plugged in to `headphone_control_numid`
+; If undefined, <ramp-volume> will be used for both
+; Only applies if <ramp-volume> is used
+ramp-headphones-0 = 
+ramp-headphones-1 = 
+~~~

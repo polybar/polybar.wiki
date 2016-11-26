@@ -6,29 +6,29 @@ The name of the defined hooks will be the module name plus the hooks 1-based ind
 
 ### Basic settings
 
-  ~~~ ini
-  [module/subscriber]
-  type = internal/ipc
+~~~ ini
+[module/subscriber]
+type = internal/ipc
 
-  ; Define the command to be executed
-  ; when the hook is triggered
-  hook-0 = date
-  hook-1 = whoami
-  hook-2 = echo "Files in ${HOME}: $(ls -1a ~ | wc -l)"
-  ~~~
+; Define the command to be executed
+; when the hook is triggered
+hook-0 = date
+hook-1 = whoami
+hook-2 = echo "Files in ${HOME}: $(ls -1a ~ | wc -l)"
+~~~
 
 ### Additional formatting
-  ~~~ ini
-  ; Available tags:
-  ;   <output> (default)
-  format = <output>
-  format-foreground = #f00
-  format-background = #fff
+~~~ ini
+; Available tags:
+;   <output> (default)
+format = <output>
+format-foreground = #f00
+format-background = #fff
 
-  ; Mouse actions
-  click-left = echo left
-  click-middle = echo middle
-  click-right = echo right
-  scroll-up = echo scroll up
-  scroll-down = echo scroll down
-  ~~~
+; Mouse actions
+click-left = echo left
+click-middle = echo middle
+click-right = echo right
+scroll-up = echo scroll up
+scroll-down = echo scroll down
+~~~

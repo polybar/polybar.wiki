@@ -3,53 +3,53 @@ This module executes the defined script and displays its output.
 **NOTE**: The module will wait for the script to finish until updating its contents. If you are launching an application, make sure you are sending it to the background by appending `&` after the line that executes the application.
 
 ### Basic settings
-  ~~~ ini
-  [module/pkgupdates-available]
-  type = custom/script
+~~~ ini
+[module/pkgupdates-available]
+type = custom/script
 
-  ; Available tokens:
-  ;   %counter%
-  ; Command to be executed (using "/usr/bin/env sh -c [command]")
-  exec = checkforupdates
+; Available tokens:
+;   %counter%
+; Command to be executed (using "/usr/bin/env sh -c [command]")
+exec = checkforupdates
 
-  ; Will the script output continous content?
-  ; Default: false
-  tail = true
+; Will the script output continous content?
+; Default: false
+tail = true
 
-  ; Seconds to sleep between updates
-  ; Default: 2 (0 if `tail = true`)
-  interval = 90
+; Seconds to sleep between updates
+; Default: 2 (0 if `tail = true`)
+interval = 90
 
-  ; Limit the length of the output string
-  ; Default: 0
-  maxlen = 20
+; Limit the length of the output string
+; Default: 0
+maxlen = 20
 
-  ; Add trailing ellipsis when truncating the string
-  ; Default: true
-  ellipsis = true
-  ~~~
+; Add trailing ellipsis when truncating the string
+; Default: true
+ellipsis = true
+~~~
 
 ### Additional formatting
-  ~~~ ini
-  ; Available tags:
-  ;   <output> (default)
-  ;format = <output>
-  format-background = #999
-  format-foreground = #000
-  format-padding = 4
+~~~ ini
+; Available tags:
+;   <output> (default)
+;format = <output>
+format-background = #999
+format-foreground = #000
+format-padding = 4
 
-  ; Available tokens:
-  ;   %counter%
-  ;
-  ; "click-(left|middle|right)" will be executed using "/usr/bin/env sh -c [command]"
-  click-left = echo left %counter%
-  click-middle = echo middle %counter%
-  click-right = echo right %counter%
+; Available tokens:
+;   %counter%
+;
+; "click-(left|middle|right)" will be executed using "/usr/bin/env sh -c [command]"
+click-left = echo left %counter%
+click-middle = echo middle %counter%
+click-right = echo right %counter%
 
-  ; Available tokens:
-  ;   %counter%
-  ;
-  ; "scroll-(up|down)" will be executed using "/usr/bin/env sh -c [command]"
-  scroll-up = echo scroll up %counter%
-  scroll-down = echo scroll down %counter%
-  ~~~
+; Available tokens:
+;   %counter%
+;
+; "scroll-(up|down)" will be executed using "/usr/bin/env sh -c [command]"
+scroll-up = echo scroll up %counter%
+scroll-down = echo scroll down %counter%
+~~~

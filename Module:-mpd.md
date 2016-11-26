@@ -3,80 +3,80 @@ This module shows information related to [MPD](https://www.musicpd.org).
 **NOTE**: The module won't be displayed if the current playlist is empty.
 
 ### Basic settings
-  ~~~ ini
-  [module/mpd]
-  type = internal/mpd
+~~~ ini
+[module/mpd]
+type = internal/mpd
 
-  host = 127.0.0.1
-  port = 6600
-  password = mysecretpassword
+host = 127.0.0.1
+port = 6600
+password = mysecretpassword
 
-  ; Seconds to sleep between progressbar/song timer sync
-  ; Default: 1
-  interval = 2
-  ~~~
+; Seconds to sleep between progressbar/song timer sync
+; Default: 1
+interval = 2
+~~~
 
 ### Additional formatting
-  ~~~ ini
-  ; Available tags:
-  ;   <label-song> (default)
-  ;   <label-time>
-  ;   <bar-progress>
-  ;   <toggle> - gets replaced with <icon-(pause|play)>
-  ;   <toggle-stop> - gets replaced with <icon-(stop|play)>
-  ;   <icon-random>
-  ;   <icon-repeat>
-  ;   <icon-repeatone>
-  ;   <icon-prev>
-  ;   <icon-stop>
-  ;   <icon-play>
-  ;   <icon-pause>
-  ;   <icon-next>
-  ;   <icon-seekb>
-  ;   <icon-seekf>
-  format-online = <icon-prev> <icon-seekb> <icon-stop> <toggle> <icon-seekf> <icon-next>  <icon-repeat> <icon-random>  <bar-progress> <label-time>  <label-song>
+~~~ ini
+; Available tags:
+;   <label-song> (default)
+;   <label-time>
+;   <bar-progress>
+;   <toggle> - gets replaced with <icon-(pause|play)>
+;   <toggle-stop> - gets replaced with <icon-(stop|play)>
+;   <icon-random>
+;   <icon-repeat>
+;   <icon-repeatone>
+;   <icon-prev>
+;   <icon-stop>
+;   <icon-play>
+;   <icon-pause>
+;   <icon-next>
+;   <icon-seekb>
+;   <icon-seekf>
+format-online = <icon-prev> <icon-seekb> <icon-stop> <toggle> <icon-seekf> <icon-next>  <icon-repeat> <icon-random>  <bar-progress> <label-time>  <label-song>
 
-  ; Available tags:
-  ;   <label-offline>
-  ;format-offline = <label-offline>
+; Available tags:
+;   <label-offline>
+;format-offline = <label-offline>
 
-  ; Available tokens:
-  ;   %artist%
-  ;   %album%
-  ;   %title%
-  ; Default: %artist% - %title%
-  label-song = 𝄞 %artist% - %title%
+; Available tokens:
+;   %artist%
+;   %album%
+;   %title%
+; Default: %artist% - %title%
+label-song = 𝄞 %artist% - %title%
 
-  ; Available tokens:
-  ;   %elapsed%
-  ;   %total%
-  ; Default: %elapsed% / %total%
-  ;label-time = %elapsed% / %total%
+; Available tokens:
+;   %elapsed%
+;   %total%
+; Default: %elapsed% / %total%
+;label-time = %elapsed% / %total%
 
-  ; Available tokens:
-  ;   None
-  label-offline = 🎜 mpd is offline
+; Available tokens:
+;   None
+label-offline = 🎜 mpd is offline
 
-  ; Only applies if <icon-X> is used
-  icon-play = ⏵
-  icon-pause = ⏸
-  icon-stop = ⏹
-  icon-prev = ⏮
-  icon-next = ⏭
-  icon-seekb = ⏪
-  icon-seekf = ⏩
-  icon-random = 🔀
-  icon-repeat = 🔁
-  icon-repeatone = 🔂
+; Only applies if <icon-X> is used
+icon-play = ⏵
+icon-pause = ⏸
+icon-stop = ⏹
+icon-prev = ⏮
+icon-next = ⏭
+icon-seekb = ⏪
+icon-seekf = ⏩
+icon-random = 🔀
+icon-repeat = 🔁
+icon-repeatone = 🔂
 
-  ; Used to display the state of random/repeat/repeatone
-  ; Only applies if <icon-[random|repeat|repeatone]> is used
-  toggle-on-foreground = #ff
-  toggle-off-foreground = #55
+; Used to display the state of random/repeat/repeatone
+; Only applies if <icon-[random|repeat|repeatone]> is used
+toggle-on-foreground = #ff
+toggle-off-foreground = #55
 
-  ; Only applies if <bar-progress> is used
-  bar-progress-width = 45
-  bar-progress-indicator = |
-  bar-progress-fill = ─
-  bar-progress-empty = ─
-  ~~~
+; Only applies if <bar-progress> is used
+bar-progress-width = 45
+bar-progress-indicator = |
+bar-progress-fill = ─
+bar-progress-empty = ─
+~~~

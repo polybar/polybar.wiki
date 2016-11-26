@@ -4,56 +4,56 @@ This module shows information about mounted filesystems.
 
 ### Basic settings
 
-  ~~~ ini
-  [module/filesystem]
-  type = internal/fs
+~~~ ini
+[module/filesystem]
+type = internal/fs
 
-  ; Mountpoints to display
-  mount-0 = /
-  mount-1 = /home
-  mount-2 = /var
+; Mountpoints to display
+mount-0 = /
+mount-1 = /home
+mount-2 = /var
 
-  ; Seconds to sleep between updates
-  ; Default: 30
-  interval = 10
+; Seconds to sleep between updates
+; Default: 30
+interval = 10
 
-  ; Display fixed precision values 
-  ; Default: false
-  fixed-values = true
+; Display fixed precision values 
+; Default: false
+fixed-values = true
 
-  ; Spacing between entries
-  ; Default: 2
-  spacing = 4
-  ~~~
+; Spacing between entries
+; Default: 2
+spacing = 4
+~~~
 
 ### Additional formatting
-  ~~~ ini
-  ; Available tags:
-  ;   <label-mounted> (default)
-  ;   <bar-free>
-  ;   <bar-used>
-  ;   <ramp-capacity>
-  format-mounted = <label-mounted>
+~~~ ini
+; Available tags:
+;   <label-mounted> (default)
+;   <bar-free>
+;   <bar-used>
+;   <ramp-capacity>
+format-mounted = <label-mounted>
 
-  ; Available tags:
-  ;   <label-unmounted> (default)
-  format-unmounted = <label-mounted>
+; Available tags:
+;   <label-unmounted> (default)
+format-unmounted = <label-mounted>
 
-  ; Available tokens:
-  ;   %mountpoint%
-  ;   %type%
-  ;   %fsname%
-  ;   %percentage_free%
-  ;   %percentage_used%
-  ;   %total%
-  ;   %free%
-  ;   %used%
-  ; Default: %mountpoint% %percentage_free%
-  label-mounted = %mountpoint%: %percentage_free% of %total%
+; Available tokens:
+;   %mountpoint%
+;   %type%
+;   %fsname%
+;   %percentage_free%
+;   %percentage_used%
+;   %total%
+;   %free%
+;   %used%
+; Default: %mountpoint% %percentage_free%
+label-mounted = %mountpoint%: %percentage_free% of %total%
 
-  ; Available tokens:
-  ;   %mountpoint%
-  ; Default: %mountpoint% is not mounted
-  label-unmounted = %mountpoint%: not mounted
-  label-unmounted-foreground = #55
-  ~~~
+; Available tokens:
+;   %mountpoint%
+; Default: %mountpoint% is not mounted
+label-unmounted = %mountpoint%: not mounted
+label-unmounted-foreground = #55
+~~~

@@ -13,85 +13,85 @@ This module displays EWMH desktops configured by the window manager.
 **NOTE**: Requires a EWMH compatible window manager.
 
 ### Basic settings
-  ~~~ ini
-  [module/ewmh]
-  type = internal/xworkspaces
+~~~ ini
+[module/ewmh]
+type = internal/xworkspaces
 
-  ; Only show workspaces defined on the same output as the bar
-  ;
-  ; Useful if you want to show monitor specific workspaces
-  ; on different bars
-  ;
-  ; Default: false
-  pin-workspaces = true
+; Only show workspaces defined on the same output as the bar
+;
+; Useful if you want to show monitor specific workspaces
+; on different bars
+;
+; Default: false
+pin-workspaces = true
 
-  ; Create click handler used to focus desktop
-  ; Default: true
-  enable-click = false
+; Create click handler used to focus desktop
+; Default: true
+enable-click = false
 
-  ; Create scroll handlers used to cycle desktops
-  ; Default: true
-  enable-scroll = false
-  ~~~
+; Create scroll handlers used to cycle desktops
+; Default: true
+enable-scroll = false
+~~~
 
 ### Additional formatting
-  ~~~ ini
-  ; icon-[0-9]+ = <desktop-name>;<icon>
-  ; NOTE: The desktop name needs to match the name configured by the WM
-  ; You can get a list of the defined desktops using:
-  ; $ xprop -root _NET_DESKTOP_NAMES
-  icon-0 = code;♚
-  icon-1 = office;♛
-  icon-2 = graphics;♜
-  icon-3 = mail;♝
-  icon-4 = web;♞
-  icon-default = ♟
+~~~ ini
+; icon-[0-9]+ = <desktop-name>;<icon>
+; NOTE: The desktop name needs to match the name configured by the WM
+; You can get a list of the defined desktops using:
+; $ xprop -root _NET_DESKTOP_NAMES
+icon-0 = code;♚
+icon-1 = office;♛
+icon-2 = graphics;♜
+icon-3 = mail;♝
+icon-4 = web;♞
+icon-default = ♟
 
-  ; Available tags:
-  ;   <label-monitor>
-  ;   <label> - gets replaced with <label-(active|urgent|occupied|empty)>
-  ; Default: <label>
-  format = <label>
+; Available tags:
+;   <label-monitor>
+;   <label> - gets replaced with <label-(active|urgent|occupied|empty)>
+; Default: <label>
+format = <label>
 
-  ; Available tokens:
-  ;   %name%
-  ; Default: %name%
-  label-monitor = %name%
+; Available tokens:
+;   %name%
+; Default: %name%
+label-monitor = %name%
 
 
-  ; Available tokens:
-  ;   %name%
-  ;   %icon%
-  ;   %index%
-  ; Default: %icon%  %name%
-  label-active = %icon% %name%
-  label-active-foreground = #ffffff
-  label-active-background = #3f3f3f
-  label-active-underline = #fba922
+; Available tokens:
+;   %name%
+;   %icon%
+;   %index%
+; Default: %icon%  %name%
+label-active = %icon% %name%
+label-active-foreground = #ffffff
+label-active-background = #3f3f3f
+label-active-underline = #fba922
 
-  ; Available tokens:
-  ;   %name%
-  ;   %icon%
-  ;   %index%
-  ; Default: %icon%  %name%
-  label-occupied = %icon%
-  label-occupied-underline = #555555
+; Available tokens:
+;   %name%
+;   %icon%
+;   %index%
+; Default: %icon%  %name%
+label-occupied = %icon%
+label-occupied-underline = #555555
 
-  ; Available tokens:
-  ;   %name%
-  ;   %icon%
-  ;   %index%
-  ; Default: %icon%  %name%
-  label-urgent = %icon%
-  label-urgent-foreground = #000000
-  label-urgent-background = #bd2c40
-  label-urgent-underline = #9b0a20
+; Available tokens:
+;   %name%
+;   %icon%
+;   %index%
+; Default: %icon%  %name%
+label-urgent = %icon%
+label-urgent-foreground = #000000
+label-urgent-background = #bd2c40
+label-urgent-underline = #9b0a20
 
-  ; Available tokens:
-  ;   %name%
-  ;   %icon%
-  ;   %index%
-  ; Default: %icon%  %name%
-  label-empty = %icon%
-  label-empty-foreground = #55
-  ~~~
+; Available tokens:
+;   %name%
+;   %icon%
+;   %index%
+; Default: %icon%  %name%
+label-empty = %icon%
+label-empty-foreground = #55
+~~~
