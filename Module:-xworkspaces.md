@@ -35,7 +35,7 @@ This module displays EWMH desktops configured by the window manager.
   ;   %icon%
   ;   %index%
   ; Default: %icon%  %name%
-  label-active = %icon%
+  label-active = %icon% %name%
   label-active-foreground = #ffffff
   label-active-background = #3f3f3f
   label-active-underline = #fba922
