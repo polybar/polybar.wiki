@@ -54,7 +54,7 @@ label-monitor = %name%
 ;   label-dimmed-empty
 label-dimmed-foreground = #555
 label-dimmed-underline = ${bar/top.background}
-label-dimmed-active-background = #f00
+label-dimmed-focused-background = #f00
 
 ; Available tokens:
 ;   %name%
