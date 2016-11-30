@@ -35,7 +35,7 @@ ws-icon-default = ♟
 
 ; Available tags:
 ;   <label-monitor>
-;   <label-state> - gets replaced with <label-(active|urgent|occupied|empty)>
+;   <label-state> - gets replaced with <label-(focused|urgent|occupied|empty)>
 ;   <label-mode> - gets replaced with <label-(monocle|tiled|fullscreen|floating|locked|sticky|private)>
 ; Default: <label-state>
 format = <label-state> <label-mode>
@@ -48,7 +48,7 @@ label-monitor = %name%
 ; If any values for label-dimmed-N are defined, the workspace/mode
 ; colors will get overridden with those values if the monitor is out of focus
 ; To only override workspaces in a specific state, use:
-;   label-dimmed-active
+;   label-dimmed-focused
 ;   label-dimmed-occupied
 ;   label-dimmed-urgent
 ;   label-dimmed-empty
@@ -61,10 +61,10 @@ label-dimmed-active-background = #f00
 ;   %icon%
 ;   %index%
 ; Default: %icon%  %name%
-label-active = %icon%
-label-active-foreground = #ffffff
-label-active-background = #3f3f3f
-label-active-underline = #fba922
+label-focused = %icon%
+label-focused-foreground = #ffffff
+label-focused-background = #3f3f3f
+label-focused-underline = #fba922
 
 ; Available tokens:
 ;   %name%
