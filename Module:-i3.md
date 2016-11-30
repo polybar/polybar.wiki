@@ -1,6 +1,6 @@
-This module shows information about i3 workspaces. See the [Configuration wiki page](https://github.com/jaagr/polybar/wiki/Configuration/_edit#global-wm-settings) for details on how to configure the _NET_WM_STRUT_PARTIAL values.
+This module uses the i3 ipc to display information about workspaces and active mode.
 
-Note that this module requires the project to be built with i3 support.
+**NOTE**: Requires the project to be built with i3 support; `-DENABLE_I3=ON`
 
 ### Basic settings
 ~~~ ini
