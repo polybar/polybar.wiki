@@ -3,7 +3,6 @@
 Things to be done:
 - Occupied state
 - Urgent state
-- Click event handlers
 - Filtering (only display workspaces with defined name/index/range)
 
 ---
