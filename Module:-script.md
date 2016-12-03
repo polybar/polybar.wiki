@@ -19,24 +19,21 @@ tail = true
 ; Seconds to sleep between updates
 ; Default: 2 (0 if `tail = true`)
 interval = 90
-
-; Limit the length of the output string
-; Default: 0
-maxlen = 20
-
-; Add trailing ellipsis when truncating the string
-; Default: true
-ellipsis = true
 ~~~
 
 ### Additional formatting
 ~~~ ini
 ; Available tags:
-;   <output> (default)
-;format = <output>
+;   <output> (default) - deprecated
+;   <label>
+format = <label>
 format-background = #999
 format-foreground = #000
 format-padding = 4
+
+; Available tokens:
+;   %output%
+label = %output:0:15%...
 
 ; Available tokens:
 ;   %counter%
