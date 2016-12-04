@@ -54,6 +54,10 @@ label = %token:3%
 ; Set value max width
 ; NOTE: the length of the token includes suffixes appended internally (KB/s, %, etc.)
 label = %token:0:10%
+
+; Specify suffix to be used if truncated to max width
+label = %token:0:10:...%
+label = %token:0:10:---%
 ~~~
 
 
