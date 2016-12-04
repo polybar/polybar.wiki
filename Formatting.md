@@ -16,6 +16,13 @@ All formats can be configured using the following parameters:
 ~~~dosini
 format-NAME = ...
 
+; The prefix and suffix properties contains all
+; properties that are available for any `<label>`.
+format-NAME-prefix = ...
+format-NAME-prefix-foreground = #f00
+format-NAME-suffix = ...
+format-NAME-suffix-background = #0f0
+
 ; By only specifying alpha value, it will be
 ; applied to the bar's default foreground/background color
 format-NAME-foreground = #aa[rrggbb]
