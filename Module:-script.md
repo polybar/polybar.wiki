@@ -24,8 +24,8 @@ interval = 90
 ### Additional formatting
 ~~~ ini
 ; Available tags:
-;   <output> (default) - deprecated
-;   <label>
+;   <output> - deprecated
+;   <label> (default)
 format = <label>
 format-background = #999
 format-foreground = #000
