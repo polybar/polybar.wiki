@@ -5,7 +5,7 @@ This module uses the i3 ipc to display information about workspaces and active m
 
 ### Accesible workspace cycling
 
-You are able to define fallback click handlers for the whole bar window. Using those you could cycle your desktops by scrolling anywhere on the bar (except existing areas setup for the same button). You should probably disable scrolling for the module (`enable-scroll = false`) if you are using this method.
+You are able to define fallback click handlers for the whole bar window. Using those you could cycle your workspaces by scrolling anywhere on the bar (except existing areas setup for the same button). You should probably disable scrolling for the module (`enable-scroll = false`) if you are using this method.
 
 ~~~ dosini
 [bar/mybar]
