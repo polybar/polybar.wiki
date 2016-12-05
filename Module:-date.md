@@ -6,21 +6,34 @@ This module shows information about the current date.
 type = internal/date
 
 ; Seconds to sleep between updates
-;interval = 1.0
+interval = 1.0
 
-; see "man date" for details on how to format the date string
+; See "man date" for details on how to format the date string
 ; NOTE: if you want to use syntax tags here you need to use %%{...}
-date = %Y-%m-%d% %H:%M
+date = %Y-%m-%d%
 
-; if `date-alt` is defined, clicking the area will toggle between formats
-date-alt = %%{F#fba922}%A%%{F#ff}, %d %B %Y  %H:%M:%S
+; Optional time format
+time = %H:%M
+
+; if `date-alt` or `time-alt` is defined, clicking
+; the module will toggle between formats
+date-alt = %A%, %d %B %Y
+time-alt = %H:%M:%S
 ~~~
 
 ### Additional formatting
 ~~~ ini
 ; Available tags:
-;   <date> (default)
-format = 🕓 <date>
+;   <label> (default)
+format = 🕓 <label>
 format-background = #55ff3399
 format-foreground = #fff
+
+; Available tokens:
+;   %date%
+;   %time%
+; Default: %date%
+label = %date% %time%
+label-font = 3
+label-foreground = #9A32DB
 ~~~
