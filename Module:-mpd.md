@@ -43,6 +43,7 @@ format-online = <icon-prev> <icon-seekb> <icon-stop> <toggle> <icon-seekf> <icon
 ; Available tokens:
 ;   %artist%
 ;   %album%
+;   %date%
 ;   %title%
 ; Default: %artist% - %title%
 label-song = 𝄞 %artist% - %title%
