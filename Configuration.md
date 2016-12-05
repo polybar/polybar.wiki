@@ -226,6 +226,14 @@ wm-restack =
 ; Enable support for inter-process messaging
 ; See the Messaging wiki page for more details.
 enable-ipc = false
+
+; Fallback click handlers that will be called if
+; there's no matching module handler found.
+click-left = 
+click-middle = 
+click-right =
+scroll-up =
+scroll-down =
 ~~~
 
 
