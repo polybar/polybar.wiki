@@ -57,7 +57,6 @@ format = <label>
 ; Default: %name%
 label-monitor = %name%
 
-
 ; Available tokens:
 ;   %name%
 ;   %icon%
