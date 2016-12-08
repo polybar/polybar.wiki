@@ -21,6 +21,7 @@ format-spacing = 0
 ; Available tokens:
 ;   %layout%
 ;   %name%
+;   %number%
 ; Default: %layout%
 label-layout = %name%
 label-layout-padding = 2
