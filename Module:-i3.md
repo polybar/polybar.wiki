@@ -51,6 +51,10 @@ enable-click = false
 ; Create scroll handlers used to cycle workspaces
 ; Default: true
 enable-scroll = false
+
+; Wrap around when reaching the first/last workspace
+; Default: true
+wrapping-scroll = false
 ~~~
 
 ### Additional formatting
