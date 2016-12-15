@@ -51,6 +51,10 @@ enable-scroll = false
 ; Wrap around when reaching the first/last workspace
 ; Default: true
 wrapping-scroll = false
+
+; Set the scroll cycle direction 
+; Default: true
+reverse-scroll = false
 ~~~
 
 ### Additional formatting
