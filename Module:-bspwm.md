@@ -36,6 +36,10 @@ enable-click = false
 ; Create scroll handlers used to cycle workspaces
 ; Default: true
 enable-scroll = false
+
+; Set the scroll cycle direction 
+; Default: true
+reverse-scroll = false
 ~~~
 
 ### Additional formatting
