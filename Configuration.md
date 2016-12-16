@@ -260,8 +260,11 @@ margin-top = 0
 ; just care about the last one. But if we wait too long for events to swallow
 ; the bar would appear sluggish so we continue if timeout
 ; expires or limit is reached.
-eventloop-swallow = 5
-eventloop-swallow-time = 10
+throttle-output-for = 10
+throttle-output = 5
+
+; Time in milliseconds that the input handler will wait between processing events
+throttle-input-for = 30
 
 ; Reload upon receiving XCB_RANDR_SCREEN_CHANGE_NOTIFY events
 screenchange-reload = false
