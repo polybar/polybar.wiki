@@ -1,5 +1,7 @@
 This module shows the current layout and active indicators.
 
+If there are more than one layout configured for the keyboard there will be a click handler attached to the module that will cycle the ones found.
+
 ### Basic settings
 ~~~ ini
 [module/keyboard]
