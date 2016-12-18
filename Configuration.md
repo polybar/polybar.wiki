@@ -99,10 +99,10 @@ height =
 offset-x = 0
 offset-y = 0
 
-; Background rgba color (e.g. #f00, #ff992a, #ddff1023)
+; Background argb color (e.g. #f00, #ff992a, #ddff1023)
 background = #fff
 
-; Foreground rgba color (e.g. #f00, #ff992a, #ddff1023)
+; Foreground argb color (e.g. #f00, #ff992a, #ddff1023)
 foreground = #000
 
 ; Opacity value between 0.0 and 1.0 used on fade in/out
