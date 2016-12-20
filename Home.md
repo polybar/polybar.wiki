@@ -21,7 +21,7 @@ Usage: polybar bar_name [OPTION...]
   -h, --help              Show help options
   -v, --version           Print version information
   -l, --log=LEVEL         Set the logging verbosity (default: WARNING)
-                          LEVEL is one of: warning, info, trace
+                          LEVEL is one of: error, warning, info, trace
   -q, --quiet             Be quiet (will override -l)
   -c, --config=FILE       Path to the configuration file
   -r, --reload            Reload when the configuration has been modified
@@ -29,8 +29,6 @@ Usage: polybar bar_name [OPTION...]
   -w, --print-wmname      Print the generated WM_NAME
   -s, --stdout            Output data to stdout instead of drawing the X window
 ~~~
-
-**NOTE**: It's recommended to only use the `--reload` flag while setting up the bar.
 
 
 ## Launching the bar in your wm's bootstrap routine
