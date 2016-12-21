@@ -88,6 +88,10 @@ monitor =
 ; XRandR sometimes report my monitor as being disconnected (when in use)
 monitor-strict = false
 
+; Tell the Window Manager not to configure the bar window.
+; Use this to detach the bar if your WM is locking its size/position.
+override-redirect = false
+
 ; Put the bar at the bottom of the screen
 bottom = false
 
@@ -163,11 +167,6 @@ modules-left =
 ; The separator will be inserted between the output of each module
 separator =
 
-; Force docking mode
-; It is recommended to use the default value (false) if you are
-; using a WM that supports the EWMH atom _NET_WM_STRUT_PARTIAL
-dock = false
-
 ; This value is used as a multiplier when adding spaces between elements
 spacing = 0
 
@@ -239,9 +238,11 @@ enable-ipc = false
 click-left = 
 click-middle = 
 click-right =
-click-double =
 scroll-up =
 scroll-down =
+double-click-left =
+double-click-middle =
+double-click-right =
 ~~~
 
 
