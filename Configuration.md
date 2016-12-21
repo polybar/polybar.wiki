@@ -39,6 +39,9 @@ key = ${env:VAR:fallback value}
 
 ; Values in the X resources db can be referenced using:
 key = ${xrdb:KEY:fallback value}
+
+; File contents can be referenced using:
+key = ${file:/absolute/file/path}
 ~~~
 
 ## Inheritance
