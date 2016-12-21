@@ -88,7 +88,7 @@ monitor =
 ; XRandR sometimes report my monitor as being disconnected (when in use)
 monitor-strict = false
 
-; Tell the Window Manager not to configure the bar window.
+; Tell the Window Manager not to configure the window.
 ; Use this to detach the bar if your WM is locking its size/position.
 override-redirect = false
 
