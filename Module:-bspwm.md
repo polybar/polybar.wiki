@@ -121,6 +121,7 @@ label-empty-foreground = #55
 ;label-tiled = 
 ;label-fullscreen = 
 ;label-floating = 
+;label-pseudotiled = P
 ;label-locked = 
 ;label-locked-foreground = #bd2c40
 ;label-sticky = 
