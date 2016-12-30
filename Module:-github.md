@@ -1,5 +1,7 @@
 This module shows the unread notification count using the GitHub API.
 
+**NOTE:** This module requires the project to be built with cURL support.
+
 ### Basic settings
 ~~~ ini
 [module/github]
