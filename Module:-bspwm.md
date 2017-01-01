@@ -29,8 +29,7 @@ type = internal/bspwm
 ; Default: true
 pin-workspaces = true
 
-; Please mode flags after focused state label instead of 
-; at the end of the list
+; Output mode flags after focused state label
 ; Default: false
 inline-mode = false
 
