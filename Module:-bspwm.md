@@ -29,6 +29,10 @@ type = internal/bspwm
 ; Default: true
 pin-workspaces = true
 
+; Please mode flags after focused state label instead of 
+; at the end of the list
+inline-mode = false
+
 ; Create click handler used to focus workspace
 ; Default: true
 enable-click = false
