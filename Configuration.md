@@ -229,7 +229,7 @@ tray-scale = 1.0
 ;
 ; Currently supported WM's:
 ;   bspwm
-;   i3 (when using: dock = true)
+;   i3 (requires: `override-redirect = true`)
 wm-restack =
 
 ; Enable support for inter-process messaging
