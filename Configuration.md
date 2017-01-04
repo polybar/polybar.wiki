@@ -87,6 +87,9 @@ format-foreground = ${colors.white}
 ; $ xrandr -q | grep " connected" | cut -d ' ' -f1
 monitor =
 
+; Use the specified monitor as a fallback if the main one is not found.
+monitor-fallback =
+
 ; Require the monitor to be in connected state
 ; XRandR sometimes report my monitor as being disconnected (when in use)
 monitor-strict = false
