@@ -25,5 +25,6 @@ format = <label>
 
 ; Available tokens:
 ;   %notifications% (default)
+; Default: Notifications: %notifications%
 label = %notifications%
 ~~~
