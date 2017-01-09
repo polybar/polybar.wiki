@@ -15,6 +15,11 @@ type = internal/ipc
 hook-0 = date
 hook-1 = whoami
 hook-2 = echo "Files in ${HOME}: $(ls -1a ~ | wc -l)"
+
+; Hook to execute on launch. The index is 1-based and using
+; the example below (2) `whoami` would be executed on launch.
+; Default: 0
+initial = 2
 ~~~
 
 ### Additional formatting
