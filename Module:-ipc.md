@@ -1,6 +1,10 @@
 This module lets you define hooks to be triggered when a matching ipc message is received. The hook will execute its defined shell command and the output from it will be printed as the module content.
 
-The name of the defined hooks will be the module name plus the hooks 1-based index number, for example: `module/ipc1`. The resulting payload to be used when sending an ipc message would be `hook:module/ipc1`.
+The name of the defined hooks will be the module name plus the hooks 1-based index number, for example: `module/ipc1`. The resulting payload to be used when sending an ipc message would be `hook:module/ipc1`, for example:
+
+~~~ sh
+$ echo hook:module/ipc1 >>/tmp/polybar_mqueue.*
+~~~
 
 **NOTE:** Requires messaging support to be enabled for the parent bar: `enable-ipc = true`
 
