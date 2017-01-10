@@ -56,3 +56,17 @@ click-right = echo right %counter%
 scroll-up = echo scroll up %counter%
 scroll-down = echo scroll down %counter%
 ~~~
+
+### Examples
+
+You can use `exec-if` to only display output once the defined condition is met. For example:
+~~~ dosini
+[module/vpn]
+type = custom/script
+exec = echo vpn
+exec-if = pgrep -x openvpn
+interval = 5
+format-underline = #268bd2
+format-prefix = "🖧 "
+format-prefix-foreground = #5b
+~~~
