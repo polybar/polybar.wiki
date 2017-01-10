@@ -1,5 +1,7 @@
 Support for inter-process messaging can be enabled by defining the bar parameter `enable-ipc = true`.
 
+By default the project is built with a helper tool called `polybar-msg` used to facilitate ipc messaging.
+
 ## Message types
 
 ### Hook message for custom/ipc modules
