@@ -30,6 +30,7 @@ format = <label> <bar-used>
 label = RAM %gb_used%/%gb_free%
 
 ; Only applies if <bar-used> is used
+bar-used-indicator =
 bar-used-width = 50
 bar-used-foreground-0 = #55aa55
 bar-used-foreground-1 = #557755
