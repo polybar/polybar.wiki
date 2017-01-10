@@ -14,7 +14,7 @@ exec = checkforupdates
 
 ; Conditional command that, if defined, needs to exit successfully
 ; before the main exec command is invoked.
-; Default:
+; Default: ""
 exec-if = pgrep -x myservice
 
 ; Will the script output continous content?
