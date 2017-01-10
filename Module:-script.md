@@ -12,6 +12,10 @@ type = custom/script
 ; Command to be executed (using "/usr/bin/env sh -c [command]")
 exec = checkforupdates
 
+; Conditional command that, if defined, needs to exit successfully
+; before the main exec command is invoked.
+exec-if = pgrep myservice
+
 ; Will the script output continous content?
 ; Default: false
 tail = true
