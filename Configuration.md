@@ -145,12 +145,16 @@ border-right =
 border-right-color = 
 
 ; Number of spaces to add at the beginning/end of the bar
+padding = 0
+; Define padding to an individual side using:
 padding-left = 0
 padding-right = 0
 
 ; Number of spaces to add before/after each module
+module-margin = 0
+; Define module-margin to an individual side using:
 module-margin-left = 0
-module-margin-right = 2
+module-margin-right = 0
 
 ; Fonts are defined using <font-name>;<vertical-offset>
 ; Font names can be specified using a fontconfig pattern or a XLFD string.
