@@ -115,41 +115,36 @@ background = #fff
 ; Foreground argb color (e.g. #f00, #ff992a, #ddff1023)
 foreground = #000
 
-; Opacity value between 0.0 and 1.0 used on fade in/out
-dim-value = 1.0
-
-; Underline size in pixels
-underline-size = 1
-; Underline rgba color
-underline-color = #f00
-
-; Overline size in pixels
-overline-size = 1
-; Overline rgba color
-overline-color = #f00
+; Under-/overline pixel size and argb color
+; Individual values can be defined using:
+;   {overline,underline}-size
+;   {overline,underline}-color
+line-size = 1
+line-color = #f00
 
 ; Values applied to all borders
+; Individual side values can be defined using:
+;   border-{left,top,right,bottom}-size
+;   border-{left,top,right,bottom}-color
 border-size =
 border-color =
-; Individual border values can be defined using:
-border-{left,top,right,bottom}-size =
-border-{left,top,right,bottom}-color =
 
 ; Number of spaces to add at the beginning/end of the bar
-; Individual side values can be defined using `padding-{left,right}`
+; Individual side values can be defined using:
+;   padding-{left,right}
 padding = 0
 
 ; Number of spaces to add before/after each module
-; Individual side values can be defined using `module-margin-{left,right}`
+; Individual side values can be defined using:
+;   module-margin-{left,right}
 module-margin = 0
 
 ; Fonts are defined using <font-name>;<vertical-offset>
 ; Font names can be specified using a fontconfig pattern or a XLFD string.
-;   font-0 = NotoSans-Regular:size=8;0
-;   font-1 = MaterialIcons:size=10;0
+;   font-0 = NotoSans-Regular:size=8;2
+;   font-1 = MaterialIcons:size=10
 ;   font-2 = Termsynu:size=8;-1
-;   font-3 = FontAwesome:size=10;0
-;
+;   font-3 = FontAwesome:size=10
 ; See the Fonts wiki page for more details
 font-0 =
 
@@ -167,6 +162,9 @@ separator =
 ; This value is used to add extra spacing between elements
 ; @deprecated: This parameter will be removed in an upcoming version
 spacing = 0
+
+; Opacity value between 0.0 and 1.0 used on fade in/out
+dim-value = 1.0
 
 ; Value to be used to set the WM_NAME atom
 ; If the value is empty or undefined, the atom value
