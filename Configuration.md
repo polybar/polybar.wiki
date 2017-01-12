@@ -131,30 +131,17 @@ overline-color = #f00
 ; Values applied to all borders
 border-size =
 border-color =
-; Values applied to top border
-border-top = 
-border-top-color = 
-; Values applied to bottom border
-border-bottom = 
-border-bottom-color = 
-; Values applied to left border
-border-left = 
-border-left-color = 
-; Values applied to right border
-border-right = 
-border-right-color = 
+; Individual border values can be defined using:
+border-{left,top,right,bottom}-size =
+border-{left,top,right,bottom}-color =
 
 ; Number of spaces to add at the beginning/end of the bar
+; Individual side values can be defined using `padding-{left,right}`
 padding = 0
-; Define padding to an individual side using:
-padding-left = 0
-padding-right = 0
 
 ; Number of spaces to add before/after each module
+; Individual side values can be defined using `module-margin-{left,right}`
 module-margin = 0
-; Define module-margin to an individual side using:
-module-margin-left = 0
-module-margin-right = 0
 
 ; Fonts are defined using <font-name>;<vertical-offset>
 ; Font names can be specified using a fontconfig pattern or a XLFD string.
@@ -177,7 +164,8 @@ modules-left =
 ; The separator will be inserted between the output of each module
 separator =
 
-; This value is used as a multiplier when adding spaces between elements
+; This value is used to add extra spacing between elements
+; @deprecated: This parameter will be removed in an upcoming version
 spacing = 0
 
 ; Value to be used to set the WM_NAME atom
