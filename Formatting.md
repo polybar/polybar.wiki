@@ -135,9 +135,9 @@ _TODO: Improve section_
 
 ## Format tags
 
-The bar has support for basic lemonbar tags
+Polybar has built-in support for basic lemonbar tags.
 
-**NOTE**: The `%{U}` tag has been replaced by `%{u#hex}` and `%{o#hex}` so allow changing under- and overline color independently.
+**NOTE**: The `%{U}` tag has been replaced by `%{u#hex}` and `%{o#hex}` to allow changing under-/overline color independently.
 
 _TODO: Extend section_
 
