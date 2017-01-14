@@ -34,20 +34,20 @@ time-format = %H:%M
 
 ; Available tags:
 ;   <label-charging> (default)
-;   <bar-capaity>
+;   <bar-capacity>
 ;   <ramp-capacity>
 ;   <animation-charging>
 format-charging = <animation-charging> <label-charging>
 
 ; Available tags:
 ;   <label-discharging> (default)
-;   <bar-capaity>
+;   <bar-capacity>
 ;   <ramp-capacity>
 format-discharging = <ramp-capacity> <label-discharging>
 
 ; Available tags:
 ;   <label-full> (default)
-;   <bar-capaity>
+;   <bar-capacity>
 ;   <ramp-capacity>
 ;format-full = <ramp-capacity> <label-full>
 
