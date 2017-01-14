@@ -37,3 +37,8 @@ Polybar uses fontconfig to match font descriptions to a specific font. To make s
 ~~~ sh
 $ fc-match myfont:weight=bold:size=14
 ~~~
+
+You can make fontconfig output the font results when launching the bar, using: 
+
+~~~ sh
+$ FC_DEBUG=1 polybar mybar ...
