@@ -4,6 +4,8 @@ The name of the defined hooks will be the module name plus the hooks 1-based ind
 
 ~~~ sh
 $ echo hook:module/ipc1 >>/tmp/polybar_mqueue.*
+# or with the available ipc tool
+$ polybar-msg [-p pid] hook ipc 1
 ~~~
 
 **NOTE:** Requires messaging support to be enabled for the parent bar: `enable-ipc = true`
