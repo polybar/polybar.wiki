@@ -54,12 +54,12 @@ format-discharging = <ramp-capacity> <label-discharging>
 ; Available tokens:
 ;   %percentage% (default)
 ;   %time%
-label-charging = Charging %percentage%
+label-charging = Charging %percentage%%
 
 ; Available tokens:
 ;   %percentage% (default)
 ;   %time%
-label-discharging = Discharging %percentage%
+label-discharging = Discharging %percentage%%
 
 ; Available tokens:
 ;   %percentage% (default)

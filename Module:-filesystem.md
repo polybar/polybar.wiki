@@ -17,7 +17,7 @@ mount-2 = /var
 ; Default: 30
 interval = 10
 
-; Display fixed precision values 
+; Display fixed precision values
 ; Default: false
 fixed-values = true
 
@@ -48,8 +48,8 @@ format-unmounted = <label-mounted>
 ;   %total%
 ;   %free%
 ;   %used%
-; Default: %mountpoint% %percentage_free%
-label-mounted = %mountpoint%: %percentage_free% of %total%
+; Default: %mountpoint% %percentage_free%%
+label-mounted = %mountpoint%: %percentage_free%% of %total%
 
 ; Available tokens:
 ;   %mountpoint%

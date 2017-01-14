@@ -46,7 +46,7 @@ format-volume = <ramp-volume> <label-volume>
 
 ; Available tokens:
 ;   %percentage% (default)
-;label-volume = %percentage%
+;label-volume = %percentage%%
 
 ; Available tokens:
 ;   %percentage% (default)

@@ -23,7 +23,7 @@ format = <label> <ramp-coreload>
 ;   %percentage% (default) - total cpu load
 ;   %percentage-cores% - load percentage for each core
 ;   %percentage-core[1-9]% - load percentage for specific core
-label = CPU %percentage%
+label = CPU %percentage%%
 
 ramp-coreload-0 = ▁
 ramp-coreload-1 = ▂
