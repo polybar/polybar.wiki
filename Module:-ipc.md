@@ -14,8 +14,9 @@ $ echo hook:module/ipc1 >>/tmp/polybar_mqueue.*
 [module/subscriber]
 type = internal/ipc
 
-; Define the command to be executed
-; when the hook is triggered
+; Define the command to be executed when the hook is triggered
+; Available tokens:
+;   %pid% (id of the parent polybar process)
 hook-0 = date
 hook-1 = whoami
 hook-2 = echo "Files in ${HOME}: $(ls -1a ~ | wc -l)"
@@ -35,9 +36,29 @@ format-foreground = #f00
 format-background = #fff
 
 ; Mouse actions
-click-left = echo left
-click-middle = echo middle
-click-right = echo right
-scroll-up = echo scroll up
-scroll-down = echo scroll down
+; Available tokens:
+;   %pid% (id of the parent polybar process)
+click-left =
+click-middle =
+click-right =
+scroll-up =
+scroll-down =
+double-click-left =
+double-click-right =
+~~~
+
+### Examples
+
+Sample module with self-updating click actions:
+
+~~~ dosini
+[module/demo]
+type = custom/ipc
+hook-0 = echo foobar
+hook-1 = date +%s
+hook-2 = whoami
+initial = 1
+click-left = polybar-msg -p %pid% hook demo 1
+click-right = polybar-msg -p %pid% hook demo 2
+double-click-left = polybar-msg -p %pid% hook demo 3
 ~~~
