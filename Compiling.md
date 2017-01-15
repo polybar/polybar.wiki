@@ -11,5 +11,5 @@ pkg-config python-xcbgen xcb-proto
 
 ### Optional dependencies for extended module support
 ~~~
-i3-wm libasound2-dev libmpdclient-dev libiw-dev
+i3-wm libasound2-dev libmpdclient-dev libiw-dev libcurl4-openssl-dev
 ~~~
