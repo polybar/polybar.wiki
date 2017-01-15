@@ -78,3 +78,13 @@ monitor = ${env:MONITOR:fallback-value}
 ~~~ sh
 $ MONITOR=override-value polybar mybar
 ~~~
+
+## i3: Make the bar appear below windows
+
+To allow other windows to be placed above the bar, or to avoid having the bar visible when in fullscreen mode, you need to use the following two parameters. Note that it will tell the window manager to back off so no area will be reserved, etc.
+
+~~~ dosini
+[bar/mybar]
+override-redirect = true
+wm-restack = i3
+~~~
