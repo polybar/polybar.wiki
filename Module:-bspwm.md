@@ -26,7 +26,7 @@ To override the default path to the bspwm socket file, define the environment va
 type = internal/bspwm
 
 ; Only show workspaces defined on the same output as the bar
-; NOTE: The bspwm and XRandR monitor names must match.
+; NOTE: The bspwm and XRandR monitor names must match, which they do by default.
 ; Default: true
 pin-workspaces = true
 
