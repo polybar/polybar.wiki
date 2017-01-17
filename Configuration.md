@@ -154,7 +154,7 @@ font-0 =
 ;   modules-right = ipc clock
 modules-left =
 modules-center =
-modules-left =
+modules-right =
 
 ; The separator will be inserted between the output of each module
 separator =
