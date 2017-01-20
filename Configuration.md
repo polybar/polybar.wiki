@@ -38,6 +38,7 @@ key = ${root.foreground}
 key = ${env:VAR:fallback value}
 
 ; Values in the X resources db can be referenced using:
+; NOTE: Requires `xcb-utils-xrm`
 key = ${xrdb:KEY:fallback value}
 
 ; File contents can be referenced using:
@@ -67,7 +68,6 @@ baz = false
 ## Custom variables
 ~~~ ini
 ; You can create your own local variables, for example:
-
 [colors]
 black = #000
 white = #fff
