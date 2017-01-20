@@ -79,6 +79,22 @@ format-background = ${colors.black}
 format-foreground = ${colors.white}
 ~~~
 
+### Using the same module for multiple bars
+If you are using the same module for more than one bar, there's a neat way to make bar specific changes to the module configuration. Define some custom parameters, for both bars, and then reference them from the module. For example:
+~~~ dosini
+[bar/top]
+myscript-backgorund = #f00
+myscript-command = whoami
+
+[bar/bottom]
+myscript-backgorund = #f00
+myscript-command = date +%s
+
+[module/myscript]
+format-background = ${root.myscript-background}
+exec = ${root.myscript-command}
+~~~
+
 ## Bar settings
 ~~~ ini
 [bar/mybar]
