@@ -42,7 +42,7 @@ key = ${env:VAR:fallback value}
 key = ${xrdb:KEY:fallback value}
 
 ; File contents can be referenced using:
-key = ${file:/absolute/file/path}
+key = ${file:/absolute/file/path:fallback value}
 ~~~
 
 ## Inheritance
