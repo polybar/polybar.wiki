@@ -28,9 +28,9 @@ warn-temperature = 60
 format = <ramp> <label>
 
 ; Available tags:
-;   <label> (default)
+;   <label-warn> (default)
 ;   <ramp>
-format-warn = <ramp> <label>
+format-warn = <ramp> <label-warn>
 
 ; Available tokens:
 ;   %temperature% (default)
