@@ -16,7 +16,7 @@ See the [Configuration wiki page](https://github.com/jaagr/polybar/wiki/Configur
 
 ## Running the app
 ~~~
-Usage: polybar bar_name [OPTION...]
+Usage: polybar [OPTION]... BAR
 
   -h, --help               Display this help and exit
   -v, --version            Display build details and exit
@@ -25,10 +25,11 @@ Usage: polybar bar_name [OPTION...]
   -q, --quiet              Be quiet (will override -l)
   -c, --config=FILE        Path to the configuration file
   -r, --reload             Reload when the configuration has been modified
-  -d, --dump=PARAM         Print value of PARAM in section [bar_name] and exit
+  -d, --dump=PARAM         Print value of PARAM in bar section and exit
   -m, --list-monitors      Print list of available monitors and exit
   -w, --print-wmname       Print the generated WM_NAME and exit
-  -s, --stdout             Output data to stdout instead of drawing the X window
+  -s, --stdout             Output data to stdout instead of drawing it to the X window
+  -p, --png=FILE           Save png snapshot to FILE after running for 3 seconds
 ~~~
 
 
