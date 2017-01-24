@@ -76,3 +76,32 @@ format-underline = #268bd2
 format-prefix = " "
 format-prefix-foreground = #5b
 ```
+
+# Per-core Temperatures
+
+![core-temps](http://i.imgur.com/0Gfq4o5.png)
+
+## Dependencies
+
+* [lm_sensors](https://archlinux.org/packages/lm_sensors)
+* [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
+
+## Setup
+
+* [Configure lm_sensors](https://wiki.archlinux.org/index.php/lm_sensors)
+
+* Add awesome font in polybar
+```
+font-3 = FontAwesome:pixelsize=14;0
+```
+
+## Module
+
+```
+[module/coretemps]
+type = custom/script
+exec-if = sensors
+exec = sensors | grep Core | awk '{print substr($3, 2, 2)}' | tr '\n' ' ' | sed 's/ /°C  /g' | sed 's/  $//'
+format-prefix = " "
+format-prefix-foreground = ${colors.foreground-alt}
+```
