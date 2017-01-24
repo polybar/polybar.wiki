@@ -9,8 +9,6 @@ $ polybar example
 
 [![](https://u.teknik.io/x32YI.png)](https://u.teknik.io/x32YI.png)
 
-**NOTE**: You need to manually add the mpd module to `module-{left,center,right}` if you want to use it. It was removed from the default list because the lack of space on smaller monitors.
-
 See the [Configuration wiki page](https://github.com/jaagr/polybar/wiki/Configuration) for more details on how to configure the bar.
 
 
