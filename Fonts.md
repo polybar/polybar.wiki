@@ -11,7 +11,6 @@ If you don't explicitly set the font-index for a tag, the bar will iterate the f
 ....
 font-0 = Tamsyn:pixelsize=12
 font-1 = Roboto:size=11:weight=bold
-font-2 = -*-gohufont-medium-*-*-*-11-*-*-*-*-*-*-*
 ...
 
 [module/example]
