@@ -117,7 +117,8 @@ override-redirect = false
 ; Put the bar at the bottom of the screen
 bottom = false
 
-; Prefer fixed center-position
+; Prefer fixed center position for the `modules-center` block
+; When false, the center position will be based on the size of the other blocks.
 fixed-center = true
 
 ; Dimensiosn defined as pixel value (e.g. 35) or percentage (e.g. 50%)
