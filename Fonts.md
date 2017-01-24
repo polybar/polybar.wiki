@@ -8,13 +8,11 @@ If you don't explicitly set the font-index for a tag, the bar will iterate the f
 
 ~~~dosini
 [bar/example]
-....
-font-0 = Tamsyn:pixelsize=12
-font-1 = Roboto:size=11:weight=bold
-...
+; font-N = <fontconfig pattern>;<vertical offset>
+font-0 = Tamsyn:pixelsize=12;0
+font-1 = Roboto:size=11:weight=bold;2
 
 [module/example]
-...
 label-active = %token%
 
 ; This tells the bar to use Tamsyn when rendering the label
@@ -23,7 +21,6 @@ label-active-font = 1
 ; Using raw formatting tags, you can mix fonts.
 ; %{T3} tells the bar to use gohufont and %{T-} tells it to go back to auto-mode.
 label-inactive = %{T3}Inactive%{T-} %time%
-...
 ~~~
 
 When using icon fonts, you normally won't have to specify a font index because the other fonts probably doesn't contain the icon glyph. But in case the icon doesn't show up or the result looks odd, you should manually specify the font to be used.
