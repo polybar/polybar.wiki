@@ -4,7 +4,8 @@
 ~~~
 cmake cmake-data
 libcairo2-dev libxcb1-dev
-libxcb-ewmh-dev libxcb-icccm4-dev libxcb-image0-dev libxcb-randr0-dev libxcb-util0-dev libxcb-xkb-dev
+libxcb-ewmh-dev libxcb-icccm4-dev libxcb-image0-dev
+libxcb-randr0-dev libxcb-util0-dev libxcb-xkb-dev
 pkg-config python-xcbgen xcb-proto
 ~~~
 
