@@ -117,6 +117,9 @@ override-redirect = false
 ; Put the bar at the bottom of the screen
 bottom = false
 
+; Prefer fixed center-position
+fixed-center = true
+
 ; Dimensiosn defined as pixel value (e.g. 35) or percentage (e.g. 50%)
 width =
 height =
@@ -130,6 +133,10 @@ background = #fff
 
 ; Foreground argb color (e.g. #f00, #ff992a, #ddff1023)
 foreground = #000
+
+; Background gradient (vertical steps)
+;   background-[0-9]+ = #aarrggbb
+background-0 = 
 
 ; Under-/overline pixel size and argb color
 ; Individual values can be defined using:
@@ -289,4 +296,12 @@ throttle-input-for = 30
 
 ; Reload upon receiving XCB_RANDR_SCREEN_CHANGE_NOTIFY events
 screenchange-reload = false
+
+; Compositing operators
+; @see: https://www.cairographics.org/manual/cairo-cairo-t.html#cairo-operator-t
+compositing-background = source
+compositing-foreground = over
+compositing-overline = over
+compositing-underline = over
+compositing-border = source
 ~~~
