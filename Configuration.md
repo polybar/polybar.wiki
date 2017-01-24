@@ -164,7 +164,7 @@ padding = 0
 module-margin = 0
 
 ; Fonts are defined using <font-name>;<vertical-offset>
-; Font names can be specified using a fontconfig pattern or a XLFD string.
+; Font names are specified using a fontconfig pattern.
 ;   font-0 = NotoSans-Regular:size=8;2
 ;   font-1 = MaterialIcons:size=10
 ;   font-2 = Termsynu:size=8;-1
