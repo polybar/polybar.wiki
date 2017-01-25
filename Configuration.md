@@ -139,6 +139,9 @@ foreground = #000
 ;   background-[0-9]+ = #aarrggbb
 background-0 = 
 
+; Value used for drawing rounded corners
+radius = 0.0
+
 ; Under-/overline pixel size and argb color
 ; Individual values can be defined using:
 ;   {overline,underline}-size
