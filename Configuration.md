@@ -303,9 +303,19 @@ screenchange-reload = false
 
 ; Compositing operators
 ; @see: https://www.cairographics.org/manual/cairo-cairo-t.html#cairo-operator-t
-compositing-background = source
+compositing-background = over
 compositing-foreground = over
 compositing-overline = over
 compositing-underline = over
-compositing-border = source
+compositing-border = over
+
+; Define fallback values used by all module formats
+format-foreground = 
+format-background = 
+format-underline =
+format-overline =
+format-spacing =
+format-padding =
+format-margin =
+format-offset =
 ~~~
