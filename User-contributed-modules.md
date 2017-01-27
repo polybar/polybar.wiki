@@ -101,7 +101,7 @@ font-3 = FontAwesome:pixelsize=14;0
 [module/coretemps]
 type = custom/script
 exec-if = sensors
-exec = sensors | grep Core | awk '{print substr($3, 2, 2)}' | tr '\n' ' ' | sed 's/ /°C  /g' | sed 's/  $//'
+exec = sensors | grep Core | awk '{print substr($3, 2, length($3)-5)}' | tr '\n' ' ' | sed 's/ /°C  /g' | sed 's/  $//'
 format-prefix = " "
 format-prefix-foreground = ${colors.foreground-alt}
 ```
