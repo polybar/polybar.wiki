@@ -105,3 +105,43 @@ exec = sensors | grep Core | awk '{print substr($3, 2, length($3)-5)}' | tr '\n'
 format-prefix = " "
 format-prefix-foreground = ${colors.foreground-alt}
 ```
+
+# Unread mails (gmail)
+![mail](http://i.imgur.com/NOOU5hG.png)
+
+## Dependencies
+
+* [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
+
+## Setup
+* Create ``.config/polybar/mail`` script
+```
+#!/usr/bin/python
+
+import imaplib
+obj = imaplib.IMAP4_SSL('imap.gmail.com',993)
+obj.login('email','pass') # write your email and password
+obj.select()
+print(len(obj.search(None, 'UnSeen')[1][0].split()))
+```
+
+
+* Add awesome font in polybar
+```
+font-3 = FontAwesome:pixelsize=14;0
+```
+
+## Module
+
+```
+[module/mail]
+type = custom/script
+interval = 10
+format = <label>
+format-prefix = "  "
+format-prefix-foreground = ${colors.foreground-alt}
+exec = ~/.config/polybar/mail
+```
+
+## Attention
+You must allow less secure apps (https://myaccount.google.com/security#connectedapps)
