@@ -83,11 +83,11 @@ format-foreground = ${colors.white}
 If you are using the same module for more than one bar, there's a neat way to make bar specific changes to the module configuration. Define some custom parameters, for both bars, and then reference them from the module. For example:
 ~~~ dosini
 [bar/top]
-myscript-backgorund = #f00
+myscript-background = #f00
 myscript-command = whoami
 
 [bar/bottom]
-myscript-backgorund = #f00
+myscript-background = #f00
 myscript-command = date +%s
 
 [module/myscript]
