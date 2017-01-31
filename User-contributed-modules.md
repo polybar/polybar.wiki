@@ -145,3 +145,46 @@ exec = ~/.config/polybar/mail
 
 ## Attention
 You must allow less secure apps (https://myaccount.google.com/security#connectedapps)
+
+# Weather
+![weather](http://i.imgur.com/RsIIphP.png)
+
+## Dependencies
+
+* [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
+
+## Setup
+* Create ``.config/polybar/weather`` script
+```
+#!/bin/python
+
+import urllib.request, json
+
+city = "Kiev"
+api_key = "your api key" # you must register on OpenWeatherMap to get your own api key 
+
+weather = eval(str(urllib.request.urlopen("http://api.openweathermap.org/data/2.5/weather?q={}&APPID={}".format(city, api_key)).read())[2:-1])
+
+info = weather["weather"][0]["description"].capitalize()
+temp = int(float(weather["main"]["temp"]) - 272.15)
+
+print("%s, %i °C" % (info, temp))
+```
+
+
+* Add awesome font in polybar
+```
+font-3 = FontAwesome:pixelsize=14;0
+```
+
+## Module
+
+```
+[module/weather]
+type = custom/script
+interval = 10
+format = <label>
+format-prefix = " "
+format-prefix-foreground = ${colors.foreground-alt}
+exec = ~/.config/polybar/weather
+```
