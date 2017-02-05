@@ -5,6 +5,7 @@
 - [Unread mail (IMAP)](#unread-mail-imap)
 - [Weather](#weather)
 - [Redshift](#redshift)
+- [Hamster Time Tracker](#hamster-time-tracker)
 
 ----------------------------------------
 
@@ -200,7 +201,45 @@ fi
 type = custom/script
 interval = 5
 
-exec = ~/.config/polybar/redshift
+exec = ~/.config/polybar/redshift.sh
+```
+
+----------------------------------------
+
+# Hamster Time Tracker
+![hamster](http://i.imgur.com/M0GAdSn.png)
+
+## Dependencies
+* [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
+* [hamster-time-tracker](https://projecthamster.wordpress.com/)
+
+Note: Not yet tried with the new [Project Hamster Reboot](http://projecthamster.org/project-hamster-reboot.html).
+
+## Setup
+* Create `~/.config/polybar/hamster.sh` script
+```bash
+#!/bin/bash
+
+activity=$(hamster current | cut -d' ' -f 3- | sed 's/@.* / - /')
+
+# Foreground color formatting tags are optional
+if [[ -n $activity ]]; then
+    echo "%{F#B48EAD}$activity"    # Match icon color
+else
+    echo "%{F#65737E}No Activity"  # Greyed out
+fi
+```
+
+## Module
+```ini
+[module/hamster]
+type = custom/script
+interval = 2
+
+exec = ~/.config/polybar/hamster.sh
+
+format-prefix = " "
+format-prefix-foreground = ${colors.magenta}
 ```
 
 ----------------------------------------
