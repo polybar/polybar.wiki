@@ -1,3 +1,13 @@
+# Contents
+- [Archlinux updates](#archlinux-updates)
+- [OpenVPN](#openvpn)
+- [Per-core Temparatures](#per-core-temperatures)
+- [Unread mail (IMAP)](#unread-mail-imap)
+- [Weather](#weather)
+- [Redshift](#redshift)
+
+----------------------------------------
+
 # Archlinux updates
 
 ![pkg](http://ptpb.pw/IgGS.png)
@@ -10,7 +20,6 @@
 ## Setup
 * Create ``.config/polybar/pkg.sh`` script
 ```
-cat << EOF > $HOME/.config/polybar/pkg.sh
 #!/bin/bash
 pac=$(checkupdates | wc -l)
 aur=$(cower -u | wc -l)
@@ -20,10 +29,7 @@ if [[ "$check" != "0" ]]
 then
     echo "$pac %{F#5b5b5b}%{F-} $aur"
 fi
-EOF
-chmod +x .config/polybar/pkg.sh
 ```
-
 
 * Add awesome font in polybar
 ```
@@ -48,6 +54,8 @@ exec-if = "ping -q -w 2 -c 1 176.34.135.167 > /dev/null"
 1 check with duckduckgo.com if you're connected to internet  
 2 check if there are updates  
 3 if yes, it prints left side : pacman updates, right side : aur updates  
+
+----------------------------------------
 
 # openVPN
 
@@ -76,6 +84,8 @@ format-underline = #268bd2
 format-prefix = " "
 format-prefix-foreground = #5b
 ```
+
+----------------------------------------
 
 # Per-core Temperatures
 
@@ -106,7 +116,9 @@ format-prefix = " "
 format-prefix-foreground = ${colors.foreground-alt}
 ```
 
-# Unread mails (gmail)
+----------------------------------------
+
+# Unread mail (IMAP)
 ![mail](http://i.imgur.com/NOOU5hG.png)
 
 ## Dependencies
@@ -124,7 +136,6 @@ obj.login('email','pass') # write your email and password
 obj.select()
 print(len(obj.search(None, 'UnSeen')[1][0].split()))
 ```
-
 
 * Add awesome font in polybar
 ```
@@ -144,7 +155,9 @@ exec = ~/.config/polybar/mail
 ```
 
 ## Attention
-You must allow less secure apps (https://myaccount.google.com/security#connectedapps)
+For Gmail, you must allow less secure apps (https://myaccount.google.com/security#connectedapps)
+
+----------------------------------------
 
 # Weather
 ![weather](http://i.imgur.com/RsIIphP.png)
@@ -152,6 +165,7 @@ You must allow less secure apps (https://myaccount.google.com/security#connected
 ## Dependencies
 
 * [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
+* An OpenWeatherMap API key [available here](https://openweathermap.org/appid).
 
 ## Setup
 * Create ``.config/polybar/weather`` script
@@ -161,7 +175,7 @@ You must allow less secure apps (https://myaccount.google.com/security#connected
 import urllib.request, json
 
 city = "Kiev"
-api_key = "your api key" # you must register on OpenWeatherMap to get your own api key 
+api_key = "your api key" 
 
 weather = eval(str(urllib.request.urlopen("http://api.openweathermap.org/data/2.5/weather?q={}&APPID={}".format(city, api_key)).read())[2:-1])
 
@@ -170,7 +184,6 @@ temp = int(float(weather["main"]["temp"]) - 272.15)
 
 print("%s, %i °C" % (info, temp))
 ```
-
 
 * Add awesome font in polybar
 ```
@@ -188,3 +201,5 @@ format-prefix = " "
 format-prefix-foreground = ${colors.foreground-alt}
 exec = ~/.config/polybar/weather
 ```
+
+----------------------------------------
