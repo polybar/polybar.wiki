@@ -6,7 +6,7 @@
 - [Weather](#weather)
 - [Redshift](#redshift)
 - [Hamster Time Tracker](#hamster-time-tracker)
-- [Music Player - Track info (MPRIS)]
+- [Music Player - Basic track info (MPRIS)](#music-player-basic-track-info-mpris)
 
 ----------------------------------------
 
@@ -245,7 +245,7 @@ format-prefix-foreground = ${colors.magenta}
 
 ----------------------------------------
 
-# Music Player info (MPRIS)
+# Music Player - Basic track info (MPRIS)
 ![mpris](http://i.imgur.com/3W0zAtq.png)
 
 ## Dependencies
