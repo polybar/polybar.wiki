@@ -9,17 +9,15 @@
 ----------------------------------------
 
 # Archlinux updates
-
 ![pkg](http://ptpb.pw/IgGS.png)
 
 ## Dependencies
-
 * [aur: cower](https://aur.archlinux.org/packages/cower/)
 * [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
 
 ## Setup
-* Create ``.config/polybar/pkg.sh`` script
-```
+* Create `~/.config/polybar/pkg.sh` script
+```bash
 #!/bin/bash
 pac=$(checkupdates | wc -l)
 aur=$(cower -u | wc -l)
@@ -31,14 +29,8 @@ then
 fi
 ```
 
-* Add awesome font in polybar
-```
-font-3 = FontAwesome:pixelsize=14;0
-```
-
 ## Module
-
-```
+```ini
 [module/pkg]
 type = custom/script
 interval = 1200
@@ -50,7 +42,6 @@ exec-if = "ping -q -w 2 -c 1 176.34.135.167 > /dev/null"
 ```
 
 ## How it works
-
 1 check with duckduckgo.com if you're connected to internet  
 2 check if there are updates  
 3 if yes, it prints left side : pacman updates, right side : aur updates  
@@ -58,22 +49,12 @@ exec-if = "ping -q -w 2 -c 1 176.34.135.167 > /dev/null"
 ----------------------------------------
 
 # openVPN
-
 ![vpn](http://ptpb.pw/GktG.png)
 
 ## Dependencies
-
 * [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
 
-## Setup
-
-* Add awesome font in polybar
-```
-font-3 = FontAwesome:pixelsize=14;0
-```
-
 ## Module
-
 ```
 [module/vpncheck]
 type = custom/script
@@ -88,26 +69,17 @@ format-prefix-foreground = #5b
 ----------------------------------------
 
 # Per-core Temperatures
-
 ![core-temps](http://i.imgur.com/0Gfq4o5.png)
 
 ## Dependencies
-
 * [lm_sensors](https://archlinux.org/packages/lm_sensors)
 * [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
 
 ## Setup
-
 * [Configure lm_sensors](https://wiki.archlinux.org/index.php/lm_sensors)
 
-* Add awesome font in polybar
-```
-font-3 = FontAwesome:pixelsize=14;0
-```
-
 ## Module
-
-```
+```ini
 [module/coretemps]
 type = custom/script
 exec-if = sensors
@@ -122,12 +94,11 @@ format-prefix-foreground = ${colors.foreground-alt}
 ![mail](http://i.imgur.com/NOOU5hG.png)
 
 ## Dependencies
-
 * [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
 
 ## Setup
-* Create ``.config/polybar/mail`` script
-```
+* Create `~/.config/polybar/mail` script
+```python
 #!/usr/bin/python
 
 import imaplib
@@ -137,14 +108,8 @@ obj.select()
 print(len(obj.search(None, 'UnSeen')[1][0].split()))
 ```
 
-* Add awesome font in polybar
-```
-font-3 = FontAwesome:pixelsize=14;0
-```
-
 ## Module
-
-```
+```ini
 [module/mail]
 type = custom/script
 interval = 10
@@ -163,13 +128,12 @@ For Gmail, you must allow less secure apps (https://myaccount.google.com/securit
 ![weather](http://i.imgur.com/RsIIphP.png)
 
 ## Dependencies
-
 * [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
 * An OpenWeatherMap API key [available here](https://openweathermap.org/appid).
 
 ## Setup
-* Create ``.config/polybar/weather`` script
-```
+* Create `~/.config/polybar/weather` script
+```python
 #!/bin/python
 
 import urllib.request, json
@@ -185,14 +149,8 @@ temp = int(float(weather["main"]["temp"]) - 272.15)
 print("%s, %i °C" % (info, temp))
 ```
 
-* Add awesome font in polybar
-```
-font-3 = FontAwesome:pixelsize=14;0
-```
-
 ## Module
-
-```
+```ini
 [module/weather]
 type = custom/script
 interval = 10
@@ -200,6 +158,49 @@ format = <label>
 format-prefix = " "
 format-prefix-foreground = ${colors.foreground-alt}
 exec = ~/.config/polybar/weather
+```
+
+----------------------------------------
+
+# Redshift
+![redshift](http://i.imgur.com/Qbd09T0.png)
+
+## Dependencies
+* [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
+* [redshift](http://jonls.dk/redshift/)
+
+## Setup
+* Create `~/.config/polybar/redshift.sh` script
+```bash
+#!/bin/bash
+
+icon=""
+
+pgrep -x redshift &> /dev/null
+if [[ $? -eq 0 ]]; then
+    temp=$(redshift -p 2>/dev/null | grep temp | cut -d' ' -f3)
+    temp=${temp//K/}
+fi
+
+# OPTIONAL: Append ' ${temp}K' after $icon
+if [[ $temp -ge 5000 ]]; then
+    echo "%{F#8FA1B3}$icon"      # Blue
+elif [[ $temp -ge 4000 ]]; then
+    echo "%{F#EBCB8B}$icon"      # Yellow
+elif [[ $temp -lt 4000 ]]; then
+    echo "%{F#D08770}$icon"      # Orange
+else
+    echo "%{F#65737E}$icon"      # Greyed out (Not running)
+fi
+```
+
+## Module
+```ini
+[module/redshift]
+type = custom/script
+interval = 5
+
+exec = ~/.config/polybar/redshift
 ```
 
 ----------------------------------------
