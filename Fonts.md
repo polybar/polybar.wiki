@@ -46,3 +46,14 @@ You might get better results for some fonts if you turn off antialiasing:
 ~~~ dosini
 font-0 = "myfont:antialias=false"
 ~~~
+
+### Icon Fonts
+Icons can be provided in the form of text characters. Popular icon fonts include:
+- [FontAwesome](http://fontawesome.io/) - SIL OFL 1.1
+- [Material icons](https://material.io/icons/) - Apache 2.0
+- [IcoMoon](https://icomoon.io/app/#/select/library) - Custom/Mixed Licenses
+- [Nerd Patched Fonts](https://github.com/ryanoasis/nerd-fonts) - Mixed Licenses
+
+Most icon fonts make use of the Private Use Area unicode block and can conflict. Setting system priority via FontConfig may be preferable. After defining a font as explained above, [formatting tags](https://github.com/jaagr/polybar/wiki/Formatting#format-tags) can be used. Order of font definitions can also affect precedance.
+
+[GNOME Character Map](https://en.wikipedia.org/wiki/GNOME_Character_Map) - `gucharmap` - is a convenient utility for browsing selected fonts. Filter `View > By Unicode Block + Show only glyphs from this font` and navigate to Private Use Area.
