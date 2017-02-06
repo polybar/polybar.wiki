@@ -7,6 +7,11 @@ This module shows volume and mute state for ALSA mixers. It should work with pul
 [module/volume]
 type = internal/volume
 
+; Soundcard to be used
+master-soundcard = default
+speaker-soundcard = default
+headphone-soundcard = default
+
 ; Name of the master mixer
 ; Default: Master
 master-mixer = Master
