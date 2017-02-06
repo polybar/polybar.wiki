@@ -176,6 +176,8 @@ exec = ~/.config/polybar/weather
 ```bash
 #!/bin/bash
 
+# Specifying the icon(s) in the script
+# This allows us to change its appearance conditionally
 icon=""
 
 pgrep -x redshift &> /dev/null
@@ -185,15 +187,16 @@ if [[ $? -eq 0 ]]; then
 fi
 
 # OPTIONAL: Append ' ${temp}K' after $icon
-if [[ $temp -ge 5000 ]]; then
-    echo "%{F#8FA1B3}$icon"      # Blue
+if [[ -z $temp ]]; then
+    echo "%{F#65737E}$icon"       # Greyed out (not running)
+elif [[ $temp -ge 5000 ]]; then
+    echo "%{F#8FA1B3}$icon"       # Blue
 elif [[ $temp -ge 4000 ]]; then
-    echo "%{F#EBCB8B}$icon"      # Yellow
-elif [[ $temp -lt 4000 ]]; then
-    echo "%{F#D08770}$icon"      # Orange
+    echo "%{F#EBCB8B}$icon"       # Yellow
 else
-    echo "%{F#65737E}$icon"      # Greyed out (Not running)
+    echo "%{F#D08770}$icon"       # Orange
 fi
+
 ```
 
 ## Module
