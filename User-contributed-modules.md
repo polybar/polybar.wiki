@@ -7,6 +7,7 @@
 - [Redshift](#redshift)
 - [Hamster Time Tracker](#hamster-time-tracker)
 - [Music Player - Basic track info (MPRIS)](#music-player---basic-track-info-mpris)
+- [Qmmp - info & control](#qmmp---info--control)
 
 ----------------------------------------
 
