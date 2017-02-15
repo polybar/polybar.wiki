@@ -1,7 +1,7 @@
 # Contents
 - [Archlinux updates](#archlinux-updates)
 - [OpenVPN](#openvpn)
-- [Per-core Temparatures](#per-core-temperatures)
+- [Per-core Temperatures](#per-core-temperatures)
 - [Unread mail (IMAP)](#unread-mail-imap)
 - [Weather](#weather)
 - [Redshift](#redshift)
