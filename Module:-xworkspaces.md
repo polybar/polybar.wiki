@@ -2,7 +2,6 @@
 
 Things to be done:
 - Occupied state
-- Urgent state
 - Filtering (only display workspaces with defined name/index/range)
 
 ---
