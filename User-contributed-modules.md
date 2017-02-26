@@ -345,7 +345,7 @@ label = %output%
 tail = true
 interval = 0
 ; Start or reset the timer
-click-left = if [ -e ~/.pomodoro_session ]; then rm ~/.pomodoro_session; else echo "25 5" ~/.pomodoro_session; fi
+click-left = if [ -e ~/.pomodoro_session ]; then rm ~/.pomodoro_session; else echo "25 5" > ~/.pomodoro_session; fi
 ; Increase pomodoro time
 click-right = echo "$((`cut .pomodoro_session -d ' ' -f 1`+5)) 5" > .pomodoro_session
 ; Reduce pomodoro time
