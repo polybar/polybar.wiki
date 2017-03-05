@@ -9,7 +9,7 @@
 - [Music Player - Basic track info (MPRIS)](#music-player---basic-track-info-mpris)
 - [Qmmp - info & control](#qmmp---info--control)
 - [Pomodoro](#pomodoro-timer)
-- [Trash](#Trash)
+- [Trash](#trash)
 
 ----------------------------------------
 
@@ -360,7 +360,7 @@ click-middle = echo "$((`cut .pomodoro_session -d ' ' -f 1`-5)) 5" > .pomodoro_s
 ----------------------------------------
 
 # Trash
-![Trash](http://imgur.com/a/heHGg.png)  
+![trash](http://imgur.com/a/heHGg.png)  
 
 ## Dependencies
 * Sound event "trash-empty.oga" (if want)
