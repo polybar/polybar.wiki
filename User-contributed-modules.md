@@ -9,7 +9,7 @@
 - [Music Player - Basic track info (MPRIS)](#music-player---basic-track-info-mpris)
 - [Qmmp - info & control](#qmmp---info--control)
 - [Pomodoro](#pomodoro-timer)
-- [Trash](Trash)
+- [Trash](#Trash)
 
 ----------------------------------------
 
