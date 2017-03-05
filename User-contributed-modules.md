@@ -360,10 +360,10 @@ click-middle = echo "$((`cut .pomodoro_session -d ' ' -f 1`-5)) 5" > .pomodoro_s
 ----------------------------------------
 
 # Trash
-![pkg](http://imgur.com/a/heHGg.png)  
+![Trash](http://imgur.com/a/heHGg.png)  
 
 ## Dependencies
-* [Sound event "trash-empty.oga" (if want)]
+* Sound event "trash-empty.oga" (if want)
 * [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
 
 ## Setup
