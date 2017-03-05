@@ -410,7 +410,7 @@ fi
 [module/trash]
 interval = 1
 type = custom/script
-exec = ~/.config/polybar/scripts/trash
+exec = ~/.config/polybar/trash
 format-prefix = " "
 click-right = rm -rf ~/.local/share/Trash/files/* ;exec paplay ~/.sounds/freedesktop/stereo/trash-empty.oga
 click-left = pcmanfm ~/.local/share/Trash/files
