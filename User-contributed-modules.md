@@ -361,7 +361,6 @@ click-middle = echo "$((`cut .pomodoro_session -d ' ' -f 1`-5)) 5" > .pomodoro_s
 
 # Trash
 ![pkg](http://imgur.com/a/heHGg.png)  
-![pkg](http://imgur.com/a/TNQJR.png)
 
 ## Dependencies
 * [Sound event "trash-empty.oga" (if want)]
