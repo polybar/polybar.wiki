@@ -417,5 +417,5 @@ click-left = pcmanfm ~/.local/share/Trash/files
 ```
 
 ## How it works
-1 click-left open Trash
+1 click-left open Trash;
 2 click-right clean the trash
