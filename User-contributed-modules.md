@@ -10,6 +10,7 @@
 - [Qmmp - info & control](#qmmp---info--control)
 - [Pomodoro](#pomodoro-timer)
 - [Trash](#trash)
+- [Bitcoin](#bitcoin)
 
 ----------------------------------------
 
@@ -418,3 +419,36 @@ click-left = pcmanfm ~/.local/share/Trash/files
 ## How it works
 * Click-left open trash
 * Click-right clean the trash
+
+----------------------------------------
+
+# Bitcoin
+![bitcoin](https://i.imgur.com/ujzMySF.png)
+
+## Dependencies
+* [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
+
+## Setup
+* Create `~/.config/polybar/bitcoin` script
+```python
+#!/usr/bin/env python3
+
+import requests
+
+r = requests.get('https://api.kraken.com/0/public/Ticker?pair=BTCEUR');
+ticker = r.json()
+
+print('%.2f€' % float(ticker['result']['XXBTZEUR']['c'][0]))
+```
+
+## Module
+```ini
+[module/bitcoin]
+type = custom/script
+interval = 10
+format = <label>
+format-prefix = " "
+tail = true
+format-prefix-foreground = ${colors.foreground-alt}
+exec = ~/.config/polybar/bitcoin
+```
