@@ -45,7 +45,7 @@ sudo dnf install cairo-devel xcb-proto xcb-util-devel xcb-util-wm-devel xcb-util
 ################################
 
 # i3
-# doesn't appear to actually require i3 to build
+sudo dnf install i3-ipc jsoncpp-devel
 
 # Volume
 sudo dnf install alsa-lib-devel
