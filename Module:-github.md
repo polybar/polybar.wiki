@@ -13,7 +13,7 @@ token = ${file:/path/to/file/containing/github/access.token}
 ; Accessing an access token stored in an environment variable
 token = ${env:GITHUB_ACCESS_TOKEN}
 
-; Weather empty notifications should be displayed or not
+; Whether empty notifications should be displayed or not
 empty-notifications = false
 ~~~
 
