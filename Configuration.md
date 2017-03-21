@@ -3,7 +3,7 @@ The parameters below are using the default values unless stated otherwise. If th
 ## Syntax and DSL
 The configuration uses the [INI file format](https://en.wikipedia.org/wiki/INI_file).
 
-~~~ ini
+~~~ dosini
 [section/name]
 str = My string
 bool = true
@@ -21,7 +21,7 @@ mylist-2 = value
 ~~~
 
 ## Referencing values
-~~~ ini
+~~~ dosini
 ; You can reference a value in another section using:
 key = ${section.key}
 
@@ -48,7 +48,7 @@ key = ${file:/absolute/file/path:fallback value}
 ## Inheritance
 Values can be inherit from another section by defining the parameter `inherit = section/base`.
 All undefined keys will be cloned.
-~~~ ini
+~~~ dosini
 [section/base]
 foo = 1
 bar = 0.15
@@ -66,7 +66,7 @@ baz = false
 ~~~
 
 ## Custom variables
-~~~ ini
+~~~ dosini
 ; You can create your own local variables, for example:
 [colors]
 black = #000
@@ -96,7 +96,7 @@ exec = ${root.myscript-command}
 ~~~
 
 ## Bar settings
-~~~ ini
+~~~ dosini
 [bar/mybar]
 ; Use the following command to list available outputs:
 ; If unspecified, the application will pick the first one it finds.
@@ -140,6 +140,8 @@ foreground = #000
 background-0 = 
 
 ; Value used for drawing rounded corners
+; Individual top/bottom values can be defined using:
+;   radius-{top,bottom}
 radius = 0.0
 
 ; Under-/overline pixel size and argb color
@@ -270,7 +272,7 @@ double-click-right =
 
 
 ## Global WM settings
-~~~ ini
+~~~ dosini
 [global/wm]
 ; Adjust the _NET_WM_STRUT_PARTIAL top value
 ;   Used for top aligned bars
@@ -282,7 +284,7 @@ margin-top = 0
 ~~~
 
 ## Application settings
-~~~ ini
+~~~ dosini
 [settings]
 ; The throttle settings lets the eventloop swallow up til X events
 ; if they happen within Y millisecond after first event was received.
