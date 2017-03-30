@@ -1,6 +1,8 @@
 This module executes the defined script and displays its output.
 
-**NOTE**: The module will wait for the script to finish until updating its contents. If you are launching an application, make sure you are sending it to the background by appending `&` after the line that executes the application.
+**NOTES**: The module will wait for the script to finish until updating its contents. If you are launching an application, make sure you are sending it to the background by appending `&` after the line that executes the application.
+
+If you want that your module disappear from the bar in some case your output have to be created with `echo ""` Otherwise an outdated output is still on the bar. See [#504](https://github.com/jaagr/polybar/issues/504).
 
 ### Basic settings
 ~~~ ini
