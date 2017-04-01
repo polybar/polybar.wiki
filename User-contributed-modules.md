@@ -229,7 +229,7 @@ Note: Not yet tried with the new [Project Hamster Reboot](http://projecthamster.
 ```bash
 #!/bin/bash
 
-activity=$(hamster current | cut -d' ' -f 3- | sed 's/@.* / - /')
+activity=$(hamster current 2> /dev/null | cut -d' ' -f 3- | sed 's/@.* / - /')
 
 # Foreground color formatting tags are optional
 if [[ -n $activity ]]; then
