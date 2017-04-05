@@ -54,11 +54,13 @@ format-discharging = <ramp-capacity> <label-discharging>
 ; Available tokens:
 ;   %percentage% (default)
 ;   %time%
+;   %consumption% (shows current charge rate in watts)
 label-charging = Charging %percentage%%
 
 ; Available tokens:
 ;   %percentage% (default)
 ;   %time%
+;   %consumption% (shows current discharge rate in watts)
 label-discharging = Discharging %percentage%%
 
 ; Available tokens:
