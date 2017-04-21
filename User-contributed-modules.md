@@ -640,7 +640,7 @@ scroll-down = ~/.config/polybar/pavolume.sh --down
 ----------------------------------------
 
 # moc - info & control
-![mocp](http://imgur.com/a/0LLkd)
+![mocp](https://i.imgur.com/cIcVcxy.png)
 
 ## Setup
 * Create `~/.config/polybar/mocp` script
