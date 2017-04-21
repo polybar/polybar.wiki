@@ -12,6 +12,7 @@
 - [Trash](#trash)
 - [Bitcoin](#bitcoin)
 - [pulseaudio volume](#pulseaudio-volume)
+- [moc - info & control](#moc---info--control)
 
 ----------------------------------------
 
@@ -635,3 +636,40 @@ click-left = ~/.config/polybar/pavolume.sh --togmute
 scroll-up = ~/.config/polybar/pavolume.sh --up
 scroll-down = ~/.config/polybar/pavolume.sh --down
 ```
+
+----------------------------------------
+
+# moc - info & control
+![mocp](http://imgur.com/a/0LLkd)
+
+## Setup
+* Create `~/.config/polybar/mocp` script
+```python
+#!/usr/bin/python
+
+import subprocess
+
+song = stdoutdata = subprocess.getoutput("mocp -Q %song")
+album = stdoutdata = subprocess.getoutput("mocp -Q %album")
+artist = stdoutdata = subprocess.getoutput("mocp -Q %artist")
+print(song + " by " + artist + " on " + album)
+
+```
+
+## Module
+```ini
+[module/mocp]
+type = custom/script
+interval = 1
+format = <label>
+format-prefix = "  "
+exec = ~/.config/polybar/mocp
+click-left = mocp -f
+click-right = mocp -r
+click-middle = mocp -P
+```
+
+## How it works
+* Click-left Next song in playlist
+* Click-right Previous song in playlist
+* Middle-Click Pause MoC
