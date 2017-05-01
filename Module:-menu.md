@@ -18,7 +18,7 @@ type = custom/menu
 menu-0-0 = Browsers
 menu-0-0-exec = menu-open-1
 menu-0-2 = Multimedia
-menu-0-2-exec = menu-open-3
+menu-0-2-exec = menu-open-2
 
 menu-1-0 = Firefox
 menu-1-0-exec = firefox &
