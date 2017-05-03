@@ -97,7 +97,8 @@ format-prefix-foreground = ${colors.foreground-alt}
 ```
 
 # Per-core Temperatures - more elaborate colors
-![core-temps-second](http://imgur.com/a/UU0aG)
+![core-temps-second-one](http://i.imgur.com/oDbNKJc.png)
+![core-temps-second-two](http://i.imgur.com/FIEDJbI.png)
 
 ## Setup
 * Create `~/.config/polybar/tempcores.sh` script
