@@ -97,7 +97,7 @@ format-prefix-foreground = ${colors.foreground-alt}
 ```
 
 # Per-core Temperatures - more elaborate colors
-![core-temps](http://imgur.com/a/DOZqJ)
+![core-temps-second](http://imgur.com/a/DOZqJ)
 
 ## Setup
 * Create `~/.config/polybar/tempcores.sh` script
@@ -153,6 +153,7 @@ interval = 1
 exec-if = sensors
 exec = ~/.config/polybar/tempcores.sh
 ```
+
 ----------------------------------------
 
 # Unread mail (IMAP)
