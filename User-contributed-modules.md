@@ -734,3 +734,45 @@ click-middle = mocp -P
 * Click-left Next song in playlist
 * Click-right Previous song in playlist
 * Middle-Click Pause MoC
+
+----------------------------------------
+
+# anews
+![anews](http://i.imgur.com/FKZcpb6.png)
+#  Show most recent archlinux news item in polybar
+## Dependencies
+* [python-feedparser](https://github.com/kurtmckee/feedparser//)
+
+
+## Setup
+* Create `~/.config/polybar/anews.py` script
+```python
+#!/usr/bin/python
+# Depends on python-feedparser
+# Read Arch Linux RSS news; 
+
+import feedparser
+from subprocess import call
+import re
+import textwrap
+
+
+d = feedparser.parse("https://www.archlinux.org/feeds/news/")
+
+for f in range(0,1):
+    print( d.entries[f].title, )
+    xy = d.entries[f].title
+```
+
+## Module
+```ini
+[module/anews]
+type = custom/script
+interval = 1200
+format = <label> 
+format-underline = #0a6cf5
+label = "%output%"
+exec = .config/polybar/anews.py
+```
+
+----------------------------------------
