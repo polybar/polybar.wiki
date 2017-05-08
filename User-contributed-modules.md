@@ -747,8 +747,7 @@ click-middle = mocp -P
 
 
 ## Setup
-* Create `~/.config/polybar/anews.py` script as below
-* Then `chmod +x ~/.config/polybar/anews.py`
+* Create `~/.config/polybar/anews.py` script 
 ```python
 #!/usr/bin/python
 # Depends on python-feedparser
@@ -766,7 +765,7 @@ for f in range(0,1):
     print( d.entries[f].title, )
     xy = d.entries[f].title
 ```
-
+* Then `chmod +x ~/.config/polybar/anews.py`
 ## Module
 ```ini
 [module/anews]
