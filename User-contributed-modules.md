@@ -13,7 +13,7 @@
 - [Bitcoin](#bitcoin)
 - [pulseaudio volume](#pulseaudio-volume)
 - [moc - info & control](#moc---info--control)
-- [anews](#Latest--Archlinux--News--Item)
+- [anews](#anews)
 
 ----------------------------------------
 
