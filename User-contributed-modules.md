@@ -747,7 +747,7 @@ click-middle = mocp -P
 
 
 ## Setup
-* Create `~/.config/polybar/anews.py` script 
+* Create `~/.config/polybar/anews.py` script as below
 * Then `chmod +x ~/.config/polybar/anews.py`
 ```python
 #!/usr/bin/python
