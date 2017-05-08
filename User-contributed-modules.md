@@ -739,7 +739,7 @@ click-middle = mocp -P
 ----------------------------------------
 
 # anews
-#  Show most recent archlinux news item in polybar
+##  Show most recent archlinux news item 
 ![anews](http://i.imgur.com/FKZcpb6.png)
 
 ## Dependencies
