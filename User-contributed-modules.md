@@ -739,8 +739,9 @@ click-middle = mocp -P
 ----------------------------------------
 
 # anews
-![anews](http://i.imgur.com/FKZcpb6.png)
 #  Show most recent archlinux news item in polybar
+![anews](http://i.imgur.com/FKZcpb6.png)
+
 ## Dependencies
 * [python-feedparser](https://github.com/kurtmckee/feedparser//)
 
