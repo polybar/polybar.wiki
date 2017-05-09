@@ -35,6 +35,9 @@ interval = 2
 ;   <icon-seekb>
 ;   <icon-seekf>
 format-online = <icon-prev> <icon-seekb> <icon-stop> <toggle> <icon-seekf> <icon-next>  <icon-repeat> <icon-random>  <bar-progress> <label-time>  <label-song>
+;format-playing = ${self.format-online}
+;format-paused = ${self.format-online}
+;format-stopped = ${self.format-online}
 
 ; Available tags:
 ;   <label-offline>
