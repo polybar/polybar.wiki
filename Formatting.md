@@ -151,6 +151,11 @@ _TODO: Extend section_
 %{B#f00 F#000} black text on red background %{B- F-}
 ~~~
 
+### Reverse back-/foreground colors `%{R}`
+~~~
+black bg, white fg %{R} white bg, black fg
+~~~
+
 ### Underline color `%{u}`
 ~~~
 %{u#ff9900 +u} orange underline %{u#0000ff} blue underline %{u-} default underline color %{-u} underline disabled
