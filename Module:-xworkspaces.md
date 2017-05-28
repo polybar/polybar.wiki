@@ -47,9 +47,9 @@ icon-default = ♟
 
 ; Available tags:
 ;   <label-monitor>
-;   <label> - gets replaced with <label-(active|urgent|occupied|empty)>
-; Default: <label>
-format = <label>
+;   <label-state> - gets replaced with <label-(active|urgent|occupied|empty)>
+; Default: <label-state>
+format = <label-state>
 
 ; Available tokens:
 ;   %name%
