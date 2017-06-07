@@ -14,7 +14,7 @@ $ polybar-msg [-p pid] hook ipc 1
 
 ~~~ ini
 [module/subscriber]
-type = internal/ipc
+type = custom/ipc
 
 ; Define the command to be executed when the hook is triggered
 ; Available tokens:
