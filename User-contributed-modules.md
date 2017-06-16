@@ -15,6 +15,7 @@
 - [moc - info & control](#moc---info--control)
 - [anews](#anews)
 - [Compton](#Compton)
+- [cmus](#cmus)
 
 ----------------------------------------
 
@@ -829,4 +830,47 @@ type = custom/script
 exec = ~/.config/polybar/compton.sh
 click-left = ~/.config/polybar/compton-toggle.sh
 interval = 5
+```
+
+# cmus
+![cmus module](http://i.imgur.com/DhnQFrC.png)
+
+## Dependencies
+* [cmus](cmus.github.io)
+
+## Setup
+Create `~/.config/polybar/cmus.sh` script. The script prepends a 0, to keep the total output length constant.
+
+```bash
+#!/bin/bash
+
+prepend_zero () {
+    seq -f "%02g" $1 $1
+}
+
+artist=$(echo -n $(cmus-remote -C status | grep artist | cut -c 12-))
+song=$(echo -n $(cmus-remote -C status | grep title | cut -c 11-))
+
+position=$(cmus-remote -C status | grep position | cut -c 10-)
+minutes1=$(prepend_zero $(($position / 60)))
+seconds1=$(prepend_zero $(($position % 60)))
+
+duration=$(cmus-remote -C status | grep duration | cut -c 10-)
+minutes2=$(prepend_zero $(($duration / 60)))
+seconds2=$(prepend_zero $(($duration % 60)))
+
+echo -n "$artist  -  $song [$minutes1:$seconds1 / $minutes2:$seconds2]"
+```
+
+## Module
+```ini
+[module/cmus]
+type = custom/script
+
+exec = sh ~/.config/polybar/cmus.sh
+exec-if = pgrep -x cmus
+interval = 1
+
+click-left = cmus-remote --pause
+click-right = cmus-remote --stop
 ```
