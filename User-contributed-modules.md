@@ -836,7 +836,7 @@ interval = 5
 ![cmus module](http://i.imgur.com/DhnQFrC.png)
 
 ## Dependencies
-* [cmus](cmus.github.io)
+* [cmus](http://cmus.github.io/)
 
 ## Setup
 Create `~/.config/polybar/cmus.sh` script. The script prepends a 0, to keep the total output length constant.
