@@ -849,7 +849,7 @@ prepend_zero () {
 }
 
 artist=$(echo -n $(cmus-remote -C status | grep artist -m 1 | cut -c 12-))
-song=$(echo -n $(cmus-remote -C status | grep title | cut -c 11-))
+song=$(echo -n $(cmus-remote -C status | grep title -m 1 | cut -c 11-))
 
 position=$(cmus-remote -C status | grep position | cut -c 10-)
 minutes1=$(prepend_zero $(($position / 60)))
