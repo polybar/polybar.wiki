@@ -14,7 +14,7 @@
 - [pulseaudio volume](#pulseaudio-volume)
 - [moc - info & control](#moc---info--control)
 - [anews](#anews)
-- [Compton](#Compton)
+- [Compton](#compton)
 - [cmus](#cmus)
 
 ----------------------------------------
