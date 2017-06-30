@@ -32,7 +32,7 @@ headphone-id = 9
 
 ; Use volume mapping (similar to amixer -M and alsamixer), where the increase in volume is linear to the ear
 ; Default: false
-mapping = true
+mapped = true
 ~~~
 
 ### Additional formatting
