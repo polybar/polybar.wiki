@@ -1,6 +1,9 @@
 This module executes the defined script and displays its output.
 
-**NOTES**: The module will wait for the script to finish until updating its contents. If you are launching an application, make sure you are sending it to the background by appending `&` after the line that executes the application.
+**NOTES**:  
+The module will wait for the script to finish until updating its contents. If you are launching an application, make sure you are sending it to the background by appending `&` after the line that executes the application.  
+If your script is using an infinite loop in combination with `tail = true`, the `exec-if` condition is only checked until it evaluates to true for the first time, because it is only checked before running the `exec` command and since the `exec` command never returns (because of the infinite loop), `exec-if` is never evaluated again, once the `exec` command is running. So if the `exec-if` condition at some point, while the infinite loop is running, would evaluate to false the script will not suddenly stop running and the module will not disappear.
+
 
 If you want that your module disappear from the bar in some case your output have to be created with `echo ""` Otherwise an outdated output is still on the bar. See [#504](https://github.com/jaagr/polybar/issues/504).
 
