@@ -1,3 +1,4 @@
+
 Make sure you read the [Configuration wiki page](https://github.com/jaagr/polybar/wiki/Configuration).
 
 ## Formats
@@ -139,7 +140,16 @@ Polybar has built-in support for basic lemonbar tags.
 
 **NOTE**: The `%{U}` tag has been replaced by `%{u#hex}` and `%{o#hex}` to allow changing under-/overline color independently.
 
-_TODO: Extend section_
+A script that is called from a `custom/script` module can wrap its output (or parts of it) in these format tags to 
+change how polybar displays the text in between them.
+
+Of course you can use the format tags inside other modules also, but since most `format-` field have their own 
+`foreground`, `background`, etc suffixes, this often is not necessary. One use case is to style only parts of a label, for
+example if in the volume module you wanted to only display the percentage in a certain color but not the percent sign, 
+you could use the foreground tag like this:
+~~~dosini
+label-volume = %{F#f00}%percentage%%{F-}%
+~~~
 
 ### Foreground color `%{F}`
 ~~~
