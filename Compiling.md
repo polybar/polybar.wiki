@@ -40,6 +40,29 @@ libcurl4-openssl-dev
 sudo apt install cmake cmake-data libcairo2-dev libxcb1-dev libxcb-ewmh-dev libxcb-icccm4-dev libxcb-image0-dev libxcb-randr0-dev libxcb-util0-dev libxcb-xkb-dev pkg-config python-xcbgen xcb-proto libxcb-xrm-dev i3-wm libasound2-dev libmpdclient-dev libiw-dev libcurl4-openssl-dev
 ~~~
 
+#### Version Mismatch between `xcb-proto` and `libxcb-randr0-dev`
+As was discovered in [#644](https://github.com/jaagr/polybar/issues/644), when using Ubuntu 17.04 (and possibly others), The `xcb-proto` version does not match the version of the `libxcb-*` packages, especially `libxcb-randr0-dev`. This creates problems with the header files. If you get the following or a similar compiler error, this fix may be for you:
+~~~
+lib/xpp/include/xpp/proto/randr.hpp:3026:42: error: use of undeclared identifier 'xcb_randr_get_monitors_reply'; did you mean 'xcb_randr_get_providers_reply'?
+~~~
+To fix this you will need to downgrade to `xcb-proto` to version `1.11-1`, I didn't have any luck with using `apt` to downgrade, so I grabbed the source files from [launchpad](https://launchpad.net/ubuntu/+source/xcb-proto/1.11-1) and compiled from source.
+You have to get both `xcb-proto_1.11.orig.tar.gz` and `xcb-proto_1.11-1.diff.gz`.
+
+Now remove the already installed `xcb-proto` package and run the following command inside the folder where you downloaded the files to. This will compile `xcb-proto-1.11-1` and install it on your system.
+~~~bash
+tar -xzvf xcb-proto_1.11.orig.tar.gz
+gzip -d xcb-proto_1.11-1.diff.gz
+cd xcb-proto-1.11
+patch -p1 <../xcb-proto_1.11-1.diff
+./configure
+make
+sudo make install
+~~~
+Note that it will not be installed via `apt` and thus to uninstall you'll need to run `sudo make uninstall` from within the `xcb-proto-1.11` folder.
+
+Now you should be able to compile polybar without problems, just clear the build directory first.
+
+
 ### Fedora build dependencies
 ~~~ sh
 sudo dnf install cmake @development-tools gcc-c++
