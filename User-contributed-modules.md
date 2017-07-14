@@ -30,8 +30,8 @@
 * Create `~/.config/polybar/pkg.sh` script
 ```bash
 #!/bin/bash
-pac=$(checkupdates | wc -l)
-aur=$(cower -u | wc -l)
+pac=$(checkupdates | wc -l)&>/dev/null
+aur=$(cower -u | wc -l)&>/dev/null
 
 check=$((pac + aur))
 if [[ "$check" != "0" ]]
