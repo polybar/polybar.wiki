@@ -16,6 +16,7 @@
 - [anews](#anews)
 - [Compton](#compton)
 - [cmus](#cmus)
+- [Bluetooth](#bluetooth)
 
 ----------------------------------------
 
@@ -873,4 +874,38 @@ interval = 1
 
 click-left = cmus-remote --pause
 click-right = cmus-remote --stop
+```
+
+----------------------------------------
+
+# Bluetooth
+
+## Description
+A script that shows if the bluetooth is on or off
+
+## Setup
+Create the script that does the magi
+* Create `~/.config/polybar/bluetooth.sh` script
+```bash
+#!/bin/bash
+
+icon_enabled=""
+icon_disabled=""
+status=`systemctl is-active bluetooth.service`
+
+if [ $status == "active" ]
+then
+		echo "$icon_enabled"
+else
+		echo "$icon_disabled"
+fi
+```
+
+## Module
+```ini
+[module/bluetooth]
+type = custom/script
+interval = 5
+
+exec = ~/.config/polybar/bluetooth.sh
 ```
