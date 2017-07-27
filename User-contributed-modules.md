@@ -884,7 +884,6 @@ click-right = cmus-remote --stop
 A script that shows if the bluetooth is on or off
 
 ## Setup
-Create the script that does the magi
 * Create `~/.config/polybar/bluetooth.sh` script
 ```bash
 #!/bin/bash
