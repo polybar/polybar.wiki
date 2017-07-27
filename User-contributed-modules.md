@@ -894,9 +894,9 @@ status=`systemctl is-active bluetooth.service`
 
 if [ $status == "active" ]
 then
-		echo "$icon_enabled"
+	echo "$icon_enabled"
 else
-		echo "$icon_disabled"
+	echo "$icon_disabled"
 fi
 ```
 
