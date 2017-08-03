@@ -128,7 +128,7 @@ bottom = false
 ; When false, the center position will be based on the size of the other blocks.
 fixed-center = true
 
-; Dimensiosn defined as pixel value (e.g. 35) or percentage (e.g. 50%)
+; Dimension defined as pixel value (e.g. 35) or percentage (e.g. 50%)
 width =
 height =
 
