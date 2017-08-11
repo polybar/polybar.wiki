@@ -95,3 +95,10 @@ cd polybar/build
 cmake ..
 sudo make install
 ~~~
+
+**Note:** Compilation of some parts is somewhat broken with `gcc-7.1.1` and above, if you run into any problems when running `make` or `sudo make install`, try to install `clang` and use it as a compiler instead of `gcc`, before opening an issue.
+
+To do that run `cmake` again with the following arguments:
+```
+cmake -DCMAKE_C_COMPILER="clang" -DCMAKE_CXX_COMPILER="clang++" ..
+```
