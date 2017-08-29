@@ -19,6 +19,7 @@
 - [Compton](#compton)
 - [cmus](#cmus)
 - [Bluetooth](#bluetooth)
+- [Kernel version](#kernel-version)
 
 ----------------------------------------
 
@@ -991,4 +992,20 @@ type = custom/script
 interval = 5
 
 exec = ~/.config/polybar/bluetooth.sh
+```
+
+----------------------------------------
+
+# Kernel version
+
+## Description
+A script that shows the kernel version
+
+## Module
+```ini
+[module/kernel]
+type = custom/script
+exec = uname -r
+tail = false
+interval = 1024
 ```
