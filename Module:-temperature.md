@@ -15,6 +15,10 @@ interval = 0.5
 ; Default: 0
 thermal-zone = 0
 
+; Full path of temperature sysfs path
+; Default reverts to thermal zone setting
+hwmon-path = /sys/devices/platform/coretemp.0/hwmon/hwmon2/temp1_input
+
 ; Threshold temperature to display warning label
 ; Default: 80
 warn-temperature = 60
