@@ -493,7 +493,7 @@ type = custom/script
 ; Use pomodoro glyphs in Nerd fonts
 ; exec = pymodoro --break-prefix " " --pomodoro-prefix " " --pomodoro  --empty  --break  --length 5
 ; Use default symbols
-exec = pymodoro --length 5e
+exec = pymodoro --length 5
 label = %output%
 tail = true
 interval = 0
