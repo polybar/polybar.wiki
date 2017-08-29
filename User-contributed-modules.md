@@ -4,6 +4,7 @@
 - [Per-core Temperatures](#per-core-temperatures)
 - [Gmail](#gmail)
 - [Unread mail (IMAP)](#unread-mail-imap)
+- [Reddit](#reddit)
 - [Weather](#weather)
 - [Redshift](#redshift)
 - [Hamster Time Tracker](#hamster-time-tracker)
@@ -238,7 +239,46 @@ exec = ~/.config/polybar/mail
 For Gmail, you must allow less secure apps (https://myaccount.google.com/security#connectedapps)
 
 ----------------------------------------
+# Reddit
+![reddit](http://i.imgur.com/HVFCCVg.png)
 
+## Dependencies
+* [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
+* Reddit Inbox JSON Link
+
+## Setup
+* Create `~/.config/polybar/reddit.sh` script
+```bash
+#!/bin/bash
+
+# Type Reddit JSON URL from 
+# https://www.reddit.com/prefs/feeds/
+# Click "your inbox" > "unread messages" > "JSON" and copy the link
+
+url='your url here'
+
+# Set prefix icon
+
+icon=' '
+
+# Set prefix icon color with and without unread messages
+unreadColor='#e06c75'
+readColor='#e0e0e0'
+
+unread=$(curl -s -A "Linux:com.ss132ikl.polybarinbox:v1.0.0 by /u/132ikl" $url | jq '.["data"]["children"] | length ')
+(( "$unread" > "0" )) && echo "%{F$unreadColor}$icon $unread" || echo "%{F$readColor}$icon $unread"
+```
+
+## Module
+```ini
+[module/reddit]
+type = custom/script
+interval = 10
+format = <label>
+exec = ~/.config/polybar/reddit.sh
+click-left = xdg-open https://reddit.com/message/unread
+```
+----------------------------------------
 # Weather
 ![weather](http://i.imgur.com/RsIIphP.png)
 
