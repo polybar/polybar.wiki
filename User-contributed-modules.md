@@ -315,7 +315,7 @@ type = custom/script
 interval = 10
 format = <label>
 exec = ~/.config/polybar/chess.sh
-click-left = xdg-open https://www.chess.com/home
+click-left = xdg-open https://www.chess.com/goto_ready_game
 ```
 ----------------------------------------
 # Weather
