@@ -5,6 +5,7 @@
 - [Gmail](#gmail)
 - [Unread mail (IMAP)](#unread-mail-imap)
 - [Reddit](#reddit)
+- [Chess.com](#Chess.com)
 - [Weather](#weather)
 - [Redshift](#redshift)
 - [Hamster Time Tracker](#hamster-time-tracker)
@@ -241,7 +242,7 @@ For Gmail, you must allow less secure apps (https://myaccount.google.com/securit
 
 ----------------------------------------
 # Reddit
-![reddit](http://i.imgur.com/HVFCCVg.png)
+![reddit](http://i.imgur.com/FU95bSK.png)
 
 ## Dependencies
 * [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
@@ -260,7 +261,7 @@ url='your url here'
 
 # Set prefix icon
 
-icon=' '
+icon=' '
 
 # Set prefix icon color with and without unread messages
 unreadColor='#e06c75'
@@ -278,6 +279,43 @@ interval = 10
 format = <label>
 exec = ~/.config/polybar/reddit.sh
 click-left = xdg-open https://reddit.com/message/unread
+```
+----------------------------------------
+# Chess.com
+![Chess](http://i.imgur.com/sfscGIC.png)
+
+## Dependencies
+* [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
+* Chess.com Account
+
+## Setup
+* Create `~/.config/polybar/chess.sh` script
+```bash
+#!/bin/bash
+
+# Types your chess.com username
+username='your username here'
+
+# Set prefix icon
+
+icon='♟ '
+
+# Set prefix icon color with and without unread messages
+gamesColor='#e06c75'
+noGamesColor='#e0e0e0'
+
+games=$(curl -s "https://api.chess.com/pub/player/$username/games/to-move" | jq ".[] | length")
+(( "$games" > "0" )) && echo "%{F$gamesColor}$icon $games" || echo "%{F$noGamesColor}$icon $games"
+```
+
+## Module
+```ini
+[module/chess]
+type = custom/script
+interval = 10
+format = <label>
+exec = ~/.config/polybar/chess.sh
+click-left = xdg-open https://www.chess.com/home
 ```
 ----------------------------------------
 # Weather
