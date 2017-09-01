@@ -5,7 +5,7 @@ Make sure you read the [Configuration wiki page](https://github.com/jaagr/polyba
 
 Most modules define a `format-NAME` field, which lets you configure the output format of the module.
 
-For example, the mpd module defines the following formats that will be used depending on connection state:w
+For example, the mpd module defines the following formats that will be used depending on connection state
 
 ~~~dosini
 [module/mpd]
