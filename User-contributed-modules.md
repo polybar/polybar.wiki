@@ -5,7 +5,7 @@
 - [Gmail](#gmail)
 - [Unread mail (IMAP)](#unread-mail-imap)
 - [Reddit](#reddit)
-- [Chess.com](#Chess.com)
+- [Chess.com](#chesscom)
 - [Weather](#weather)
 - [Redshift](#redshift)
 - [Hamster Time Tracker](#hamster-time-tracker)
