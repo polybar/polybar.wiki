@@ -8,6 +8,7 @@ This module shows volume and mute state for ALSA mixers. Pulseaudio is not offic
 type = internal/volume
 
 ; Soundcard to be used
+; Usually in the format hw:#
 master-soundcard = default
 speaker-soundcard = default
 headphone-soundcard = default
