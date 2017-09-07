@@ -1,3 +1,7 @@
+This is a list of modules written by polybar users. They can be added to the bar using a [`custom/script`](https://github.com/jaagr/polybar/wiki/Module:-script) module.
+
+**Disclaimer:** These scripts are not tested by the polybar developers, use them at your own risk.
+
 # Contents
 - [Archlinux updates](#archlinux-updates)
 - [OpenVPN](#openvpn)
