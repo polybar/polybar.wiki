@@ -26,14 +26,26 @@ label-inactive = %{T3}Inactive%{T-} %time%
 When using icon fonts, you normally won't have to specify a font index because the other fonts probably doesn't contain the icon glyph. But in case the icon doesn't show up or the result looks odd, you should manually specify the font to be used.
 
 
-## Freetype fonts
+## Debugging Font Issues
+If you have any issues with characters/icons not displaying correctly or **`Dropping unmatched character`** warnings, follow these steps before opening an issue:
+1. **Confirm all fonts are loaded properly:**
+To do that, follow the instructions in the [Freetype Fonts](#freetype-fonts) section.
+2. **Check that all the icons you use are available in the fonts used:**
+Use `gucharmap` and search for the icons you use in the fonts you specified.
+3. **Check font order:** If you have no more **`Dropping unmatched character`** warnings but still some weird looking icons, make sure that none of the fonts in the font list, before the font that the icon is from, have a character at the same position.
+You can do that by changing the order in which you define the fonts, although this can lead to some other characters looking weird. The safest way is to use the `-font` property or the `%{T}` tag to specify which font to use, as described at the beginning of this page.
+
+
+## Freetype Fonts
 Polybar uses fontconfig to match font descriptions to a specific font. To make sure that the correct font gets loaded you can test your pattern using `fc-match`, for example:
 
 ~~~ sh
 $ fc-match myfont:weight=bold:size=14
 ~~~
 
-You can also run polybar with the `-l info` argument to check if the fonts were loaded properly. For that, check that in the lines starting with `Loaded font` the defined font matches the font loaded in brackets. **Note:** Polybar will not always print an error if a font is not found, it may just fall back to the default font (This is due to the library doing the font matching).
+You can also run polybar with the `-l info` argument to check if the fonts were loaded properly. For that, check that in the lines starting with `Loaded font` the defined font matches the font loaded in brackets.
+
+**Note:** Polybar will not always print an error if a font is not found, it may just fall back to the default font (This is due to the library doing the font matching).
 
 You can make fontconfig output the font results when launching the bar, using: 
 
@@ -56,6 +68,7 @@ Icons can be provided in the form of text characters. Popular icon fonts include
 - [IcoMoon](https://icomoon.io/app/#/select/library) - Custom/Mixed Licenses
 - [Nerd Patched Fonts](https://github.com/ryanoasis/nerd-fonts) - Mixed Licenses
 
-Most icon fonts make use of the Private Use Area unicode block and can conflict. Setting system priority via FontConfig may be preferable. After defining a font as explained above, [formatting tags](https://github.com/jaagr/polybar/wiki/Formatting#format-tags) can be used. Order of font definitions can also affect precedance.
+Most icon fonts make use of the Private Use Area unicode block and can conflict. Setting system priority via FontConfig may be preferable. After defining a font as explained above, [formatting tags](https://github.com/jaagr/polybar/wiki/Formatting#format-tags) can be used. Order of font definitions can also affect precedence.
 
-[GNOME Character Map](https://en.wikipedia.org/wiki/GNOME_Character_Map) - `gucharmap` - is a convenient utility for browsing selected fonts. Filter `View > By Unicode Block + Show only glyphs from this font` and navigate to Private Use Area.
+### [GNOME Character Map](https://en.wikipedia.org/wiki/GNOME_Character_Map) 
+`gucharmap` is a convenient utility for browsing selected fonts. Filter `View > By Unicode Block + Show only glyphs from this font` and navigate to Private Use Area.
