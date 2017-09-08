@@ -47,6 +47,8 @@ You can also run polybar with the `-l info` argument to check if the fonts were 
 
 **Note:** Polybar will not always print an error if a font is not found, it may just fall back to the default font (This is due to the library doing the font matching).
 
+If one of the fonts doesn't match, then either that fonts has a different name on your system or it isn't installed. You can use `fc-list` to figure out if a certain font is installed on your system and what name it uses.
+
 You can make fontconfig output the font results when launching the bar, using: 
 
 ~~~ sh
