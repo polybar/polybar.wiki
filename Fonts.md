@@ -31,7 +31,7 @@ If you have any issues with characters/icons not displaying correctly or **`Drop
 1. **Confirm all fonts are loaded properly:**
 To do that, follow the instructions in the [Freetype Fonts](#freetype-fonts) section.
 2. **Check that all the icons you use are available in the fonts used:**
-Use `gucharmap` and search for the icons you use in the fonts you specified.
+Use `gucharmap` to search (`Ctrl-F`) for the icons, then switch to each font in your config, using the dropdown in the top left. For each font hold down right click on the highlighted character to show which font it's from. If that never shows any font from your config, you'll need to add the font for that character to your config.
 3. **Check font order:** If you have no more **`Dropping unmatched character`** warnings but still some weird looking icons, make sure that none of the fonts in the font list, before the font that the icon is from, have a character at the same position.
 You can do that by changing the order in which you define the fonts, although this can lead to some other characters looking weird. The safest way is to use the `-font` property or the `%{T}` tag to specify which font to use, as described at the beginning of this page.
 
@@ -74,3 +74,4 @@ Most icon fonts make use of the Private Use Area unicode block and can conflict.
 
 ### [GNOME Character Map](https://en.wikipedia.org/wiki/GNOME_Character_Map) 
 `gucharmap` is a convenient utility for browsing selected fonts. Filter `View > By Unicode Block + Show only glyphs from this font` and navigate to Private Use Area.
+If you find an icon in `gucharmap` but don't know which font it's from, you can hover over it and right click to display the font.
