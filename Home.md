@@ -62,7 +62,9 @@ $HOME/.config/polybar/launch.sh
 
 If you are using **i3**, add the following line to your configuration:
 ~~~ sh
-exec_always --no-startup-id $HOME/.config/polybar/launch.sh
+bar {
+    i3bar_command $HOME/.config/polybar/launch.sh
+}
 ~~~
 
 
