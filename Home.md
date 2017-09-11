@@ -60,7 +60,7 @@ If you are using **bspwm**, add the following line to `bspwmrc`:
 $HOME/.config/polybar/launch.sh
 ~~~
 
-If you are using **i3**, add the following line to your configuration:
+If you are using **i3**, add the following lines to your configuration:
 ~~~ sh
 bar {
     i3bar_command $HOME/.config/polybar/launch.sh
