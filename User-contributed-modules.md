@@ -23,6 +23,7 @@ This is a list of modules written by polybar users. They can be added to the bar
 - [anews](#anews)
 - [Compton](#compton)
 - [cmus](#cmus)
+- [mpv](#mpv)
 - [Bluetooth](#bluetooth)
 - [Kernel version](#kernel-version)
 
