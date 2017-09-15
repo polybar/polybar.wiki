@@ -26,6 +26,7 @@ This is a list of modules written by polybar users. They can be added to the bar
 - [mpv](#mpv)
 - [Bluetooth](#bluetooth)
 - [Kernel version](#kernel-version)
+- [CPU Load](#cpu-load)
 
 ----------------------------------------
 
@@ -1151,4 +1152,29 @@ type = custom/script
 exec = uname -r
 tail = false
 interval = 1024
+```
+
+----------------------------------------
+# CPU Load
+
+## Description
+A script to show cpu load
+
+## Script
+* Create `~/.config/polybar/cpuload.sh` script
+```
+#!/usr/bin/env bash
+
+uptime | grep -ohe 'load average[s:][: ].*' | sed 's/,//g' | awk '{print $3" "$4" "$5}'
+
+```
+
+## Module
+```ini
+[module/cpuload]
+type = custom/script
+interval = 5
+format-underline = #f90000
+exec = ~/.config/polybar/cpuload.sh
+
 ```
