@@ -1162,7 +1162,7 @@ A script to show cpu load
 
 ## Script
 * Create `~/.config/polybar/cpuload.sh` script
-```
+```bash
 #!/usr/bin/env bash
 
 uptime | grep -ohe 'load average[s:][: ].*' | sed 's/,//g' | awk '{print $3" "$4" "$5}'
