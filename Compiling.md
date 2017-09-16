@@ -96,6 +96,8 @@ cmake ..
 sudo make install
 ~~~
 
+If you are trying to compile polybar 3.0.5, you'll need to compile with clang as described below.
+
 **Note:** Compilation of some parts is somewhat broken with `gcc-7.1.1` and above, if you run into any problems when running `make` or `sudo make install`, try to install `clang` and use it as a compiler instead of `gcc`, before opening an issue.
 
 To do that run `cmake` again with the following arguments:
