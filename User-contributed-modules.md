@@ -284,7 +284,7 @@ type = custom/script
 interval = 10
 format = <label>
 exec = ~/.config/polybar/reddit.sh
-click-left = xdg-open https://reddit.com/message/unread
+click-left = xdg-open https://reddit.com/message/unread & disown
 ```
 ----------------------------------------
 # Chess.com
@@ -321,7 +321,7 @@ type = custom/script
 interval = 10
 format = <label>
 exec = ~/.config/polybar/chess.sh
-click-left = xdg-open https://www.chess.com/goto_ready_game
+click-left = xdg-open https://www.chess.com/goto_ready_game & disown
 ```
 ----------------------------------------
 # Weather
