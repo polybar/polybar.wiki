@@ -62,11 +62,16 @@ $HOME/.config/polybar/launch.sh
 
 If you are using **i3**, add the following lines to your configuration:
 ~~~ sh
+exec_always --no-startup-id $HOME/.config/polybar/launch.sh
+~~~
+
+and remove these
+~~~ sh
 bar {
     i3bar_command $HOME/.config/polybar/launch.sh
 }
 ~~~
-
+The first line executes the startup script; the second disables i3's default bar 
 
 ## Override monitor
 
