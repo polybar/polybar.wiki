@@ -143,6 +143,7 @@ Polybar has built-in support for basic lemonbar tags.
 A script that is called from a `custom/script` module can wrap its output (or parts of it) in these format tags to 
 change how polybar displays the text in between them.
 
+### Format tags inside polybar config
 Of course you can use the format tags inside other modules also, but since most `format-` field have their own 
 `foreground`, `background`, etc suffixes, this often is not necessary. One use case is to style only parts of a label, for
 example if in the volume module you wanted to only display the percentage in a certain color but not the percent sign, 
@@ -150,6 +151,24 @@ you could use the foreground tag like this:
 ~~~dosini
 label-volume = %{F#f00}%percentage%%{F-}%
 ~~~
+**Pitfalls:** As described in [`#615`](https://github.com/jaagr/polybar/issues/615) using polybar variables inside 
+format tags is not possible. So something like this won't work:
+```dosini
+label = "Some text %{F${colors.foreground-alt}}Colored%{F-}"
+```
+If you want this behaviour, you'll need to define the whole label string, with the color codes, in an environment
+variable before you start the bar and then reference that variable inside the config like this:
+```bash
+export BAR_MODULE_LABEL="Some text %{F$COLOR_FG_ALT}Colored%{F-}"
+```
+This means, you will also have to define the colors as environment variables.
+
+And inside the polybar config:
+```dosini
+...
+label = ${env:BAR_MODULE_LABEL}
+...
+```
 
 ### Foreground color `%{F}`
 ~~~
