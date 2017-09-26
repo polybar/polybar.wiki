@@ -334,21 +334,22 @@ click-left = xdg-open https://www.chess.com/goto_ready_game & disown
 ## Setup
 * Create `~/.config/polybar/weather` script
 ```python
+
 #!/bin/python
+# -*- coding: utf-8 -*-
 
-import urllib.request, json
+import requests
 
-city = "Insert Your City"
-api_key = "Insert Your API Key"
-units = "Insert your units (Default: Kelvin, Options: Metric, Imperial"
-unit_key = "Insert your Unit Key(K, C, F)"
+CITY = "Insert your city code (found in URL)"
+API_KEY = "Insert OpenWeatherMap API key"
+UNITS = "Insert your units (Default: Kelvin, Options: Metric, Imperial)"
+UNIT_KEY = "Insert your Unit Key(K, C, F)"
 
-weather = eval(str(urllib.request.urlopen("http://api.openweathermap.org/data/2.5/weather?q={}&APPID={}&units={}".format(city, api_key, units)).read())[2:-1])
-
-info = weather["weather"][0]["description"].capitalize()
-temp = int(float(weather["main"]["temp"]))
-
-print("%s, %i °%s" % (info, temp, unit_key))
+REQ = requests.get("http://api.openweathermap.org/data/2.5/weather?id={}&appid={}&units={}".format(CITY, API_KEY, UNITS))
+if REQ.status_code == 200:
+    CURRENT = REQ.json()["weather"][0]["description"].capitalize()
+    TEMP = int(float(REQ.json()["main"]["temp"]))
+print("{}, {} °{}".format(CURRENT, TEMP, UNIT_KEY))
 ```
 
 ## Module
