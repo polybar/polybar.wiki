@@ -85,6 +85,13 @@ monitor = ${env:MONITOR:fallback-value}
 $ MONITOR=override-value polybar mybar
 ~~~
 
+### Dealing with XRandR 1.5+ randomized monitor names
+If your polybar configuration uses the `monitor` configuration variable and sometimes fails to start because XRandR 1.5+ is creating randomized monitor names, you can fix this by specifying the `MONITOR` environment variable as shown above, and setting it in your launch.sh script like this:
+
+~~~ sh
+MONITOR=$(polybar -m|tail -1|sed -e 's/:.*$//g')
+~~~
+
 ## i3: Make the bar appear below windows
 
 To allow other windows to be placed above the bar, or to avoid having the bar visible when in fullscreen mode, you need to use the following two parameters. Note that it will tell the window manager to back off so no area will be reserved, etc.
