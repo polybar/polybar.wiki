@@ -27,6 +27,7 @@ This is a list of modules written by polybar users. They can be added to the bar
 - [Bluetooth](#bluetooth)
 - [Kernel version](#kernel-version)
 - [CPU Load](#cpu-load)
+- [Battery through TLP](#battery-through-tlp---supporting-de-facto-multiple-batteries)
 
 ----------------------------------------
 
@@ -1180,5 +1181,25 @@ type = custom/script
 interval = 5
 format-underline = #f90000
 exec = ~/.config/polybar/cpuload.sh
+
+```
+
+-------------------------------------
+
+# Battery through TLP - supporting de facto multiple batteries
+
+## Description
+
+In order to support dual batteries and benefit from [TLP](http://linrunner.de/en/tlp/tlp.html)'s more precise information about them (percentage is computed with respect to capacity).
+
+You may need to add `tlp-stat` command to the sudoers's NOPASSWD of your user(s): `user ALL=(ALL) NOPASSWD: /usr/bin/tlp-stat`
+
+## Module
+```ini
+[module/battery-tlp]
+type = custom/script
+exec = "sudo tlp-stat -b | tail -2 | head -n 1 | tr -d -c '[:digit:],.'"
+format = "  <label>% "
+interval = 30
 
 ```
