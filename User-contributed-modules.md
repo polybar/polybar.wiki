@@ -1187,10 +1187,11 @@ exec = ~/.config/polybar/cpuload.sh
 -------------------------------------
 
 # Battery through TLP - supporting de facto multiple batteries
+![battery tlp module](https://i.imgur.com/Fxa1asg.png)
 
 ## Description
 
-In order to support dual batteries and benefit from [TLP](http://linrunner.de/en/tlp/tlp.html)'s more precise information about them (percentage is computed with respect to capacity).
+In order to support dual batteries and benefit from [TLP](http://linrunner.de/en/tlp/tlp.html)'s more precise information about them (percentage is computed with respect to capacity). Note that the icon doesn't change (as you may have guessed with the minimal code provided). 
 
 You may need to add `tlp-stat` command to the sudoers's NOPASSWD of your user(s): `user ALL=(ALL) NOPASSWD: /usr/bin/tlp-stat`
 
