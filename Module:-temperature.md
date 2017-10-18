@@ -40,11 +40,15 @@ format = <ramp> <label>
 format-warn = <ramp> <label-warn>
 
 ; Available tokens:
-;   %temperature% (default)
+;   %temperature% (default, in °C)
+;   %temperature-c%   (temperature, in °C)
+;   %temperature-f%   (temperature, in °F)
 label = TEMP %temperature%
 
 ; Available tokens:
-;   %temperature% (default)
+;   %temperature% (default, in °C)
+;   %temperature-c%   (temperature, in °C)
+;   %temperature-f%   (temperature, in °F)
 label-warn = TEMP %temperature%
 label-warn-foreground = #f00
 
