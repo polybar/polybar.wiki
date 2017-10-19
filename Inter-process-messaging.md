@@ -18,6 +18,16 @@ $ echo action:menu-open-1 >/tmp/polybar_mqueue.<pid>
 $ echo action:menu-close >/tmp/polybar_mqueue.<pid>
 ~~~
 
+### Command messages to control polybar
+Format: `cmd:<command>`
+
+The following values for `<command>` are available:
+* `quit`: Terminates the bar this message was sent to
+* `restart`: Restarts the bar
+* `hide`: Hides the bar
+* `show`: Makes the bar visible again, if it was hidden
+* `toggle`: Toggles betweend the hidden and visible state
+
 ## Sending messages
 
 Messages are written to the processes unique FIFO created at `/tmp/polybar_mqueue.<pid>` on startup.
