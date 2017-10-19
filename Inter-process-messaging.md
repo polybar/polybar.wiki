@@ -56,3 +56,20 @@ By using `xprop` you could send a message to a specific bar by clicking on it:
 ~~~ sh
 $ echo message >/tmp/polybar_mqueue.$(xprop -f c 32 _NET_WM_PID | cut -d ' ' -f 3)
 ~~~
+
+### Using `polybar-msg`
+The executable `polybar-msg` can be used to simplify passing messages to polybar.
+Instead of writing a message of the form `<type>:<payload>` to `/tmp/polybar_mqueue.<pid>`, you can call
+```bash
+polybar-msg -p <pid> <type> <payload>
+```
+
+If you want to send a message to all running bars, execute the command without a pid:
+```bash
+polybar-msg <type> <payload>
+```
+
+For example you can hide all bars like this:
+```bash
+polybar-msg cmd hide
+```
