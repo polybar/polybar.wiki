@@ -17,6 +17,9 @@ token = ${env:GITHUB_ACCESS_TOKEN}
 
 ; Whether empty notifications should be displayed or not
 empty-notifications = false
+
+; Number of seconds in between requests
+interval = 10
 ~~~
 
 ### Additional formatting
