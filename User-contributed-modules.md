@@ -350,7 +350,9 @@ REQ = requests.get("http://api.openweathermap.org/data/2.5/weather?id={}&appid={
 if REQ.status_code == 200:
     CURRENT = REQ.json()["weather"][0]["description"].capitalize()
     TEMP = int(float(REQ.json()["main"]["temp"]))
-print("{}, {} °{}".format(CURRENT, TEMP, UNIT_KEY))
+    print("{}, {} °{}".format(CURRENT, TEMP, UNIT_KEY))
+else:
+    print("Error: " + str(REQ.status_code))
 ```
 
 ## Module
