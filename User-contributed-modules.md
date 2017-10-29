@@ -28,7 +28,7 @@ This is a list of modules written by polybar users. They can be added to the bar
 - [Kernel version](#kernel-version)
 - [CPU Load](#cpu-load)
 - [Battery through TLP](#battery-through-tlp---supporting-de-facto-multiple-batteries)
-
+- [Claudius](#claudius)
 ----------------------------------------
 
 # Archlinux updates
@@ -1209,4 +1209,22 @@ exec = "sudo tlp-stat -b | tail -2 | head -n 1 | tr -d -c '[:digit:],.'"
 format = "  <label>% "
 interval = 30
 
+```
+----------------------------------------
+#Claudius
+
+##Description
+A tiny module to report the state of claudius, the alternative filepicker for Discord.
+
+Left click launches claudius, right click closes it.
+In case of a different location of the claudius script, add it to your $PATH or change `click-left` to match the full path to the executable.
+
+##Module
+```ini
+[module/claudius]
+type = custom/script
+exec = pgrep -a python | grep 'claudius' &> /dev/null && echo "Claudius: ON" || echo "Claudius: OFF"
+interval = 3
+click-left = claudius &
+click-right = pkill -f claudius
 ```
