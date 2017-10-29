@@ -1211,15 +1211,15 @@ interval = 30
 
 ```
 ----------------------------------------
-#Claudius
+# Claudius
 
-##Description
+## Description
 A tiny module to report the state of claudius, the alternative filepicker for Discord.
 
 Left click launches claudius, right click closes it.
 In case of a different location of the claudius script, add it to your $PATH or change `click-left` to match the full path to the executable.
 
-##Module
+## Module
 ```ini
 [module/claudius]
 type = custom/script
