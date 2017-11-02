@@ -4,6 +4,7 @@ This is a list of modules written by polybar users. They can be added to the bar
 
 # Contents
 - [Archlinux updates](#archlinux-updates)
+- [Dropbox](#dropbox)
 - [OpenVPN](#openvpn)
 - [Per-core Temperatures](#per-core-temperatures)
 - [Gmail](#gmail)
