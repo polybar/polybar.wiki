@@ -260,7 +260,7 @@ For Gmail, you must allow less secure apps (https://myaccount.google.com/securit
 ```bash
 #!/bin/bash
 
-# Type Reddit JSON URL from 
+# Type Reddit JSON URL from
 # https://www.reddit.com/prefs/feeds/
 # Click "your inbox" > "unread messages" > "JSON" and copy the link
 
@@ -324,6 +324,68 @@ format = <label>
 exec = ~/.config/polybar/chess.sh
 click-left = xdg-open https://www.chess.com/goto_ready_game & disown
 ```
+
+----------------------------------------
+# Dropbox
+
+## Dependencies
+**Dropbox**
+
+**Font Awesome** - for dropbox icon
+
+## Setup
+* Create `~/.config/polybar/dropbox` script
+
+```sh
+#!/usr/bin/env sh
+# polybar Dropbox module by github.com/ylwghst
+# Feel free to use, share or change it without any restrictions
+
+# These can be changed to hex codes of your favourite colours
+colorRunning="#dfdfdf"
+colorStoped="#555"
+
+pid=`pgrep -x "dropbox"`
+
+function isRunning {
+  if pgrep -x "dropbox" > /dev/null; then
+    return 0
+  fi
+    return 1
+}
+
+if [[ $# -gt 0 ]]; then
+  case "$1" in
+      toggle)
+          if isRunning; then
+              kill $pid; exit 0
+          fi
+          (dropbox &);
+          ;;
+          *)
+              echo 'error: wrong argument'; exit 1
+          ;;
+  esac
+fi
+
+if isRunning; then
+    echo "%{F$colorRunning}%{F-}"; exit 0
+fi
+echo "%{F$colorStoped}%{F-}"
+exit 0
+```
+
+## Module
+```ini
+[module/dropbox]
+type = custom/script
+exec = ~/.config/polybar/dropbox
+interval = 1
+label = %output%
+format = <label>
+click-left = ~/.config/polybar/dropbox toggle
+tail = true
+
 ----------------------------------------
 # Weather
 ![weather](http://i.imgur.com/RsIIphP.png)
@@ -537,7 +599,7 @@ interval = 5
 ## Dependencies
 * [aur:pymodoro-git](https://aur.archlinux.org/packages/pymodoro-git/)
 * [aur:nerd-fonts-complete](https://aur.archlinux.org/packages/nerd-fonts-complete/) Optional to get nice looking glyphs
- 
+
 ## Setup
 * Modify the following module to your needs, the command line parameters for the exec line can be found in pymodoro repo
 * Change the icons to your needs (the commented exec uses the pomicons glyphs as in the Nerd fonts collection)
@@ -794,7 +856,7 @@ function listen {
     firstrun=0
 
     pactl subscribe 2>/dev/null | {
-        while true; do 
+        while true; do
             {
                 # If this is the first time just continue
                 # and print the current state
@@ -934,7 +996,7 @@ click-middle = mocp -P
 ----------------------------------------
 
 # anews
-##  Show most recent archlinux news item 
+##  Show most recent archlinux news item
 ![anews](http://i.imgur.com/FKZcpb6.png)
 
 ## Dependencies
@@ -942,11 +1004,11 @@ click-middle = mocp -P
 
 
 ## Setup
-* Create `~/.config/polybar/anews.py` script 
+* Create `~/.config/polybar/anews.py` script
 ```python
 #!/usr/bin/python
 # Depends on python-feedparser
-# Read Arch Linux RSS news; 
+# Read Arch Linux RSS news;
 
 import feedparser
 from subprocess import call
@@ -966,7 +1028,7 @@ for f in range(0,1):
 [module/anews]
 type = custom/script
 interval = 1200
-format = <label> 
+format = <label>
 format-underline = #0a6cf5
 label = "%output%"
 exec = .config/polybar/anews.py
@@ -976,7 +1038,7 @@ exec = .config/polybar/anews.py
 
 # Compton
 
-## Dependencies 
+## Dependencies
 * [compton](https://github.com/chjj/compton)
 
 ## Description
@@ -1109,7 +1171,7 @@ echo -n "$FULL"
 type = custom/script
 
 exec = sh ~/.config/polybar/mpv.sh
-exec-if = pgrep -x mpv 
+exec-if = pgrep -x mpv
 interval = 1
 
 format = <label>
@@ -1197,7 +1259,7 @@ exec = ~/.config/polybar/cpuload.sh
 
 ## Description
 
-In order to support dual batteries and benefit from [TLP](http://linrunner.de/en/tlp/tlp.html)'s more precise information about them (percentage is computed with respect to capacity). Note that the icon doesn't change (as you may have guessed with the minimal code provided). 
+In order to support dual batteries and benefit from [TLP](http://linrunner.de/en/tlp/tlp.html)'s more precise information about them (percentage is computed with respect to capacity). Note that the icon doesn't change (as you may have guessed with the minimal code provided).
 
 You may need to add `tlp-stat` command to the sudoers's NOPASSWD of your user(s): `user ALL=(ALL) NOPASSWD: /usr/bin/tlp-stat`
 
