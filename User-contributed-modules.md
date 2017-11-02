@@ -386,7 +386,8 @@ interval = 1
 label = %output%
 format = <label>
 click-left = ~/.config/polybar/dropbox toggle
-tail = true```
+tail = true
+```
 
 ----------------------------------------
 
