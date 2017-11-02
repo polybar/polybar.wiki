@@ -326,6 +326,7 @@ click-left = xdg-open https://www.chess.com/goto_ready_game & disown
 ```
 
 ----------------------------------------
+
 # Dropbox
 
 ## Dependencies
@@ -343,7 +344,7 @@ click-left = xdg-open https://www.chess.com/goto_ready_game & disown
 
 # These can be changed to hex codes of your favourite colours
 colorRunning="#dfdfdf"
-colorStoped="#555"
+colorStopped="#555"
 
 pid=`pgrep -x "dropbox"`
 
@@ -371,7 +372,7 @@ fi
 if isRunning; then
     echo "%{F$colorRunning}%{F-}"; exit 0
 fi
-echo "%{F$colorStoped}%{F-}"
+echo "%{F$colorStopped}%{F-}"
 exit 0
 ```
 
@@ -384,9 +385,10 @@ interval = 1
 label = %output%
 format = <label>
 click-left = ~/.config/polybar/dropbox toggle
-tail = true
+tail = true```
 
 ----------------------------------------
+
 # Weather
 ![weather](http://i.imgur.com/RsIIphP.png)
 
