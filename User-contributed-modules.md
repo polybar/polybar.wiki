@@ -43,14 +43,10 @@ This is a list of modules written by polybar users. They can be added to the bar
 * Create `~/.config/polybar/pkg.sh` script
 ```bash
 #!/bin/bash
-pac=$(checkupdates | wc -l)
-aur=$(cower -u | wc -l)
+pac=$(checkupdates 2> /dev/null | wc -l)
+aur=$(cower -u 2> /dev/null | wc -l)
 
-check=$((pac + aur))
-if [[ "$check" != "0" ]]
-then
-    echo "$pac %{F#5b5b5b}%{F-} $aur"
-fi
+echo "$pac %{F#5b5b5b}%{F-} $aur"
 ```
 
 ## Module
@@ -61,15 +57,8 @@ interval = 1200
 format = <label>
 format-underline = #dc322f
 label = "%output:0:30%"
-exec = .config/polybar/pkg.sh
-exec-if = "ping -q -w 2 -c 1 176.34.135.167 > /dev/null"
+exec = ~/.config/polybar/pkg.sh
 ```
-
-## How it works
-1 check with duckduckgo.com if you're connected to internet  
-2 check if there are updates  
-3 if yes, it prints left side : pacman updates, right side : aur updates  
-
 ----------------------------------------
 
 # openVPN
