@@ -930,6 +930,7 @@ type = custom/script
 interval = 2
 label = %output%
 exec = ~/.config/polybar/pavolume.sh
+exec-if = pacmd list-sinks | grep -q available
 click-right = exec pavucontrol
 click-left = ~/.config/polybar/pavolume.sh --togmute
 scroll-up = ~/.config/polybar/pavolume.sh --up
