@@ -1291,18 +1291,18 @@ click-right = pkill -f claudius
 
 ## Dependencies (optional)
 * [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/) for the USB icon.
-* [udisks2](https://www.archlinux.org/packages/?name=udisks2) with [udiskie](https://www.archlinux.org/packages/?name=udiskie) to unmount everything on click.
+* [udisks2](https://www.archlinux.org/packages/?name=udisks2) with [udiskie](https://www.archlinux.org/packages/?name=udiskie) to unmount everything on left click.
 
 ## Description
-A shell script that displays the current mounted devices with their free space.
+A shell script which displays the current mounted devices with their free space.
 
 The default path of the mounted devices is `/media`, it can be changed by passing your directory (for example `/media/$USER`) as argument.
 
-In order to avoid duplicate icons, it is better to launch the mount helpers without the tray icon.
-For udiskie, launch it (for example in ~/.xinitrc) with `udiskie -aNTF &`.
+In order to avoid duplicate icons, it is recommended to launch the mount helper without the tray icon.
+For udiskie, launch it (for example in ~/.xinitrc) with `udiskie -aT &`.
 
 ## Setup
-* Create a `~/.config/polybar/usb.sh` script.
+* Create `~/.config/polybar/usb.sh` script.
 ```bash
 #!/bin/sh
 
