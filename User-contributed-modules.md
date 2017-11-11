@@ -30,6 +30,7 @@ This is a list of modules written by polybar users. They can be added to the bar
 - [CPU Load](#cpu-load)
 - [Battery through TLP](#battery-through-tlp---supporting-de-facto-multiple-batteries)
 - [Claudius](#claudius)
+- [USB](#usb)
 ----------------------------------------
 
 # Archlinux updates
@@ -1283,4 +1284,51 @@ exec = pgrep -a python | grep 'claudius' &> /dev/null && echo "Claudius: ON" || 
 interval = 3
 click-left = claudius &
 click-right = pkill -f claudius
+```
+----------------------------------------
+# USB
+![usb](https://i.imgur.com/ofEA6El.png)
+
+## Description
+A shell script that displays the current mounted devices with their free space.
+
+The default path of the mounted devices is `/media`, it can be changed by passing your directory (for example `/media/$USER`) as argument.
+
+In order to avoid duplicate icons, it is better to launch the mount helpers without the tray icon.
+
+You can change the output of the size, on the line `size=df --output=avail -h $dir/$f | tail -1`, `avail` can be changed for `size`, `used`... See `man df` for more information.
+
+## Setup
+* Create a `~/.config/polybar/usb.sh` script.
+```bash
+#!/bin/sh
+
+# The USB symbol from ttf-font-awesome
+sym=""
+# The default directory
+dir="/media"
+
+if [ $# -ne 0 ]; then
+  dir="${1%/}"
+fi
+
+for f in `ls $dir`; do
+  # Outputs the size of the filesystem.
+  size=`df --output=avail -h $dir/$f | tail -1`
+  size="${size:1}B"
+  res="$res$sym $f ($size)  "
+done
+
+echo "$res"
+```
+
+## Module
+```ini
+[module/usb]
+type = custom/script
+interval = 10
+; Could be exec = ~/.config/polybar/usb.sh /media/$USER
+exec = ~/.config/polybar/usb.sh
+label = "%output:0:80%"
+format = "<label>"
 ```
