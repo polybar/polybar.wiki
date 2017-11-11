@@ -1299,7 +1299,7 @@ A shell script that displays the current mounted devices with their free space.
 The default path of the mounted devices is `/media`, it can be changed by passing your directory (for example `/media/$USER`) as argument.
 
 In order to avoid duplicate icons, it is better to launch the mount helpers without the tray icon.
-For udiskie, launch it (for example in ~/.xinitrc) with `udiskie -aNTF`.
+For udiskie, launch it (for example in ~/.xinitrc) with `udiskie -aNTF &`.
 
 ## Setup
 * Create a `~/.config/polybar/usb.sh` script.
