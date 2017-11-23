@@ -32,6 +32,7 @@ This is a list of modules written by polybar users. They can be added to the bar
 - [Battery through TLP](#battery-through-tlp---supporting-de-facto-multiple-batteries)
 - [Claudius](#claudius)
 - [USB](#usb)
+- [Uptime](#uptime)
 ----------------------------------------
 
 # Archlinux updates
@@ -1412,4 +1413,33 @@ exec = ~/.config/polybar/usb.sh
 click-left = udiskie-umount -a
 label = "%output:0:80%"
 format = "<label>"
+```
+----------------------------------------
+# Uptime
+
+## Description
+A shell script which displays the output of `uptime --pretty` in a minimal fashion.
+
+The default output of `uptime --pretty` is formatted as `up 2 days, 1 hour, 35 minutes`. This is fairly verbose for something like a status bar where space is precious. Therefore, this script utilizes `sed` to change this output to something more minimal:  
+
+`2d 1h 35m`  
+
+If you wish to prefix this output with text such as `"Uptime: "`, you can easily do so by adding `format-prefix = "Uptime: "` to the module section.
+
+## Setup
+* Create `~/.config/polybar/uptime.sh` script.
+```bash
+#!/bin/bash
+
+uptime --pretty | sed 's/up //' | sed 's/\ years\?,/y/' | sed 's/\ days\?,/d/' | sed 's/\ hours\?,\?/h/' | sed 's/\ minutes\?/m/'
+```
+
+## Module
+```ini
+[module/uptime]
+type = custom/script
+interval = 30
+exec = ~/.config/polybar/uptime.sh
+label = %output%
+format = <label>
 ```
