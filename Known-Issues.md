@@ -2,6 +2,7 @@ This page lists some of the issues one can encounter when using polybar. Either 
 
 # Contents
 - [Setting Module Backgrounds when using Gradients](#setting-module-backgrounds-when-using-gradients)
+- [libjsoncpp.so.11: cannot open shared object file](#libjsoncppso11-cannot-open-shared-object-file)
 
 ## Setting Module Backgrounds when using Gradients
 **Problem:** When you use a gradient as your polybar background, explicitly setting any module's background color to whatever you have set as `background-0`, either through the `-background` setting or the `%{B}` formatting tag, will not change the background color at all.
