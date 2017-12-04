@@ -75,6 +75,7 @@ icon-seekf = ⏩
 icon-random = 🔀
 icon-repeat = 🔁
 icon-repeatone = 🔂
+icon-consume = ✀
 
 ; Used to display the state of random/repeat/repeatone
 ; Only applies if <icon-[random|repeat|repeatone]> is used
