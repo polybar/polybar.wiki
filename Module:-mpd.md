@@ -29,6 +29,7 @@ interval = 2
 ;   <icon-random>
 ;   <icon-repeat>
 ;   <icon-repeatone>
+;   <icon-consume>
 ;   <icon-prev>
 ;   <icon-stop>
 ;   <icon-play>
