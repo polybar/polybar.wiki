@@ -276,6 +276,7 @@ double-click-left =
 double-click-middle =
 double-click-right =
 
+; Requires polybar to be built with xcursor support (xcb-util-cursor)
 ; Possible values are:
 ; - default   : The default pointer as before, can also be an empty string (default)
 ; - pointer   : Typically in the form of a hand
