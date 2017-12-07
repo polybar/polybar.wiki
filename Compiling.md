@@ -20,6 +20,9 @@ xcb-proto
 # Enables support for getting values from the X resource db
 libxcb-xrm-dev
 
+# Enables support for the `cursor-click` and `cursor-scroll` settings
+libxcb-cursor-dev
+
 # Enables the internal i3 module
 i3-wm
 
@@ -37,7 +40,7 @@ libcurl4-openssl-dev
 ~~~
 
 ~~~ sh
-sudo apt install cmake cmake-data libcairo2-dev libxcb1-dev libxcb-ewmh-dev libxcb-icccm4-dev libxcb-image0-dev libxcb-randr0-dev libxcb-util0-dev libxcb-xkb-dev pkg-config python-xcbgen xcb-proto libxcb-xrm-dev i3-wm libasound2-dev libmpdclient-dev libiw-dev libcurl4-openssl-dev
+sudo apt install cmake cmake-data libcairo2-dev libxcb1-dev libxcb-ewmh-dev libxcb-icccm4-dev libxcb-image0-dev libxcb-randr0-dev libxcb-util0-dev libxcb-xkb-dev pkg-config python-xcbgen xcb-proto libxcb-xrm-dev i3-wm libasound2-dev libmpdclient-dev libiw-dev libcurl4-openssl-dev libxcb-cursor-dev
 ~~~
 
 #### Version Mismatch between `xcb-proto` and `libxcb-randr0-dev`
@@ -66,7 +69,7 @@ Now you should be able to compile polybar without problems, just clear the build
 ### Fedora build dependencies
 ~~~ sh
 sudo dnf install cmake @development-tools gcc-c++
-sudo dnf install cairo-devel xcb-proto xcb-util-devel xcb-util-wm-devel xcb-util-image-devel 
+sudo dnf install cairo-devel xcb-proto xcb-util-devel xcb-util-wm-devel xcb-util-image-devel xcb-util-cursor-devel 
 
 # Optional module dependencies #
 ################################
