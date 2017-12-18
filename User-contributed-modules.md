@@ -1,3 +1,12 @@
+## Attention :)
+
+We have started to maintain a repository for user contributed scripts: [polybar-scripts](https://github.com/x70b1/polybar-scripts)
+
+The scripts on this page will be copied one by one. If you want to help or add a new script, send a pull request.
+
+***
+
+
 This is a list of modules written by polybar users. They can be added to the bar using a [`custom/script`](https://github.com/jaagr/polybar/wiki/Module:-script) module.
 
 **Disclaimer:** These scripts are not tested by the polybar developers, use them at your own risk.
