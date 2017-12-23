@@ -24,7 +24,6 @@ This is a list of modules written by polybar users. They can be added to the bar
 - [pulseaudio volume](#pulseaudio-volume)
 - [moc - info & control](#moc---info--control)
 - [anews](#anews)
-- [Compton](#compton)
 - [cmus](#cmus)
 - [mpv](#mpv)
 - [CPU Load](#cpu-load)
@@ -769,57 +768,6 @@ exec = .config/polybar/anews.py
 ```
 
 ----------------------------------------
-
-# Compton
-
-## Dependencies
-* [compton](https://github.com/chjj/compton)
-
-## Description
-A simple script that allows you to toggle Compton and shows if it is running
-
-## Setup
-Create two scrips:
-* ~/.config/polybar/compton.sh
-```bash
-#!/bin/sh
-
-#The icon that would change color
-icon=""
-
-if pgrep -x "compton" > /dev/null
-then
-	echo "%{F#00AF02}$icon" #Green
-else
-	echo "%{F#65737E}$icon" #Gray
-fi
-```
-
-* ~/.config/polybar/compton-toggle.sh
-```bash
-#!/bin/sh
-
-#The command for starting compton
-#always keep the -b argument!
-COMPTON="compton -b --vsync drm --paint-on-overlay"
-
-if pgrep -x "compton" > /dev/null
-then
-	killall compton
-else
-	$COMPTON
-fi
-```
-
-## Module
-```ini
-[module/compton]
-type = custom/script
-
-exec = ~/.config/polybar/compton.sh
-click-left = ~/.config/polybar/compton-toggle.sh
-interval = 5
-```
 
 # cmus
 ![cmus module](http://i.imgur.com/DhnQFrC.png)
