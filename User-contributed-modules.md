@@ -28,7 +28,6 @@ This is a list of modules written by polybar users. They can be added to the bar
 - [mpv](#mpv)
 - [CPU Load](#cpu-load)
 - [Claudius](#claudius)
-- [USB](#usb)
 - [Uptime](#uptime)
 - [XMonad](#xmonad)
 ----------------------------------------
@@ -945,19 +944,6 @@ done
 echo "${res%*  }"
 ```
 
-## Module
-```ini
-[module/usb]
-type = custom/script
-interval = 10
-; Could be exec = ~/.config/polybar/usb.sh /media/$USER
-exec = ~/.config/polybar/usb.sh
-; Unmount every devices on click
-click-left = udiskie-umount -a
-label = "%output:0:80%"
-format = "<label>"
-```
-----------------------------------------
 
 # XMonad
 ![](https://i.imgur.com/fsZd7gW.png)
