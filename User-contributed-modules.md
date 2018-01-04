@@ -18,11 +18,9 @@ This is a list of modules written by polybar users. They can be added to the bar
 - [Trash](#trash)
 - [pulseaudio volume](#pulseaudio-volume)
 - [moc - info & control](#moc---info--control)
-- [anews](#anews)
 - [cmus](#cmus)
 - [mpv](#mpv)
 - [Claudius](#claudius)
-- [Uptime](#uptime)
 - [XMonad](#xmonad)
 ----------------------------------------
 
@@ -472,46 +470,6 @@ click-middle = mocp -P
 
 ----------------------------------------
 
-# anews
-##  Show most recent archlinux news item
-![anews](http://i.imgur.com/FKZcpb6.png)
-
-## Dependencies
-* [python-feedparser](https://github.com/kurtmckee/feedparser//)
-
-
-## Setup
-* Create `~/.config/polybar/anews.py` script
-```python
-#!/usr/bin/python
-# Depends on python-feedparser
-# Read Arch Linux RSS news;
-
-import feedparser
-from subprocess import call
-import re
-import textwrap
-
-
-d = feedparser.parse("https://www.archlinux.org/feeds/news/")
-
-for f in range(0,1):
-    print( d.entries[f].title, )
-    xy = d.entries[f].title
-```
-* Then `chmod +x ~/.config/polybar/anews.py`
-## Module
-```ini
-[module/anews]
-type = custom/script
-interval = 1200
-format = <label>
-format-underline = #0a6cf5
-label = "%output%"
-exec = .config/polybar/anews.py
-```
-
-----------------------------------------
 
 # cmus
 ![cmus module](http://i.imgur.com/DhnQFrC.png)
@@ -529,7 +487,8 @@ cmusstatus=$(cmus-remote -C status)
 grep position <<< "$cmusstatus" 1>/dev/null 2>&1
 if [ ! $? -eq 0 ]; then exit; fi
 
-strindex() {
+strindex() {- [Uptime](#uptime)
+
   x="${1%%$2*}"
   [[ "$x" = "$1" ]] && echo -1 || echo "${#x}"
 }
