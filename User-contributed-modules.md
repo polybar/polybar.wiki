@@ -12,7 +12,6 @@ This is a list of modules written by polybar users. They can be added to the bar
 **Disclaimer:** These scripts are not tested by the polybar developers, use them at your own risk.
 
 # Contents
-- [Redshift](#redshift)
 - [Hamster Time Tracker](#hamster-time-tracker)
 - [Music Player - Basic track info (MPRIS)](#music-player---basic-track-info-mpris)
 - [Qmmp - info & control](#qmmp---info--control)
@@ -29,51 +28,6 @@ This is a list of modules written by polybar users. They can be added to the bar
 - [XMonad](#xmonad)
 ----------------------------------------
 
-# Redshift
-![redshift](http://i.imgur.com/Qbd09T0.png)
-
-## Dependencies
-* [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
-* [redshift](http://jonls.dk/redshift/)
-
-## Setup
-* Create `~/.config/polybar/redshift.sh` script
-```bash
-#!/bin/bash
-
-# Specifying the icon(s) in the script
-# This allows us to change its appearance conditionally
-icon=""
-
-pgrep -x redshift &> /dev/null
-if [[ $? -eq 0 ]]; then
-    temp=$(redshift -p 2>/dev/null | grep temp | cut -d' ' -f3)
-    temp=${temp//K/}
-fi
-
-# OPTIONAL: Append ' ${temp}K' after $icon
-if [[ -z $temp ]]; then
-    echo "%{F#65737E}$icon"       # Greyed out (not running)
-elif [[ $temp -ge 5000 ]]; then
-    echo "%{F#8FA1B3}$icon"       # Blue
-elif [[ $temp -ge 4000 ]]; then
-    echo "%{F#EBCB8B}$icon"       # Yellow
-else
-    echo "%{F#D08770}$icon"       # Orange
-fi
-
-```
-
-## Module
-```ini
-[module/redshift]
-type = custom/script
-interval = 5
-
-exec = ~/.config/polybar/redshift.sh
-```
-
-----------------------------------------
 
 # Hamster Time Tracker
 ![hamster](http://i.imgur.com/M0GAdSn.png)
