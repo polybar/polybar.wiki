@@ -21,7 +21,6 @@ This is a list of modules written by polybar users. They can be added to the bar
 - [anews](#anews)
 - [cmus](#cmus)
 - [mpv](#mpv)
-- [CPU Load](#cpu-load)
 - [Claudius](#claudius)
 - [Uptime](#uptime)
 - [XMonad](#xmonad)
@@ -604,32 +603,6 @@ interval = 1
 format = <label>
 label = %output%
 ```
-
-----------------------------------------
-# CPU Load
-
-## Description
-A script to show cpu load
-
-## Script
-* Create `~/.config/polybar/cpuload.sh` script
-```bash
-#!/usr/bin/env bash
-
-uptime | grep -ohe 'load average[s:][: ].*' | sed 's/,//g' | awk '{print $3" "$4" "$5}'
-
-```
-
-## Module
-```ini
-[module/cpuload]
-type = custom/script
-interval = 5
-format-underline = #f90000
-exec = ~/.config/polybar/cpuload.sh
-
-```
-
 
 ----------------------------------------
 # Claudius
