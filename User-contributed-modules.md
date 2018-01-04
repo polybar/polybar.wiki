@@ -649,47 +649,8 @@ interval = 3
 click-left = claudius &
 click-right = pkill -f claudius
 ```
+
 ----------------------------------------
-# USB
-![usb](https://i.imgur.com/ofEA6El.png)
-
-## Dependencies (optional)
-* [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/) for the USB icon.
-* [udisks2](https://www.archlinux.org/packages/?name=udisks2) with [udiskie](https://www.archlinux.org/packages/?name=udiskie) to unmount everything on left click.
-
-## Description
-A shell script which displays the current mounted devices with their free space.
-
-The default path of the mounted devices is `/media`, it can be changed by passing your directory (for example `/media/$USER`) as argument.
-
-In order to avoid duplicate icons, it is recommended to launch the mount helper without the tray icon.
-For udiskie, launch it (for example in ~/.xinitrc) with `udiskie -aT &`.
-
-## Setup
-* Create `~/.config/polybar/usb.sh` script.
-```bash
-#!/bin/sh
-
-# The USB symbol from ttf-font-awesome
-sym=""
-# The default directory
-dir="/media"
-
-if [ $# -ne 0 ]; then
-  dir="${1%/}"
-fi
-
-for f in `ls $dir`; do
-  # Outputs the size of the filesystem. 'avail' outputs available space,
-  # it can be changed for 'size', 'used'... See man df for more information.
-  size=`df --output=avail -h $dir/$f | tail -1`
-  size="${size:1}B"
-  res="$res$sym $f ($size)  "
-done
-
-echo "${res%*  }"
-```
-
 
 # XMonad
 ![](https://i.imgur.com/fsZd7gW.png)
