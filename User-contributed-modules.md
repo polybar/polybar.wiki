@@ -12,7 +12,6 @@ This is a list of modules written by polybar users. They can be added to the bar
 **Disclaimer:** These scripts are not tested by the polybar developers, use them at your own risk.
 
 # Contents
-- [Hamster Time Tracker](#hamster-time-tracker)
 - [Music Player - Basic track info (MPRIS)](#music-player---basic-track-info-mpris)
 - [Qmmp - info & control](#qmmp---info--control)
 - [Pomodoro](#pomodoro-timer)
@@ -26,45 +25,6 @@ This is a list of modules written by polybar users. They can be added to the bar
 - [Claudius](#claudius)
 - [Uptime](#uptime)
 - [XMonad](#xmonad)
-----------------------------------------
-
-
-# Hamster Time Tracker
-![hamster](http://i.imgur.com/M0GAdSn.png)
-
-## Dependencies
-* [aur: ttf-font-awesome](https://aur.archlinux.org/packages/ttf-font-awesome/)
-* [hamster-time-tracker](https://projecthamster.wordpress.com/)
-
-Note: Not yet tried with the new [Project Hamster Reboot](http://projecthamster.org/project-hamster-reboot.html).
-
-## Setup
-* Create `~/.config/polybar/hamster.sh` script
-```bash
-#!/bin/bash
-
-activity=$(hamster current 2> /dev/null | cut -d' ' -f 3- | sed 's/@.* / - /')
-
-# Foreground color formatting tags are optional
-if [[ -n $activity ]]; then
-    echo "%{F#B48EAD}$activity"    # Match icon color
-else
-    echo "%{F#65737E}No Activity"  # Greyed out
-fi
-```
-
-## Module
-```ini
-[module/hamster]
-type = custom/script
-interval = 2
-
-exec = ~/.config/polybar/hamster.sh
-
-format-prefix = " "
-format-prefix-foreground = ${colors.magenta}
-```
-
 ----------------------------------------
 
 # Music Player - Basic track info (MPRIS)
