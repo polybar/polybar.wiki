@@ -3,6 +3,7 @@
 Things to be done:
 - Occupied state
 - Filtering (only display workspaces with defined name/index/range)
+- Label for visible but not focused workspaces (on multiple monitors, see [`#950`](https://github.com/jaagr/polybar/issues/950))
 
 ---
 
