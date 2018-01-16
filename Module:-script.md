@@ -1,4 +1,4 @@
-This module executes the defined script and displays its output.
+This module executes the defined script and displays its output. You can find community-curated script modules in the [polybar-scripts](https://github.com/x70b1/polybar-scripts) repository.
 
 **NOTES**:  
 The module will wait for the script to finish until updating its contents. If you are launching an application, make sure you are sending it to the background by appending `&` after the line that executes the application.  
