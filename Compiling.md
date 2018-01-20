@@ -83,6 +83,9 @@ sudo dnf install i3-ipc jsoncpp-devel
 # Volume
 sudo dnf install alsa-lib-devel
 
+# Pulseaudio
+sudo dnf install pulseaudio-libs-devel
+
 # Network
 sudo dnf install wireless-tools-devel
 
