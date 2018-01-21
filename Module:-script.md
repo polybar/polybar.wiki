@@ -48,6 +48,7 @@ label = %output:0:15%...
 
 ; Available tokens:
 ;   %counter%
+;   %pid%
 ;
 ; "click-(left|middle|right)" will be executed using "/usr/bin/env sh -c [command]"
 click-left = echo left %counter%
@@ -56,6 +57,7 @@ click-right = echo right %counter%
 
 ; Available tokens:
 ;   %counter%
+;   %pid%
 ;
 ; "scroll-(up|down)" will be executed using "/usr/bin/env sh -c [command]"
 scroll-up = echo scroll up %counter%
@@ -75,3 +77,35 @@ format-underline = #268bd2
 format-prefix = "🖧 "
 format-prefix-foreground = #5b
 ~~~
+
+The `%pid%` token can be used to send signals to the script, allowing for multiple states. Here is an example of a date script with two states:
+```dosini
+[module/date]
+type = custom/script
+exec = /path/to/date.sh
+tail = true
+click-left = bash -c "kill -SIGUSR1 %pid%"
+```
+
+`date.sh`:
+```bash
+
+t=0
+
+toggle() {
+    t=$(((t + 1) % 2))
+}
+
+
+trap "toggle" USR1
+
+while true; do
+    if [ $t -eq 0 ]; then
+        date
+    else
+        date --rfc-3339=seconds
+    fi
+    sleep 1 &
+    wait
+done
+```
