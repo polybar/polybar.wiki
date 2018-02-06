@@ -5,7 +5,7 @@ This module shows volume and mute state for ALSA mixers. Most of the module func
 ### Basic settings
 ~~~ ini
 [module/volume]
-type = internal/alsa
+type = internal/volume
 
 ; Soundcard to be used
 ; Usually in the format hw:#
