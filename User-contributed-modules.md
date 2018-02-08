@@ -5,7 +5,7 @@ This means that everything written in Shell, Python or Perl is collected there. 
 
 ## Other languages
 
-### workspaces-xmonad
+### workspaces-xmonad (Haskell)
 
 This plugin contains two modules, one for displaying workspaces and one for displaying title of current window.
 The communication between XMonad and polybar is done by named pipes to achieve speed and memory efficiency.
