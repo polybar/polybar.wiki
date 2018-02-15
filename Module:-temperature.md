@@ -22,7 +22,7 @@ thermal-zone = 0
 ; Default reverts to thermal zone setting
 hwmon-path = /sys/devices/platform/coretemp.0/hwmon/hwmon2/temp1_input
 
-; Threshold temperature to display warning label
+; Threshold temperature to display warning label (in degrees celsius)
 ; Default: 80
 warn-temperature = 60
 ~~~
