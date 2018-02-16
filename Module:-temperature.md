@@ -29,6 +29,10 @@ warn-temperature = 60
 
 ### Additional formatting
 ~~~ ini
+; Whether or not to show units next to the temperature tokens (°C, °F)
+; Default: true
+units = false
+
 ; Available tags:
 ;   <label> (default)
 ;   <ramp>
