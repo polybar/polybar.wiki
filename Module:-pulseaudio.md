@@ -7,7 +7,7 @@ This module shows volume and mute state for Pulseaudio. It uses the specified si
 [module/pulseaudio]
 type = internal/pulseaudio
 
-; Sink to be used, if it exists (find using `pacmd list-sinks`)
+; Sink to be used, if it exists (find using `pacmd list-sinks`, name field)
 ; If not, uses default sink
 sink = alsa_output.pci-0000_12_00.3.analog-stereo
 ~~~
