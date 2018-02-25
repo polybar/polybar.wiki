@@ -29,6 +29,15 @@ format = <label> <bar-used>
 ;   %mb_used%
 ;   %mb_free%
 ;   %mb_total%
+;   %percentage_swap_used%
+;   %percentage_swap_free%
+;   %mb_swap_total%
+;   %mb_swap_free%
+;   %mb_swap_used%
+;   %gb_swap_total%
+;   %gb_swap_free%
+;   %gb_swap_used%
+
 label = RAM %gb_used%/%gb_free%
 
 ; Only applies if <bar-used> is used
