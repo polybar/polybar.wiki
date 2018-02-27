@@ -39,7 +39,7 @@ libmpdclient-dev
 libiw-dev
 
 # Enables the internal github module
-libcurl4-openssl-dev (or libjsoncpp-dev)
+libcurl4-openssl-dev (or libcurlpp-dev)
 ~~~
 
 ~~~ sh
