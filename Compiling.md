@@ -25,6 +25,7 @@ libxcb-cursor-dev
 
 # Enables the internal i3 module
 i3-wm
+libjsoncpp-dev
 
 # Enables the internal volume module
 libasound2-dev
