@@ -37,7 +37,7 @@ format-mounted = <label-mounted>
 
 ; Available tags:
 ;   <label-unmounted> (default)
-format-unmounted = <label-mounted>
+format-unmounted = <label-unmounted>
 
 ; Available tokens:
 ;   %mountpoint%
