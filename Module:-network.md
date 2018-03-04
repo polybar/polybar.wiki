@@ -39,8 +39,8 @@ udspeed-minwidth = 5
 ; Default: false
 accumulate-stats = true
 
-; Consider an `UNKOWN` interface state as up.
-; Some devices have an unkown state, even when they're running
+; Consider an `UNKNOWN` interface state as up.
+; Some devices have an unknown state, even when they're running
 ; Default: false
 unknown-as-up = true
 ~~~
