@@ -10,6 +10,7 @@ type = internal/volume
 
 ; Soundcard to be used
 ; Usually in the format hw:#
+; You can find the different card numbers in `/proc/asound/cards`
 master-soundcard = default
 speaker-soundcard = default
 headphone-soundcard = default
@@ -21,6 +22,8 @@ master-mixer = Master
 ; Optionally define speaker and headphone mixers
 ; Use the following command to list available mixer controls:
 ; $ amixer scontrols | sed -nr "s/.*'([[:alnum:]]+)'.*/\1/p"
+; If speaker or headphone-soundcard isn't the default, 
+; use `amixer -c #` where # is the number of the speaker or headphone soundcard
 ; Default: none
 speaker-mixer = Speaker
 ; Default: none
