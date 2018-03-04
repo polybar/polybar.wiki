@@ -38,6 +38,11 @@ udspeed-minwidth = 5
 ; when querying for up/downspeed rate
 ; Default: false
 accumulate-stats = true
+
+; Consider an `UNKOWN` interface state as up.
+; Some devices have an unkown state, even when they're running
+; Default: false
+unknown-as-up = true
 ~~~
 
 ### Additional formatting
