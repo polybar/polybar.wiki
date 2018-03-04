@@ -32,6 +32,7 @@ headphone-mixer = Headphone
 ; NOTE: This is required if headphone_mixer is defined
 ; Use the following command to list available device controls
 ; $ amixer controls | sed -r "/CARD/\!d; s/.*=([0-9]+).*name='([^']+)'.*/printf '%3.0f: %s\n' '\1' '\2'/e" | sort
+; You may also need to use `amixer -c #` as above for the mixer names
 ; Default: none
 headphone-id = 9
 
