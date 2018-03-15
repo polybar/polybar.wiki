@@ -1,4 +1,4 @@
-:exclamation: **This module is deprecated in favor of [the new xbacklight module](https://github.com/jaagr/polybar/wiki/Module:-xbacklight)**
+**If this module doesn't work for you, try to use [the new xbacklight module](https://github.com/jaagr/polybar/wiki/Module:-xbacklight)**
 
 ---
 
