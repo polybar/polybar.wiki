@@ -84,7 +84,7 @@ The `%pid%` token can be used to send signals to the script, allowing for multip
 type = custom/script
 exec = /path/to/date.sh
 tail = true
-click-left = bash -c "kill -SIGUSR1 %pid%"
+click-left = kill -USR1 %pid%
 ```
 
 `date.sh`:
