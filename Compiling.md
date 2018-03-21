@@ -114,3 +114,6 @@ To do that run `cmake` again with the following arguments:
 ```
 cmake -DCMAKE_C_COMPILER="clang" -DCMAKE_CXX_COMPILER="clang++" ..
 ```
+
+## FreeBSD
+The building process on FreeBSD functions exactly the same as on linux, however, when using clang, you may have to pass `-DCMAKE_EXE_LINKER_FLAGS="-L/usr/local/lib"` to `cmake`. There is also a [port](https://svnweb.freebsd.org/ports/head/x11/polybar/) available.
