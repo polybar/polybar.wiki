@@ -20,6 +20,6 @@ format-padding = 4
 ; Available tokens:
 ;   %title%
 ; Default: %title%
-label = Window: %title%
+label = %title%
 label-maxlen = 50
 ~~~
