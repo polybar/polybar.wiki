@@ -99,7 +99,7 @@ sudo dnf install libcurl-devel
 
 ## Building
 ~~~ sh
-# Make sure to type the `git' command as is to clone all git submodules too, so you don't endup https://github.com/jaagr/polybar/issues/1144
+# Make sure to type the `git' command as is to clone all git submodules too
 git clone --recursive https://github.com/jaagr/polybar
 mkdir polybar/build
 cd polybar/build
