@@ -43,6 +43,7 @@ format-charging = <animation-charging> <label-charging>
 ;   <label-discharging> (default)
 ;   <bar-capacity>
 ;   <ramp-capacity>
+;   <animation-discharging>
 format-discharging = <ramp-capacity> <label-discharging>
 
 ; Available tags:
@@ -85,6 +86,15 @@ animation-charging-3 = 
 animation-charging-4 = 
 ; Framerate in milliseconds
 animation-charging-framerate = 750
+
+; Only applies if <animation-discharging> is used
+animation-discharging-0 = 
+animation-discharging-1 = 
+animation-discharging-2 = 
+animation-discharging-3 = 
+animation-discharging-4 = 
+; Framerate in milliseconds
+animation-discharging-framerate = 500
 ~~~
 
 
