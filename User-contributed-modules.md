@@ -11,7 +11,7 @@ Requires: `cpupower`
 ```ini
 [module/cpufreq]
 type = custom/script
-exec = cpupower frequency-info -fm | tail -n1  | grep -oP '(?<=frequency: )([^ ]+ [^ ]+)'
+exec = cpupower frequency-info -fm | grep -oP '(?<=frequency: )([^ ]+ [^ ]+)'
 interval = 2
 format-underline = #f90000
 ```
