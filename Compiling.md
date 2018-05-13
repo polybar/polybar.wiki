@@ -1,5 +1,5 @@
 ## Dependencies
-
+See the [README](/jaagr/polybar/#dependencies) for a general list of dependencies.
 ### apt-get
 ~~~ sh
 # Required
