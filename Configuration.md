@@ -38,7 +38,7 @@ key = ${root.foreground}
 key = ${env:VAR:fallback value}
 
 ; Values in the X resources db can be referenced using:
-; NOTE: Requires `xcb-utils-xrm`
+; NOTE: Requires `xcb-util-xrm`
 key = ${xrdb:KEY:fallback value}
 
 ; File contents can be referenced using:
