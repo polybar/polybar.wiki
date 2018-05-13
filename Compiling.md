@@ -12,7 +12,6 @@ libxcb-icccm4-dev
 libxcb-image0-dev
 libxcb-randr0-dev
 libxcb-util0-dev
-libxcb-xkb-dev
 pkg-config
 python-xcbgen
 xcb-proto
@@ -22,6 +21,9 @@ libxcb-xrm-dev
 
 # Enables support for the `cursor-click` and `cursor-scroll` settings
 libxcb-cursor-dev
+
+# Enables the internal xkeyboard module
+libxcb-xkb-dev
 
 # Enables the internal i3 module
 i3-wm
