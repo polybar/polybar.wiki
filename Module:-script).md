@@ -1,1 +1,0 @@
-I'd like to be able to use the sliding bar that the volume and backlight modules support by default, within another script. Is this possible?
