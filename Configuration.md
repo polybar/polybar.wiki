@@ -18,7 +18,7 @@ str = "   My string"
 mylist-0 = value
 mylist-1 = value
 mylist-2 = value
-; "Holey" lists will not work; to define mylist-4 
+; Lists cannot have gaps. To define mylist-4 
 ; you will also have to define mylist-3
 ~~~
 
