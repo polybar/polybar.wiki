@@ -37,7 +37,7 @@ format-volume = <ramp-volume> <label-volume>
 ; Available tokens:
 ;   %percentage% (default)
 label-muted = 🔇 muted
-label-muted-foreground = #66
+label-muted-foreground = #666
 
 ; Only applies if <ramp-volume> is used
 ramp-volume-0 = 🔈
