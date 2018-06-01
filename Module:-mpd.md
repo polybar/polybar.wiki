@@ -48,6 +48,7 @@ format-online = <icon-prev> <icon-seekb> <icon-stop> <toggle> <icon-seekf> <icon
 
 ; Available tokens:
 ;   %artist%
+;   %album-artist%
 ;   %album%
 ;   %date%
 ;   %title%
