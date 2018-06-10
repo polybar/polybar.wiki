@@ -65,6 +65,7 @@ format-packetloss = <animation-packetloss> <label-connected>
 ; Available tokens:
 ;   %ifname%    [wireless+wired]
 ;   %local_ip%  [wireless+wired]
+;   %local_ip6% [wireless+wired]
 ;   %essid%     [wireless]
 ;   %signal%    [wireless]
 ;   %upspeed%   [wireless+wired]
@@ -83,6 +84,7 @@ label-disconnected-foreground = #66ffffff
 ; Available tokens:
 ;   %ifname%    [wireless+wired]
 ;   %local_ip%  [wireless+wired]
+;   %local_ip6% [wireless+wired]
 ;   %essid%     [wireless]
 ;   %signal%    [wireless]
 ;   %linkspeed% [wired]
