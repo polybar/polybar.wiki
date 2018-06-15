@@ -99,6 +99,52 @@ sudo dnf install libmpdclient-devel
 sudo dnf install libcurl-devel
 ~~~
 
+### openSUSE build dependencies
+~~~sh
+# Required
+cmake
+gcc-c++
+cairo-devel
+libxcb-devel
+python-devel
+xcb-proto-devel
+xcb-util-image-devel
+xcb-util-wm-devel
+xcb-util-xrm-devel
+xcb-util-cursor-devel
+
+sudo zypper in cmake gcc-c++ cairo-devel libxcb-devel python-devel xcb-proto-devel xcb-util-image-devel xcb-util-wm-devel xcb-util-xrm-devel xcb-util-cursor-devel
+~~~
+
+~~~sh
+# Optional module dependencies #
+################################
+
+# i3 or i3-gaps
+i3-devel or i3-gaps-devel
+jsoncpp-devel
+
+# Volume
+alsa-devel
+
+# Pulseaudio
+libpulse-devel
+
+# Xkeyboard 
+libxcb-xkb1
+
+# MPD
+libmpdclient-devel
+
+# Github
+libcurl-devel
+
+# Network
+libiw-devel
+
+sudo zypper in alsa-devel libpulse-devel i3-gaps-devel jsoncpp-devel libmpdclient-devel libcurl-devel libiw-devel libxcb-xkb1
+~~~
+
 ## Building
 ~~~ sh
 # Make sure to type the `git' command as is to clone all git submodules too
