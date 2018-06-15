@@ -9,6 +9,8 @@ You must have `libmpdclient` or `libmpdclient-dev` installed before you compile 
 [module/mpd]
 type = internal/mpd
 
+; Host where mpd is running (either ip or domain name)
+; Can also be the full path to a unix socket where mpd is running.
 host = 127.0.0.1
 port = 6600
 password = mysecretpassword
