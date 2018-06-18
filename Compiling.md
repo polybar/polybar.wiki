@@ -1,7 +1,7 @@
 ## Dependencies
 See the [README](/jaagr/polybar/#dependencies) for a general list of dependencies.
 
-Click [here](jaagr/polybar#getting-started) to check if polybar was already packaged for your distro.
+Click [here](/jaagr/polybar#getting-started) to check if polybar was already packaged for your distro.
 
 | Dependencies | apt-get | Fedora | openSUSE |
 | ---------- | ------- | ------ | -------- |
