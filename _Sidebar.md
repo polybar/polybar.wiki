@@ -1,8 +1,8 @@
 - [Home](./Home)
-- [Compiling](./Compiling)
-- [Configuration](./Configuration)
-- [Fonts](./Fonts)
-- [Formatting](./Formatting)
+    * [Compiling](./Compiling)
+    * [Configuration](./Configuration)
+    * [Fonts](./Fonts)
+    * [Formatting](./Formatting)
 - [Inter process messaging](./Inter-process-messaging)
 - [Known Issues](./Known-Issues)
 - Modules:
