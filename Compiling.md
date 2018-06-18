@@ -23,7 +23,7 @@ Click [here](/jaagr/polybar#getting-started) to check if polybar was already pac
 | jsoncpp | `internal/i3` | `libjsoncpp-dev` | `jsoncpp-devel` | `jsoncpp-devel` |
 | libmpdclient | `internal/mpd` | `libmpdclient-dev` | `libmpdclient-devel` | `libmpdclient-devel` |
 | libcurl | `internal/github` | `libcurl4-openssl-dev` <br /> (or `libcurlpp-dev`) | `libcurl-devel` | `libcurl-devel` |
-| wireless_tools | `internal/network` | `libiw-dev` | `wireless-tools-devel` | `libiw-devel` |
+| wireless_tools | `internal/network` | `libiw-dev` | `wireless-tools-devel` | `wireless-tools` <br />`libiw-devel` |
 
 ## Building
 ~~~ sh
