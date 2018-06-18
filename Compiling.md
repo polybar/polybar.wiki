@@ -3,7 +3,7 @@ See the [README](/jaagr/polybar/#dependencies) for a general list of dependencie
 
 Click [here](/jaagr/polybar#getting-started) to check if polybar was already packaged for your distro.
 
-| Dependencies | apt-get | Fedora | openSUSE |
+| Dependency | apt-get | Fedora | openSUSE |
 | ---------- | ------- | ------ | -------- |
 | cmake | `cmake`  <br />`cmake-data`  <br />`pkg-config` | `cmake` <br />`@development-tools` | `cmake` |
 | cairo | `libcairo2-dev` | `cairo-devel` | `cairo-devel` |
@@ -12,7 +12,7 @@ Click [here](/jaagr/polybar#getting-started) to check if polybar was already pac
 | xcb-util-image | `libxcb-image0-dev` | `xcb-util-image-devel` | `xcb-util-image-devel` |
 | xcb-util-wm | `libxcb-ewmh-dev` <br />`libxcb-icccm4-dev` | `xcb-util-wm-devel` | `xcb-util-wm-devel` |
 
-| Optional Dependencies | Required for | apt-get | Fedora | openSUSE |
+| Optional Dependency | Required for | apt-get | Fedora | openSUSE |
 | --------------------- | ------------ | ------- | ------ | -------- |
 | libxcb-xkb | `internal/xkeyboard` | `libxcb-xkb-dev` | - | `libxcb-xkb1` |
 | xbc-util-xrm | `${xrdb:...}` | `libxcb-xrm-dev` | `libxcb-xrm-devel` | `xcb-util-xrm-devel` |
