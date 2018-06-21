@@ -15,13 +15,16 @@ master-soundcard = default
 speaker-soundcard = default
 headphone-soundcard = default
 
-; Name of the master mixer
+; Name of the master, speaker and headphone mixers
 ; Use the following command to list available mixer controls:
 ; $ amixer scontrols | sed -nr "s/.*'([[:alnum:]]+)'.*/\1/p"
 ; If master, speaker or headphone-soundcard isn't the default, 
-; use `amixer -c #` where # is the number of the master, speaker or headphone soundcard
+; use `amixer -c # scontrols` instead where # is the number 
+; of the master, speaker or headphone soundcard respectively
+;
 ; Default: Master
 master-mixer = Master
+
 ; Optionally define speaker and headphone mixers
 ; Default: none
 speaker-mixer = Speaker
@@ -31,7 +34,7 @@ headphone-mixer = Headphone
 ; NOTE: This is required if headphone_mixer is defined
 ; Use the following command to list available device controls
 ; $ amixer controls | sed -r "/CARD/\!d; s/.*=([0-9]+).*name='([^']+)'.*/printf '%3.0f: %s\n' '\1' '\2'/e" | sort
-; You may also need to use `amixer -c #` as above for the mixer names
+; You may also need to use `amixer -c # controls` as above for the mixer names
 ; Default: none
 headphone-id = 9
 
