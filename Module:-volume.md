@@ -9,7 +9,7 @@ When using a binary that was compiled against the newest, unreleased, commit, yo
 type = internal/volume
 
 ; Soundcard to be used
-; Usually in the format hw:#
+; Usually in the format hw:# where # is the card number
 ; You can find the different card numbers in `/proc/asound/cards`
 master-soundcard = default
 speaker-soundcard = default
