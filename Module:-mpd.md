@@ -31,6 +31,7 @@ interval = 2
 ;   <icon-random>
 ;   <icon-repeat>
 ;   <icon-repeatone>
+;   <icon-single> - (unreleased) Toggle playing only a single song. Replaces <icon-repeatone>
 ;   <icon-consume>
 ;   <icon-prev>
 ;   <icon-stop>
@@ -78,10 +79,11 @@ icon-seekf = ⏩
 icon-random = 🔀
 icon-repeat = 🔁
 icon-repeatone = 🔂
+icon-single = 🔂
 icon-consume = ✀
 
-; Used to display the state of random/repeat/repeatone
-; Only applies if <icon-[random|repeat|repeatone]> is used
+; Used to display the state of random/repeat/repeatone/single
+; Only applies if <icon-[random|repeat|repeatone|single]> is used
 toggle-on-foreground = #ff
 toggle-off-foreground = #55
 
