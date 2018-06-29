@@ -206,9 +206,10 @@ Actions handlers are defined using the following syntax: `%{A<button-index><colo
 %{A1:command:} clickable text %{A}
 ~~~
 **Note:** If `command` contains any colons (`:`), you have to escape them with a backslash like this: `\:`. Otherwise the colon acts as the command delimiter and polybar would only parse the command until the colon.
+
 The following values for `<button-index>` are allowed:
-* `1`: left-click
-* `1`: left-click
-* `1`: left-click
-* `1`: left-click
-* `1`: left-click
+* `1`: left click
+* `2`: middle click
+* `3`: right click
+* `4`: scroll up
+* `5`: scroll down
