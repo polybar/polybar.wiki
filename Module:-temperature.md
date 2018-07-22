@@ -29,7 +29,7 @@ warn-temperature = 60
 
 ### Additional formatting
 ~~~ ini
-; Whether or not to show units next to the temperature tokens (°C, °F)
+; Whether or not to show units next to the temperature tokens (°C, °F) (unreleased)
 ; Default: true
 units = false
 
