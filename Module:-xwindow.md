@@ -22,4 +22,10 @@ format-padding = 4
 ; Default: %title%
 label = %title%
 label-maxlen = 50
+
+; Used instead of label when there is now window title (unreleased)
+; Available tokens:
+;   None
+label-empty = Empty
+label-empty-foreground = #707880
 ~~~
