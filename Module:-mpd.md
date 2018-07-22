@@ -30,7 +30,7 @@ interval = 2
 ;   <toggle-stop> - gets replaced with <icon-(stop|play)>
 ;   <icon-random>
 ;   <icon-repeat>
-;   <icon-repeatone>
+;   <icon-repeatone> (deprecated)
 ;   <icon-single> - (unreleased) Toggle playing only a single song. Replaces <icon-repeatone>
 ;   <icon-consume> - (unreleased)
 ;   <icon-prev>
