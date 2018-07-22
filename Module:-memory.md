@@ -16,8 +16,8 @@ interval = 3
 ;   <label> (default)
 ;   <bar-used>
 ;   <bar-free>
-;   <ramp-used>
-;   <ramp-free>
+;   <ramp-used> (unreleased)
+;   <ramp-free> (unreleased)
 format = <label> <bar-used>
 
 ; Available tokens:
