@@ -32,7 +32,7 @@ interval = 2
 ;   <icon-repeat>
 ;   <icon-repeatone>
 ;   <icon-single> - (unreleased) Toggle playing only a single song. Replaces <icon-repeatone>
-;   <icon-consume>
+;   <icon-consume> - (unreleased)
 ;   <icon-prev>
 ;   <icon-stop>
 ;   <icon-play>
