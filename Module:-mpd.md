@@ -31,8 +31,8 @@ interval = 2
 ;   <icon-random>
 ;   <icon-repeat>
 ;   <icon-repeatone> (deprecated)
-;   <icon-single> - (unreleased) Toggle playing only a single song. Replaces <icon-repeatone>
-;   <icon-consume> - (unreleased)
+;   <icon-single> - Toggle playing only a single song. Replaces <icon-repeatone>
+;   <icon-consume>
 ;   <icon-prev>
 ;   <icon-stop>
 ;   <icon-play>
@@ -51,7 +51,7 @@ format-online = <icon-prev> <icon-seekb> <icon-stop> <toggle> <icon-seekf> <icon
 
 ; Available tokens:
 ;   %artist%
-;   %album-artist% (unreleased)
+;   %album-artist%
 ;   %album%
 ;   %date%
 ;   %title%

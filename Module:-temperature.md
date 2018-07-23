@@ -29,7 +29,7 @@ warn-temperature = 60
 
 ### Additional formatting
 ~~~ ini
-; Whether or not to show units next to the temperature tokens (°C, °F) (unreleased)
+; Whether or not to show units next to the temperature tokens (°C, °F)
 ; Default: true
 units = false
 
@@ -44,16 +44,16 @@ format = <ramp> <label>
 format-warn = <ramp> <label-warn>
 
 ; Available tokens:
-;   %temperature% (default, in °C)
-;   %temperature-c%   (temperature, in °C)
-;   %temperature-f%   (temperature, in °F)
-label = TEMP %temperature%
+;   %temperature% (deprecated)
+;   %temperature-c%   (default, temperature in °C)
+;   %temperature-f%   (temperature in °F)
+label = TEMP %temperature-c%
 
 ; Available tokens:
-;   %temperature% (default, in °C)
-;   %temperature-c%   (temperature, in °C)
-;   %temperature-f%   (temperature, in °F)
-label-warn = TEMP %temperature%
+;   %temperature% (deprecated)
+;   %temperature-c%   (default, temperature in °C)
+;   %temperature-f%   (temperature in °F)
+label-warn = TEMP %temperature-c%
 label-warn-foreground = #f00
 
 ; Requires the <ramp> tag

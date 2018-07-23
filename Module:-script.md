@@ -48,7 +48,7 @@ label = %output:0:15%...
 
 ; Available tokens:
 ;   %counter%
-;   %pid% (unreleased)
+;   %pid%
 ;
 ; "click-(left|middle|right)" will be executed using "/usr/bin/env sh -c [command]"
 click-left = echo left %counter%
@@ -57,7 +57,7 @@ click-right = echo right %counter%
 
 ; Available tokens:
 ;   %counter%
-;   %pid% (unreleased)
+;   %pid%
 ;
 ; "scroll-(up|down)" will be executed using "/usr/bin/env sh -c [command]"
 scroll-up = echo scroll up %counter%

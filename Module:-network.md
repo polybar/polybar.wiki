@@ -39,7 +39,7 @@ udspeed-minwidth = 5
 ; Default: false
 accumulate-stats = true
 
-; Consider an `UNKNOWN` interface state as up. (unreleased)
+; Consider an `UNKNOWN` interface state as up.
 ; Some devices have an unknown state, even when they're running
 ; Default: false
 unknown-as-up = true
@@ -65,7 +65,7 @@ format-packetloss = <animation-packetloss> <label-connected>
 ; Available tokens:
 ;   %ifname%    [wireless+wired]
 ;   %local_ip%  [wireless+wired]
-;   %local_ip6% [wireless+wired] (unreleased)
+;   %local_ip6% [wireless+wired]
 ;   %essid%     [wireless]
 ;   %signal%    [wireless]
 ;   %upspeed%   [wireless+wired]
@@ -84,7 +84,7 @@ label-disconnected-foreground = #66ffffff
 ; Available tokens:
 ;   %ifname%    [wireless+wired]
 ;   %local_ip%  [wireless+wired]
-;   %local_ip6% [wireless+wired] (unreleased)
+;   %local_ip6% [wireless+wired]
 ;   %essid%     [wireless]
 ;   %signal%    [wireless]
 ;   %linkspeed% [wired]

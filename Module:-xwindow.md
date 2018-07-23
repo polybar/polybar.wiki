@@ -23,7 +23,7 @@ format-padding = 4
 label = %title%
 label-maxlen = 50
 
-; Used instead of label when there is now window title (unreleased)
+; Used instead of label when there is now window title
 ; Available tokens:
 ;   None
 label-empty = Empty

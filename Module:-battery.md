@@ -43,7 +43,7 @@ format-charging = <animation-charging> <label-charging>
 ;   <label-discharging> (default)
 ;   <bar-capacity>
 ;   <ramp-capacity>
-;   <animation-discharging> (unreleased)
+;   <animation-discharging>
 format-discharging = <ramp-capacity> <label-discharging>
 
 ; Available tags:

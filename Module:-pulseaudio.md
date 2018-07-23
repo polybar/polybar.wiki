@@ -1,7 +1,5 @@
 This module shows volume and mute state for Pulseaudio. It uses the specified sink in the config if available, and uses the default sink if it is not available or provided.
 
-**NOTE**: This module is unreleased and requires the project to be built from the latest source with Pulseaudio support.
-
 ### Basic settings
 ~~~ ini
 [module/pulseaudio]

@@ -16,8 +16,8 @@ interval = 3
 ;   <label> (default)
 ;   <bar-used>
 ;   <bar-free>
-;   <ramp-used> (unreleased)
-;   <ramp-free> (unreleased)
+;   <ramp-used>
+;   <ramp-free>
 format = <label> <bar-used>
 
 ; Available tokens:
@@ -29,14 +29,14 @@ format = <label> <bar-used>
 ;   %mb_used%
 ;   %mb_free%
 ;   %mb_total%
-;   %percentage_swap_used% (unreleased)
-;   %percentage_swap_free% (unreleased)
-;   %mb_swap_total% (unreleased)
-;   %mb_swap_free% (unreleased)
-;   %mb_swap_used% (unreleased)
-;   %gb_swap_total% (unreleased)
-;   %gb_swap_free% (unreleased)
-;   %gb_swap_used% (unreleased)
+;   %percentage_swap_used%
+;   %percentage_swap_free%
+;   %mb_swap_total%
+;   %mb_swap_free%
+;   %mb_swap_used%
+;   %gb_swap_total%
+;   %gb_swap_free%
+;   %gb_swap_used%
 
 label = RAM %gb_used%/%gb_free%
 

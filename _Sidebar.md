@@ -25,7 +25,7 @@
     * [script](./Module:-script)
     * [temperature](./Module:-temperature)
     * [text](./Module:-text)
-    * [volume](./Module:-volume)
+    * [alsa](./Module:-alsa)
     * [xbacklight](./Module:-xbacklight)
     * [xkeyboard](./Module:-xkeyboard)
     * [xwindow](./Module:-xwindow)

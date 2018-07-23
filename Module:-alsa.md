@@ -1,12 +1,11 @@
 This module shows volume and mute state for ALSA mixers. Most of the module functionality should work as long as you are using an alsa backend, like pulseaudio-alsa (use the [`internal/pulseaudio`](https://github.com/jaagr/polybar/wiki/Module:-pulseaudio), if you experience any issues)
 
 **NOTE**: This module requires the project to be built with ALSA support.
-When using a binary that was compiled against the newest, unreleased, commit, you have to use `type = internal/alsa`
 
 ### Basic settings
 ~~~ ini
-[module/volume]
-type = internal/volume
+[module/alsa]
+type = internal/alsa
 
 ; Soundcard to be used
 ; Usually in the format hw:# where # is the card number
