@@ -8,6 +8,7 @@
 - For Developers:
     * [Release Guidelines](./Release-Guidelines)
 - Modules:
+    * [alsa](./Module:-alsa)
     * [backlight](./Module:-backlight)
     * [battery](./Module:-battery)
     * [bspwm](./Module:-bspwm)
@@ -25,7 +26,6 @@
     * [script](./Module:-script)
     * [temperature](./Module:-temperature)
     * [text](./Module:-text)
-    * [alsa](./Module:-alsa)
     * [xbacklight](./Module:-xbacklight)
     * [xkeyboard](./Module:-xkeyboard)
     * [xwindow](./Module:-xwindow)
