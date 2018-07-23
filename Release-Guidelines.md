@@ -1,1 +1,40 @@
 We try to follow [Semantic Versioning](https://semver.org/) in this project. This basically means breaking changes require a new major release, new features require a minor release and bug fixes require a patch release. For unintended breaking changes, we don't always bump the major version number, it depends on the severity.
+
+*From version 3.2.0 onwards we try to follow the following guidelines on how to do releases and where to put them.*
+
+# Publishing a new Release
+There can be three types of releases: major, minor and patch releases. The process for major and minor releases is the same, we're going to reference both of them as minor releases below.
+
+All releases, after their release PR was merged, have to be drafted and released with the [github release tool](https://github.com/jaagr/polybar/releases/new), this ensures that they show up in github's [list of releases](https://github.com/jaagr/polybar/releases) and that they are properly tagged.
+
+## Minor Release
+A minor release marks the current state of the `master` branch as the new version. To retain our ability to do patch releases even when there have been new features added, on every minor release, a new branch is created for that release. The name of that branch is the numeric name of the release without the patch number (e.g. 3.2 or 4.0), this avoids name conflicts with the version tags. The branch points to the release commit on the `master` branch.
+The release commit is created by first opening a release PR (see [`#1338`](https://github.com/jaagr/polybar/pull/1338) or [`#863`](https://github.com/jaagr/polybar/pull/863)) and after review squashing it into a single commit containing the changelog for that release.
+
+After all this is done, a new release is drafted and published with the [github release tool](https://github.com/jaagr/polybar/releases/new) with the target set to the release branch. Ideally the release text is already drafted and only has to be published.
+
+This way we can do normal development on the `master` and fix errors in minor releases by cherry-picking commits onto the release branch without having to release all the work on `master` (which would force us to do a minor release).
+
+## Patch Release
+Patch releases are required when we want to release bug fixes. Generally the bug was already fixed in `master` and we want it to be in a patch release. To do this, we open a PR, which cherry-picks the bug fix onto the release branch.
+
+After that, the same as with minor releases, a release PR is created and after it is reviewed and squashed, a new release is drafted and published in the github release tool.
+It is important that the PR to cherry-pick the bug fixes and the release PR are separate PRs, because otherwise squashing the release PR would also squash the bug fixes in the release branch.
+
+## Release PR
+As already mentioned, every release needs to be preceded by a release PR which updates the version numbers and gives some explanation as to why a release is needed.
+
+The release PR needs to update the version number in:
+* The `GIT_TAG` and `GIT_TAG_NAMESPACE` macro in `include/version.hpp`
+* Both AUR `PKGBUILD`s (`pkgrel` needs to be reset to `1` as well)
+* The 'Building from source' section in `README.md`, this is only necessary for minor releases. Here it has to be set to the *branch name* of the release branch. This way users will always get the latest patch release for a given minor version.
+
+After it is reviewed, the release PR is squashed and the changelog for the new version is copied into the commit message body.
+
+## Changelog
+Each release should come with a changelog briefly explaining what has changed for the user. It should generally be separated into 'Deprecations', 'Features', and 'Fixes', with 'Breaking Changes' listed separately.
+
+See [old releases](https://github.com/jaagr/polybar/releases) for how to format the changelog.
+
+## Deprecations
+If any publicly facing part of polybar is being deprecated, it should be marked as such in the code, through warnings/errors in the log, and by comments in the wiki. Every deprecated functionality is kept until the next major release and removed there, unless it has not been deprecated in a minor release before.
