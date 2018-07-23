@@ -5,6 +5,8 @@
     * [Formatting](./Formatting)
 - [Inter process messaging](./Inter-process-messaging)
 - [Known Issues](./Known-Issues)
+- For Developers:
+    * [Release Guidelines](./Release-Guidelines)
 - Modules:
     * [backlight](./Module:-backlight)
     * [battery](./Module:-battery)
