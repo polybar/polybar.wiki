@@ -1,0 +1,1 @@
+We try to follow [Semantic Versioning](https://semver.org/) in this project. This basically means breaking changes require a new major release, new features require a minor release and bug fixes require a patch release. For unintended breaking changes, we don't always bump the major version number, it depends on the severity.
