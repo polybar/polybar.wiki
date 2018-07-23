@@ -195,6 +195,13 @@ black bg, white fg %{R} white bg, black fg
 %{o#ff9900 +o} orange overline %{o#0000ff} blue overline %{o-} default overline color %{-o} overline disabled
 ~~~
 
+### Font `%{T}`
+~~~
+%{T3} Use third font %{T-} use first (default) font
+~~~
+
+See also [[Fonts]].
+
 ### Offset `%{O}`
 ~~~
 %{O10} pushed 10 pixels to the right %{O-5} 5 pixels to the left
