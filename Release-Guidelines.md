@@ -15,11 +15,15 @@ After all this is done, a new release is drafted and published with the [github 
 
 This way we can do normal development on the `master` and fix errors in minor releases by cherry-picking commits onto the release branch without having to release all the work on `master` (which would force us to do a minor release).
 
+The milestone for the next minor release should be kept small, so that it can be completed and a new minor release can be published within a few months.
+
 ## Patch Release
 Patch releases are required when we want to release bug fixes. Generally the bug was already fixed in `master` and we want it to be in a patch release. To do this, we open a PR, which cherry-picks the bug fix onto the release branch.
 
 After that, the same as with minor releases, a release PR is created and after it is reviewed and squashed, a new release is drafted and published in the github release tool.
 It is important that the PR to cherry-pick the bug fixes and the release PR are separate PRs, because otherwise squashing the release PR would also squash the bug fixes in the release branch.
+
+Patch releases should be done every few bug fixes as to reduce the overhead of publishing a new release for every little fix. More critical bug fixes can of course be published on their own.
 
 ## Release PR
 As already mentioned, every release needs to be preceded by a release PR which updates the version numbers and gives some explanation as to why a release is needed.
@@ -35,6 +39,14 @@ After it is reviewed, the release PR is squashed and the changelog for the new v
 Each release should come with a changelog briefly explaining what has changed for the user. It should generally be separated into 'Deprecations', 'Features', and 'Fixes', with 'Breaking Changes' listed separately.
 
 See [old releases](https://github.com/jaagr/polybar/releases) for how to format the changelog.
+
+## After Release Checklist
+After any release is published, the following things should be done:
+
+* Check if the updated AUR `PKGBUILD`s both build properly
+* Push the new `PKGBUILD`s (and update `.SRCINFO`)
+* Make sure all the new functionality is documented on the wiki
+* Remove all `(unreleased)` notes from the wiki
 
 ## Deprecations
 If any publicly facing part of polybar is being deprecated, it should be marked as such in the code, through warnings/errors in the log, and by comments in the wiki. Every deprecated functionality is kept until the next major release and removed there, unless it has not been deprecated in a minor release before.
