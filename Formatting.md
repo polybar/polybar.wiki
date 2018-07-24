@@ -197,10 +197,10 @@ black bg, white fg %{R} white bg, black fg
 
 ### Font `%{T}`
 ~~~
-%{T3} Use third font %{T-} use first (default) font
+%{T3} Uses font-2 %{T-} use first (default) font
 ~~~
 
-See also [[Fonts]].
+Notice how the font tag uses a 1-based index, same as the `-font` property. See also [[Fonts]].
 
 ### Offset `%{O}`
 ~~~
