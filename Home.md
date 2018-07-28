@@ -35,7 +35,7 @@ Usage: polybar [OPTION]... BAR
 
 Create an executable file containing the startup logic, for example `$HOME/.config/polybar/launch.sh`:
 ~~~ sh
-#!/usr/bin/env sh
+#!/usr/bin/env bash
 
 # Terminate already running bar instances
 killall -q polybar
