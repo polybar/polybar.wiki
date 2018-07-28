@@ -29,10 +29,11 @@ The milestone for the next minor release should be kept small, so that it can be
 ### Patch Release
 Patch releases are required when we want to release bug fixes. Generally the bug was already fixed in `master` and we want it to be in a patch release. To do this, we open a PR, which cherry-picks the bug fix onto the release branch.
 
-After that, the same as with minor releases, a release PR is created and after it is reviewed and squashed, a new release is drafted and published in the github release tool.
-It is important that the PR to cherry-pick the bug fixes and the release PR are separate PRs, because otherwise squashing the release PR would also squash the bug fixes in the release branch.
+This PR with all the bug fixes, is at the same time the release PR and must contain the release commit (with the changelog in its commit message) as its last commit. This ensures that the head of any release branch is always a numbered release and not some unreleased dangling commit. This means that the patch release PR is **not** squashed but rebased.
 
-Patch releases should be done every few bug fixes as to reduce the overhead of publishing a new release for every little fix. More critical bug fixes can of course be published on their own.
+After the release PR is reviewed and merged, the same as with minor releases, a new release is drafted and published in the github release tool.
+
+Patch releases should be done only every few bug fixes as to reduce the overhead of publishing a new release for every little fix. More critical bug fixes can of course be published on their own.
 
 ### Release PR
 As already mentioned, every release needs to be preceded by a release PR which updates the version numbers and gives some explanation as to why a release is needed.
@@ -43,11 +44,16 @@ The release PR needs to update the version number in:
 * The 'Building from source' section in `README.md`, this is only necessary for minor releases. Here it has to be set to the *branch name* of the release branch. This way users will always get the latest patch release for a given minor version.
 
 After it is reviewed, the release PR is squashed and the changelog for the new version is copied into the commit message body.
+**Note:** For patch releases the release PR also contains the bug fix commits, so it is not squashed.
 
 ### Changelog
-Each release should come with a changelog briefly explaining what has changed for the user. It should generally be separated into 'Deprecations', 'Features', and 'Fixes', with 'Breaking Changes' listed separately.
+Each release should come with a changelog briefly explaining what has changed for the user. It should generally be separated into 'Deprecations', 'Features', and 'Fixes', with 'Breaking Changes' listed separately at the top.
 
 See [old releases](https://github.com/jaagr/polybar/releases) for how to format the changelog.
+
+Minor releases should list all the changes since the last minor release, this includes all the bug fixes published in patch releases.
+
+Since major releases generally break backwards compatibility in some way, their changelog should also prominently feature precisely what breaking changes were introduced. If suitable, maybe even separate documentation dedicated to the migration should be written.
 
 ### After Release Checklist
 After any release is published, the following things should be done:
