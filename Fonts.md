@@ -3,7 +3,7 @@ Make sure you read the [Configuration wiki page](https://github.com/jaagr/polyba
 ## Fonts
 If you don't explicitly set the font-index for a tag, the bar will iterate the font list and pick the first one that is able to draw the character. [Read more on the wiki page about Formatting](https://github.com/jaagr/polybar/wiki/Formatting) about what tags that allow you to define a specific font index.
 
-**NOTE**: The `-font` property is a 1-based index of available fonts (which means that `-font = 1` will use `font-0`).
+**NOTE**: The `-font` property is a 1-based index of available fonts (which means that `*-font = 1` will use `font-0`).
 
 ~~~dosini
 [bar/example]
