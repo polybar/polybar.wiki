@@ -31,6 +31,8 @@ Patch releases are required when we want to release bug fixes. Generally the bug
 
 This PR with all the bug fixes, is at the same time the release PR and must contain the release commit (with the changelog in its commit message) as its last commit. This ensures that the head of any release branch is always a numbered release and not some unreleased dangling commit. This means that the patch release PR is **not** squashed but rebased.
 
+In a patch release only the `polybar` PKGBUILD needs to be updated, the `PKGBUILD` for `polybar-git` stays the same.
+
 After the release PR is reviewed and merged, the same as with minor releases, a new release is drafted and published in the github release tool.
 
 Patch releases should be done only every few bug fixes as to reduce the overhead of publishing a new release for every little fix. More critical bug fixes can of course be published on their own.
@@ -40,7 +42,7 @@ As already mentioned, every release needs to be preceded by a release PR which u
 
 The release PR needs to update the version number in:
 * The `GIT_TAG` and `GIT_TAG_NAMESPACE` macro in `include/version.hpp`
-* Both AUR `PKGBUILD`s (`pkgrel` needs to be reset to `1` as well)
+* Both AUR `PKGBUILD`s (`pkgrel` needs to be reset to `1` as well). **Note:** For patch releases the `polybar-git.aur/PKGBUILD` should not be changed because the `polybar-git` package tracks the master branch and patch releases only change the release branches.
 * The 'Building from source' section in `README.md`, this is only necessary for minor releases. Here it has to be set to the *branch name* of the release branch. This way users will always get the latest patch release for a given minor version.
 
 After it is reviewed, the release PR is squashed and the changelog for the new version is copied into the commit message body.
