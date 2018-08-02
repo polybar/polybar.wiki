@@ -24,7 +24,7 @@ Click [here](/jaagr/polybar#getting-started) to check if polybar was already pac
 | libmpdclient | `internal/mpd` | `libmpdclient-dev` | `libmpdclient-devel` | `libmpdclient-devel` |
 | libcurl | `internal/github` | `libcurl4-openssl-dev` <br /> (or `libcurlpp-dev`) | `libcurl-devel` | `libcurl-devel` |
 | wireless_tools (deprecated) | `internal/network` | `libiw-dev` | `wireless-tools-devel` | `wireless-tools` <br />`libiw-devel` |
-| libnl-genl | `internal/network` | `libnl-3-dev` | ? | ? |
+| libnl-genl | `internal/network` | `libnl-3-dev` | libnl3-devel | ? |
 
 ## Building
 ~~~ sh
