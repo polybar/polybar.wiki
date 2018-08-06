@@ -37,13 +37,13 @@ You can do that by changing the order in which you define the fonts, although th
 
 
 ## Freetype Fonts
-Polybar uses fontconfig to match font descriptions to a specific font. To make sure that the correct font gets loaded you can test your pattern using `fc-match`, for example:
+Polybar uses fontconfig to match font descriptions to a specific font. To make sure that the correct font gets loaded, run polybar with the `-l info` argument (add `-l info` before that bar name when you run the polybar command): In the output on all the lines that start with `Loaded font` check that the font name in brackets matches the font name before the brackets, if they don't match you either don't have the given font installed or there is something wrong with the name you used.
+
+You can also test your pattern using `fc-match`, for example:
 
 ~~~ sh
 $ fc-match myfont:weight=bold:size=14
 ~~~
-
-You can also run polybar with the `-l info` argument to check if the fonts were loaded properly. For that, check that in the lines starting with `Loaded font` the defined font matches the font loaded in brackets.
 
 **Note:** Polybar will not always print an error if a font is not found, it may just fall back to the default font (This is due to the library doing the font matching).
 
