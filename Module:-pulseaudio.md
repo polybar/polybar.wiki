@@ -12,6 +12,10 @@ sink = alsa_output.pci-0000_12_00.3.analog-stereo
 ; Use PA_VOLUME_UI_MAX (~153%) if true, or PA_VOLUME_NORM (100%) if false
 ; Default: true
 use-ui-max = true
+
+; Interval for volume increase/decrease
+; Default: 5
+interval = 5
 ~~~
 
 ### Additional formatting
