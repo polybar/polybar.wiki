@@ -40,6 +40,10 @@ headphone-id = 9
 ; Use volume mapping (similar to amixer -M and alsamixer), where the increase in volume is linear to the ear
 ; Default: false
 mapped = true
+
+; Interval for volume increase/decrease
+; Default: 5
+interval = 5
 ~~~
 
 ### Additional formatting
