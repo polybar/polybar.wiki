@@ -2,19 +2,6 @@ We have started to maintain a repository for scripts contributed by the communit
 
 This means that everything written in Shell, Python or Perl is collected there. Look over there!
 
-## Modules
-
-### CPU Frequency
-
-Requires: `cpupower`
-
-```ini
-[module/cpufreq]
-type = custom/script
-exec = cpupower frequency-info -fm | grep -oP '(?<=frequency: )([^ ]+ [^ ]+)'
-interval = 2
-format-underline = #f90000
-```
 
 ## Other languages
 
