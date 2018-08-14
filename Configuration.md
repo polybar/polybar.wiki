@@ -327,7 +327,7 @@ screenchange-reload = false
 
 ; Compositing operators
 ; @see: https://www.cairographics.org/manual/cairo-cairo-t.html#cairo-operator-t
-compositing-background = over
+compositing-background = source
 compositing-foreground = over
 compositing-overline = over
 compositing-underline = over
