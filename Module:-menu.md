@@ -41,7 +41,7 @@ menu-2-1-exec = scrot &
 ;   <label-toggle> (default) - gets replaced with <label-(open|close)>
 ;   <menu> (default)
 ; Note that if you use <label-toggle> you must also include
-; definitions for both both <label-open> and <label-close>
+; the definition for <label-open>
 ;format = <label-toggle> <menu>
 
 label-open = Apps
