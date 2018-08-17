@@ -1,11 +1,22 @@
 This page lists some of the issues one can encounter when using polybar. Either quirks in polybar's behaviour or actual bugs we haven't been able to fix yet.
 
 # Contents
+- [With multiple modules of the same type, actions on those modules always control the leftmost module](#with-multiple-modules-of-the-same-type-actions-on-those-modules-control-the-leftmost-module)
 - [Error While Loading Shared Libraries: libjsoncpp](#error-while-loading-shared-libraries-libjsoncpp)
 - [Setting Module Backgrounds when using Gradients](#setting-module-backgrounds-when-using-gradients)
 - [`override-redirect` in i3](#override-redirect-in-i3)
 - [KeyError: 'eventstruct'](#keyerror-eventstruct)
 - [Version Mismatch between `xcb-proto` and `libxcb-randr0-dev` on Ubuntu 17.04](#version-mismatch-between-xcb-proto-and-libxcb-randr0-dev-on-ubuntu-1704)
+
+## With multiple modules of the same type, actions on those modules control the leftmost module
+**Problem:** This affects all modules that provide their internal mouse actions that change the module behaviour:
+* `internal/alsa`
+* `internal/date`
+* `custom/menu` (Per it's [Wiki Page](https://github.com/jaagr/polybar/wiki/Module:-menu) you can already only define one menu per bar)
+* `internal/mpd`
+* `internal/pulseaudio`
+* `internal/xbacklight`
+**Fix/Workaround:** There is currently no fix for this (besides not having the same module type twice on your bar). Just be aware of this issue when using multiple modules of the same type.
 
 ## Error While Loading Shared Libraries: libjsoncpp
 **Problem:** When you update the `jsoncpp` package, you might get the following error, when trying to run polybar:
