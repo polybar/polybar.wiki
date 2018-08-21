@@ -64,6 +64,12 @@ After any release is published, the following things should be done:
 * Push the new `PKGBUILD`s (and update `.SRCINFO`)
 * Make sure all the new functionality is documented on the wiki
 * Remove all `(unreleased)` notes from the wiki
+* Create a source archive named `polybar.tar` that includes the submodule source code with the following commands and attach it to the github release:
+```bash
+git clone --branch @POLYBAR_VERSION@ --recursive git://github.com/jaagr/polybar.git
+find polybar -name ".git" -exec rm -rf {} \+
+tar cf polybar.tar polybar
+```
 
 ### Deprecations
 If any publicly facing part of polybar is being deprecated, it should be marked as such in the code, through warnings/errors in the log, and by comments in the wiki. Every deprecated functionality is kept until the next major release and removed there, unless it has not been deprecated in a minor release before.
