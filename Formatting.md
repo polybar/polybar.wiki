@@ -86,9 +86,6 @@ label-NAME-maxlen = 30
 label-NAME-ellipsis = false
 ~~~
 
-### Icon
-`<icon>` contains the same properties as `<label>`.
-
 ### Progressbar
 _TODO: Improve section_
 ~~~dosini
@@ -100,7 +97,7 @@ bar-NAME-foreground-0 = #00ff00
 bar-NAME-foreground-1 = #ff9900
 bar-NAME-foreground-2 = #ff0000
 
-; The fill, indicator and empty icon can be configured like any <icon>
+; The fill, indicator and empty icon can be configured like any <label>
 bar-NAME-fill = x
 bar-NAME-indicator = x
 bar-NAME-empty = x
