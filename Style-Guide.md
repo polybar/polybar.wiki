@@ -2,7 +2,7 @@
 
 There is a `.editorconfig` file in the project root that defines some basic guidelines, mainly relating to indentation.
 
-We loosely follow the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html#Comments) with exceptions and important rules noted here.
+We loosely follow the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) with exceptions and important rules noted here.
 
 ## Comments
 Use Doxygen `/** */` comments in front of functions, methods, types, members and classes:
