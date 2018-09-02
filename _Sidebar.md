@@ -7,6 +7,7 @@
 - [Known Issues](./Known-Issues)
 - For Developers:
     * [Release Guidelines](./Release-Guidelines)
+    * [Style Guide](./Style-Guide)
 - Modules:
     * [alsa](./Module:-alsa)
     * [backlight](./Module:-backlight)
