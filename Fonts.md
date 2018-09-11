@@ -1,5 +1,7 @@
 Make sure you read the [Configuration wiki page](https://github.com/jaagr/polybar/wiki/Configuration) on how to define the list of fonts to use.
 
+The sample config shipped with polybar uses the the following fonts by default: xorg's misc-fixed, [Unifont](http://unifoundry.com/unifont/index.html), and [siji](https://github.com/stark/siji).
+
 ## Fonts
 If you don't explicitly set the font-index for a tag, the bar will iterate the font list and pick the first one that is able to draw the character. [Read more on the wiki page about Formatting](https://github.com/jaagr/polybar/wiki/Formatting) and about what tags allow you to define a specific font index.
 
