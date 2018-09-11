@@ -107,8 +107,9 @@ exec = ${root.myscript-command}
 ## Bar settings
 ~~~ dosini
 [bar/mybar]
-; Use the following command to list available outputs:
+; Use either of the following command to list available outputs:
 ; If unspecified, the application will pick the first one it finds.
+; $ polybar -m | cut -d ':' -f 1
 ; $ xrandr -q | grep " connected" | cut -d ' ' -f1
 monitor =
 
