@@ -16,6 +16,7 @@ This page lists some of the issues one can encounter when using polybar. Either 
 * `internal/mpd`
 * `internal/pulseaudio`
 * `internal/xbacklight`
+
 **Fix/Workaround:** There is currently no fix for this (besides not having the same module type twice on your bar). Just be aware of this issue when using multiple modules of the same type.
 
 ## Error While Loading Shared Libraries: libjsoncpp
