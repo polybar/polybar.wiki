@@ -1,4 +1,5 @@
-**Note:** This document is a work in progress and is extended as we go.
+❗️**Note:** This document is a work in progress and is extended as we go.
+
 
 There is a `.editorconfig` file in the project root that defines some basic guidelines, mainly relating to indentation.
 
