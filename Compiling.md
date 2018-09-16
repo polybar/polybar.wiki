@@ -14,7 +14,7 @@ Click [here](/jaagr/polybar#getting-started) to check if polybar was already pac
 
 | Optional Dependency | Required for | apt-get | Fedora | openSUSE |
 | --------------------- | ------------ | ------- | ------ | -------- |
-| libxcb-xkb | `internal/xkeyboard` | `libxcb-xkb-dev` | - | `libxcb-xkb1` |
+| xcb-xkb | `internal/xkeyboard` | `libxcb-xkb-dev` | - | `libxcb-xkb1` |
 | xbc-util-xrm | `${xrdb:...}` | `libxcb-xrm-dev` | `libxcb-xrm-devel` | `xcb-util-xrm-devel` |
 | xcb-util-cursor | `cursor-click` <br />`cursor-scroll` | `libxcb-cursor-dev` | `xcb-util-cursor-devel` | `xcb-util-cursor-devel` |
 | alsa-lib | `internal/alsa` | `libasound2-dev` | `alsa-lib-devel` | `alsa-devel` |
