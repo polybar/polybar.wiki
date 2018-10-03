@@ -10,7 +10,9 @@ Use Doxygen `/** */` comments in front of functions, methods, types, members and
 
 ```cpp
 /**
- * This does something
+ * Generates a config object from a config file
+ *
+ * For modularity the parsing and storing of the config is separated
  */
 class config_parser {
 ...
@@ -23,3 +25,5 @@ class config_parser {
 ```
 
 For all other comments use `//` for single-line and `/* */` for multi-line comments.
+
+Your comments should describe the intent and purpose of your code, not necessarily what it does.
