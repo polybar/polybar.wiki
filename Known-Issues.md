@@ -1,6 +1,7 @@
 This page lists some of the issues one can encounter when using polybar. Either quirks in polybar's behaviour or actual bugs we haven't been able to fix yet.
 
 # Contents
+- [Huge Emojis](#huge-emojis)
 - [Click Commands are not Executed](#click-commands-are-not-executed)
 - [With multiple modules of the same type, actions on those modules always control the leftmost module](#with-multiple-modules-of-the-same-type-actions-on-those-modules-control-the-leftmost-module)
 - [Error While Loading Shared Libraries: libjsoncpp](#error-while-loading-shared-libraries-libjsoncpp)
@@ -8,6 +9,13 @@ This page lists some of the issues one can encounter when using polybar. Either 
 - [`override-redirect` in i3](#override-redirect-in-i3)
 - [KeyError: 'eventstruct'](#keyerror-eventstruct)
 - [Version Mismatch between `xcb-proto` and `libxcb-randr0-dev` on Ubuntu 17.04](#version-mismatch-between-xcb-proto-and-libxcb-randr0-dev-on-ubuntu-1704)
+
+## Huge Emojis
+**Problem:** When using the Noto Emoji font, Emojis appear extremely big on the bar. Setting the `size` property doesn't help.
+
+**Fix:** Add the `scale` property to the font definition in your config. For example `font-7 = NotoEmoji:scale=10`. The larger the number the smaller the Emojis.
+
+This issue was discovered in [`#905`](https://github.com/jaagr/polybar/issues/905).
 
 ## Click Commands are not Executed
 **Problem:** Some `click-*` commands are not executed when the bar is clicked. This is a bug that is triggered by the `click-*` command producing output on `stdout` or `stderr`.
