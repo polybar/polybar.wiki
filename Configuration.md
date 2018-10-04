@@ -343,4 +343,8 @@ format-spacing =
 format-padding =
 format-margin =
 format-offset =
+
+; Enables pseudo-transparency for the bar (unreleased)
+; If set to true the bar can be transparent without a compositor.
+pseudo-transparency = false
 ~~~
