@@ -25,6 +25,8 @@ format = <label> <ramp-coreload>
 ;   %percentage-core[1-9]% - load percentage for specific core
 label = CPU %percentage%%
 
+; Spacing between individual per-core ramps (unreleased)
+ramp-coreload-spacing = 1
 ramp-coreload-0 = ▁
 ramp-coreload-1 = ▂
 ramp-coreload-2 = ▃
