@@ -269,6 +269,10 @@ tray-scale = 1.0
 ;   i3 (requires: `override-redirect = true`)
 wm-restack =
 
+; Set a DPI values used when rendering text
+; This only affects scalable fonts
+; dpi = 
+
 ; Enable support for inter-process messaging
 ; See the Messaging wiki page for more details.
 enable-ipc = false
