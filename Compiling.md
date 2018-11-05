@@ -56,3 +56,10 @@ cmake -DDEBUG_LOGGER=ON ..
 
 ### FreeBSD
 The building process on FreeBSD functions exactly the same as on linux, however, when using clang, you may have to pass `-DCMAKE_EXE_LINKER_FLAGS="-L/usr/local/lib"` to `cmake`. There is also a [port](https://svnweb.freebsd.org/ports/head/x11/polybar/) available.
+
+## Uninstalling
+If you have installed polybar using a package manager, the package manager will provide the uninstall feature.
+
+If you have manually compiled and installed polybar, go into the `build` folder where you originally ran `make install`. There you can run `sudo make uninstall` to remove all installed files from your system.
+
+**Warning:** `make uninstall` will try to delete all files listed in the `install_manifest.txt` file inside your `build` folder. Make sure you first check that it won't delete any important files.
