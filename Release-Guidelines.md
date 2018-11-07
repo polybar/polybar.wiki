@@ -22,7 +22,7 @@ The release commit is created by first opening a release PR (see [`#1338`](https
 
 After all this is done, a new release is drafted and published with the [github release tool](https://github.com/jaagr/polybar/releases/new) with the target set to the release branch. Ideally the release text is already drafted and only has to be published.
 
-This way we can do normal development on the `master` and fix errors in minor releases by cherry-picking commits onto the release branch without having to release all the work on `master` (which would force us to do a minor release).
+This way we can do normal development on the `master` branch and fix errors in minor releases by cherry-picking commits onto the release branch without having to release all the work on `master` (which would force us to do a minor release).
 
 The milestone for the next minor release should be kept small, so that it can be completed and a new minor release can be published within a few months.
 
