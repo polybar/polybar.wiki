@@ -64,6 +64,7 @@ After any release is published, the following things should be done:
 * Push the new `PKGBUILD`s (and update `.SRCINFO`)
 * Make sure all the new functionality is documented on the wiki
 * Remove all `(unreleased)` notes from the wiki
+* Inform packagers of new release, especially about dependency changes. Look through the `Packaging` issue tag for packagers [here](https://github.com/jaagr/polybar/issues?q=is%3Aissue+label%3APackaging+is%3Aopen).
 * Create a source archive named `polybar.tar` that includes the submodule source code with the following commands and attach it to the github release:
 ```bash
 git clone --branch @POLYBAR_VERSION@ --recursive git://github.com/jaagr/polybar.git
