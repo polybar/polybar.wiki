@@ -44,7 +44,7 @@ format-padding = 4
 ; Available tokens:
 ;   %output%
 ; Default: %output%
-label = %output:0:15%...
+label = %output:0:15:...%
 
 ; Available tokens:
 ;   %counter%
