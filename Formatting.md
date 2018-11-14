@@ -218,9 +218,9 @@ The following values for `<button-index>` are allowed:
 * `4`: scroll up
 * `5`: scroll down
 
-**Note:** You can stack actions with the following syntax: 
+#### Stacking Actions #### 
 
-This adds the scroll up/down ability to module/backlight for an intel_brightness based cards with the "light" application.
+This adds the scroll up/down ability to module/backlight for an intel_brightness based card with the "light" application.
 
 ```dosini
 [module/backlight]
