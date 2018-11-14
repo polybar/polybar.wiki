@@ -1,5 +1,5 @@
 **If this module doesn't work for you, try to use [the new xbacklight module](https://github.com/jaagr/polybar/wiki/Module:-xbacklight)**
-**Note:** New xbacklight module doesn't work with intel_backlight ==^ so just carry on with module/backlight checkout how to add scroll action and "light" application with the commented format section below.
+**Note:** New module/xbacklight doesn't work with intel_backlight ==^ so just carry on with module/backlight. Check out how to add the scroll action with "light" application in the commented format section below.
 
 ---
 
