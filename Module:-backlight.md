@@ -20,6 +20,7 @@ card = intel_backlight
 ;   <label> (default)
 ;   <ramp>
 ;   <bar>
+;   %{A4:light -A 1: A5:light -U 1:} <ramp><label> %{A A} ;(Add scroll ability with actions & light application)
 format = <label>
 
 ; Available tokens:
