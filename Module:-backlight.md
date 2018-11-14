@@ -1,5 +1,5 @@
 **If this module doesn't work for you, try to use [the new xbacklight module](https://github.com/jaagr/polybar/wiki/Module:-xbacklight)**
-**Note:** xbacklight module doesn't work with intel_backlight.
+**Note:** new xbacklight module doesn't work with intel_backlight. ==^
 
 ---
 
