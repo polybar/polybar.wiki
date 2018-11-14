@@ -218,4 +218,8 @@ The following values for `<button-index>` are allowed:
 * `4`: scroll up
 * `5`: scroll down
 
-**Note:** You can stack actions with the following syntax: `format = %{A4:light -A 1: A5:light -U 1:} <ramp><label> %{A A}` this adds the scroll up/down ability to module/backlight for an intel_brightness based card with the light app.
+**Note:** You can stack actions with the following syntax: 
+
+`format = %{A4:light -A 1: A5:light -U 1:} <ramp><label> %{A A}` 
+
+This adds the scroll up/down ability to module/backlight for an intel_brightness based card with the light app.
