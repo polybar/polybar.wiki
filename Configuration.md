@@ -41,6 +41,11 @@ key = ${env:VAR:fallback value}
 
 ; Values in the X resources db can be referenced using:
 ; NOTE: Requires `xcb-util-xrm`
+; Example: 
+; Polybar config:
+;     background = ${xrdb:color2:#00ff00}
+; .Xresources:
+;     *color2: #8C9440
 key = ${xrdb:KEY:fallback value}
 
 ; File contents can be referenced using:
