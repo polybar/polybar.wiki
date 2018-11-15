@@ -1,5 +1,4 @@
 **If this module doesn't work for you, try to use [the new xbacklight module](https://github.com/jaagr/polybar/wiki/Module:-xbacklight)**
-**Note:** New module/xbacklight doesn't work with intel_backlight ==^ so just carry on with module/backlight. Check out how to add the scroll action with "light" application in the commented format section below.
 
 ---
 
@@ -21,8 +20,6 @@ card = intel_backlight
 ;   <label> (default)
 ;   <ramp>
 ;   <bar>
-; Add scroll ability with actions & light application:
-;   %{A4:light -A 1: A5:light -U 1:} <ramp><label> %{A A}
 format = <label>
 
 ; Available tokens:
