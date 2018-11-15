@@ -218,38 +218,17 @@ The following values for `<button-index>` are allowed:
 * `4`: scroll up
 * `5`: scroll down
 
-#### Stacking Actions #### 
+#### Nested Actions #### 
 
-This adds the scroll up/down ability to module/backlight for an intel_brightness based card with the "light" application.
+As with any formatting tag you can also have **nested action**. For example:
 
-```dosini
-[module/backlight]
-type = internal/backlight
+```
+%{A1:...:}%{A2:...:}Some clickable text%{A} only left click%{A}
+```
+The text inside both tags responds to both left and middle clicks.
 
-; Use the following command to list available cards:
-; $ ls -1 /sys/class/backlight/
-card = intel_backlight
+If you nest actions for the same button, the innermost action tag will be chosen when clicked:
 
-; Available tags:
-;   <label> (default)
-;   <ramp>
-;   <bar>
-format = %{A4:light -A 1: A5:light -U 1:} <ramp><label> %{A A}
-
-; Available tokens:
-;   %percentage% (default)
-label = %percentage%%
-
-; Only applies if <ramp> is used
-ramp-0 = 🌕
-ramp-1 = 🌔
-ramp-2 = 🌓
-ramp-3 = 🌒
-ramp-4 = 🌑
-
-; Only applies if <bar> is used
-bar-width = 10
-bar-indicator = |
-bar-fill = ─
-bar-empty = ─
+```
+%{A1:firefox:}%{A1:chromium:}This opens chromium%{A} and this one firefox%{A}
 ```
