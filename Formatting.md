@@ -217,6 +217,11 @@ The following values for `<button-index>` are allowed:
 * `3`: right click
 * `4`: scroll up
 * `5`: scroll down
+* `6`: double left click
+* `7`: double middle click
+* `8`: double right click
+
+**Note:** Double click actions may not work reliably.
 
 #### Nested Actions #### 
 
