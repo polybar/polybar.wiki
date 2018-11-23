@@ -12,7 +12,10 @@ Click [here](/jaagr/polybar#getting-started) to check if polybar was already pac
 | xcb-util-image | `libxcb-image0-dev` | `xcb-util-image-devel` | `xcb-util-image-devel` |
 | xcb-util-wm | `libxcb-ewmh-dev` <br />`libxcb-icccm4-dev` | `xcb-util-wm-devel` | `xcb-util-wm-devel` |
 
-All above dependencies paste-friendly for apt: `apt install cmake cmake-data pkg-config libcairo2-dev libxcb1-dev libxcb-util0-dev libxcb-randr0-dev libxcb-composite0-dev python-xcbgen xcb-proto libxcb-image0-dev libxcb-ewmh-dev libxcb-icccm4-dev`
+All above dependencies paste-friendly for apt:
+```bash
+apt install cmake cmake-data pkg-config libcairo2-dev libxcb1-dev libxcb-util0-dev libxcb-randr0-dev libxcb-composite0-dev python-xcbgen xcb-proto libxcb-image0-dev libxcb-ewmh-dev libxcb-icccm4-dev
+```
 
 | Optional Dependency | Required for | apt-get | Fedora | openSUSE |
 | --------------------- | ------------ | ------- | ------ | -------- |
