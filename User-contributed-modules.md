@@ -33,6 +33,7 @@ import Data.List (sortBy)
 import Data.Function (on)
 import Control.Monad (forM_, join)
 import XMonad.Util.Run (safeSpawn)
+import XMonad.Util.NamedWindows (getName)
 import qualified XMonad.StackSet as W
 
 main = do
