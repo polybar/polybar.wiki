@@ -20,7 +20,8 @@ interval = 0.5
 format = <label> <ramp-coreload>
 
 ; Available tokens:
-;   %percentage% (default) - total cpu load
+;   %percentage% (default) - total cpu load averaged over all cores
+;   %percentage-sum% (unreleased) - Cumulative load on all cores
 ;   %percentage-cores% - load percentage for each core
 ;   %percentage-core[1-9]% - load percentage for specific core
 label = CPU %percentage%%
