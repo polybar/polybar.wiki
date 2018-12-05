@@ -3,9 +3,23 @@ See the [README](/jaagr/polybar/#dependencies) for a general list of dependencie
 
 Click [here](/jaagr/polybar#getting-started) to check if polybar was already packaged for your distro.
 
+### Build Dependencies
+The following dependencies are only needed during compilation, you can remove them, if you don't need them, after you built polybar
+
+| Build Dependency | apt-get | Fedora | openSUSE |
+| ---------- | ------- | ------ | -------- |
+| gcc >= 5.1 | `build-essential` | `gcc-c++` | `gcc` |
+| clang >= 3.4 | `clang-5.0` or <br /> `clang-6.0` or <br /> `clang-7.0` | `clang` | `clang` |
+| git | `git` | `git` | `git` |
+| cmake >= 3.1| `cmake`  <br />`cmake-data`  <br />`pkg-config` | `cmake` <br />`@development-tools` | `cmake` |
+
+**Note:** You only need either `gcc` or `clang`.
+
+### Dependencies
+These are the hard dependencies, you cannot build or run polybar without them:
+
 | Dependency | apt-get | Fedora | openSUSE |
 | ---------- | ------- | ------ | -------- |
-| cmake | `cmake`  <br />`cmake-data`  <br />`pkg-config` | `cmake` <br />`@development-tools` | `cmake` |
 | cairo | `libcairo2-dev` | `cairo-devel` | `cairo-devel` |
 | libxcb | `libxcb1-dev` <br />`libxcb-util0-dev` <br />`libxcb-randr0-dev` <br />`libxcb-composite0-dev` | `xcb-util-devel` <br />`libxcb-devel` | `libxcb-devel` |
 | xcb-proto | `python-xcbgen`  <br />`xcb-proto` | `xcb-proto` | `python-devel` <br />`xcb-proto-devel` |
@@ -14,8 +28,12 @@ Click [here](/jaagr/polybar#getting-started) to check if polybar was already pac
 
 All above dependencies paste-friendly for apt:
 ```bash
-apt install cmake cmake-data pkg-config libcairo2-dev libxcb1-dev libxcb-util0-dev libxcb-randr0-dev libxcb-composite0-dev python-xcbgen xcb-proto libxcb-image0-dev libxcb-ewmh-dev libxcb-icccm4-dev
+apt install build-essential git cmake cmake-data pkg-config libcairo2-dev libxcb1-dev libxcb-util0-dev libxcb-randr0-dev libxcb-composite0-dev python-xcbgen xcb-proto libxcb-image0-dev libxcb-ewmh-dev libxcb-icccm4-dev
 ```
+
+### Optional Dependencies
+
+These dependencies enable optional features in polybar, if they are installed during compilation:
 
 | Optional Dependency | Required for | apt-get | Fedora | openSUSE |
 | --------------------- | ------------ | ------- | ------ | -------- |
@@ -30,6 +48,8 @@ apt install cmake cmake-data pkg-config libcairo2-dev libxcb1-dev libxcb-util0-d
 | libcurl | `internal/github` | `libcurl4-openssl-dev` <br /> (or `libcurlpp-dev`) | `libcurl-devel` | `libcurl-devel` |
 | wireless_tools (deprecated) | `internal/network` | `libiw-dev` | `wireless-tools-devel` | `wireless-tools` <br />`libiw-devel` |
 | libnl-genl | `internal/network` | `libnl-genl-3-dev` | `libnl3-devel` | ? |
+
+**Note:** If you have enabled any optional feature during installation, the dependencies for that feature need to remain installed, otherwise polybar may not start.
 
 ## Building
 ~~~ sh
