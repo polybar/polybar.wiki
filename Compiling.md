@@ -47,7 +47,7 @@ These dependencies enable optional features in polybar, if they are installed du
 | libmpdclient | `internal/mpd` | `libmpdclient-dev` | `libmpdclient-devel` | `libmpdclient-devel` |
 | libcurl | `internal/github` | `libcurl4-openssl-dev` <br /> (or `libcurlpp-dev`) | `libcurl-devel` | `libcurl-devel` |
 | wireless_tools (deprecated) | `internal/network` | `libiw-dev` | `wireless-tools-devel` | `wireless-tools` <br />`libiw-devel` |
-| libnl-genl | `internal/network` | `libnl-genl-3-dev` | `libnl3-devel` | ? |
+| libnl-genl | `internal/network` | `libnl-genl-3-dev` | `libnl3-devel` | `libnl3-devel` |
 
 **Note:** If you have enabled any optional feature during installation, the dependencies for that feature need to remain installed, otherwise polybar may not start.
 
