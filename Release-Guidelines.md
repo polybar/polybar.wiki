@@ -53,8 +53,6 @@ Each release should come with a changelog briefly explaining what has changed fo
 
 See [old releases](https://github.com/jaagr/polybar/releases) for how to format the changelog.
 
-Minor releases should list all the changes since the last minor release, this includes all the bug fixes published in patch releases.
-
 Since major releases generally break backwards compatibility in some way, their changelog should also prominently feature precisely what breaking changes were introduced. If suitable, maybe even separate documentation dedicated to the migration should be written.
 
 ### After Release Checklist
