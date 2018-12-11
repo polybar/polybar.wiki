@@ -54,6 +54,10 @@ label = %output:0:15:...%
 click-left = echo left %counter%
 click-middle = echo middle %counter%
 click-right = echo right %counter%
+; Double clicks are unreleased)
+double-click-left = echo double left %counter%
+double-click-middle = echo double middle %counter%
+double-click-right = echo double right %counter%
 
 ; Available tokens:
 ;   %counter%
