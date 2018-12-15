@@ -233,6 +233,7 @@ locale =
 ;   left
 ;   center
 ;   right
+;   none
 tray-position =
 
 ; If true, the bar will not shift its
