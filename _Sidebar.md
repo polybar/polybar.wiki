@@ -8,6 +8,7 @@
 - For Developers:
     * [Release Guidelines](./Release-Guidelines)
     * [Style Guide](./Style-Guide)
+    * [Testing](./Testing)
 - Modules:
     * [alsa](./Module:-alsa)
     * [backlight](./Module:-backlight)
