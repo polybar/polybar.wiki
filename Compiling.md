@@ -68,7 +68,7 @@ In some circumstances the compilation might fail when using gcc and you will hav
 
 To do that, in the `cmake ..` step above, run the following command instead:
 ```
-cmake -DCMAKE_C_COMPILER="clang" -DCMAKE_CXX_COMPILER="clang++" ..
+cmake -DCMAKE_CXX_COMPILER="clang++" ..
 ```
 
 ### Enabling Trace Logging (Debugging)
