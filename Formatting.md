@@ -50,7 +50,7 @@ Modules define tokens that you can use as placeholders for content values.
 label = %token%
 
 ; Set value min width
-; If the min-width begins with a `0`, the string will be zero-padded (unreleased)
+; If the min-width begins with a `0`, the string will be zero-padded
 label = %token:3%
 
 ; Set value max width

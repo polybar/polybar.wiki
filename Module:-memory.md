@@ -18,10 +18,10 @@ interval = 3
 ;   <bar-free>
 ;   <ramp-used>
 ;   <ramp-free>
-;   <bar-swap-used> (unreleased)
-;   <bar-swap-free> (unreleased)
-;   <ramp-swap-used> (unreleased)
-;   <ramp-swap-free> (unreleased)
+;   <bar-swap-used>
+;   <bar-swap-free>
+;   <ramp-swap-used>
+;   <ramp-swap-free>
 format = <label> <bar-used>
 
 ; Available tokens:

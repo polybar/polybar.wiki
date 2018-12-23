@@ -42,7 +42,7 @@ headphone-id = 9
 ; Default: false
 mapped = true
 
-; Interval for volume increase/decrease (in percent points) (unreleased)
+; Interval for volume increase/decrease (in percent points)
 ; Default: 5
 interval = 5
 ~~~

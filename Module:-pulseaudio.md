@@ -13,7 +13,7 @@ sink = alsa_output.pci-0000_12_00.3.analog-stereo
 ; Default: true
 use-ui-max = true
 
-; Interval for volume increase/decrease (in percent points) (unreleased)
+; Interval for volume increase/decrease (in percent points)
 ; Default: 5
 interval = 5
 ~~~

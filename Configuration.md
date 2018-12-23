@@ -243,6 +243,7 @@ tray-detached = false
 ; Tray icon max size
 tray-maxsize = 16
 
+; DEPRECATED! Since 3.3.0 the tray always uses pseudo-transparency
 ; Enable pseudo transparency
 ; Will automatically be enabled if a fully transparent
 ; background color is defined using `tray-background`
@@ -354,7 +355,7 @@ format-padding =
 format-margin =
 format-offset =
 
-; Enables pseudo-transparency for the bar (unreleased)
+; Enables pseudo-transparency for the bar
 ; If set to true the bar can be transparent without a compositor.
 pseudo-transparency = false
 ~~~
