@@ -70,6 +70,7 @@ git clone --branch @POLYBAR_VERSION@ --recursive git://github.com/jaagr/polybar.
 find polybar -name ".git" -exec rm -rf {} \+
 tar cf polybar.tar polybar
 ```
+* Update the github release with a download section that contains a link to `polybar.tar` and its sha256.
 
 ### Deprecations
 If any publicly facing part of polybar is being deprecated, it should be marked as such in the code, through warnings/errors in the log, and by comments in the wiki. Every deprecated functionality is kept until the next major release and removed there, unless it has not been deprecated in a minor release before.
