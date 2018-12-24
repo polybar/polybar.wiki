@@ -146,3 +146,12 @@ label-separator = |
 label-separator-padding = 2
 label-separator-foreground = #ffb52a
 ~~~
+
+### Generate ws-icon list
+~~~ bash
+#!/bin/bash
+counter=0
+bspc query -D --names | while read -r name; do
+  printf 'ws-icon-%i = "%s;<insert-icon-here>"\n' $((counter++)) $name
+done
+~~~
