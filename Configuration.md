@@ -252,7 +252,6 @@ tray-transparent = false
 ; Background color for the tray container
 ; By default the tray container will use the bar
 ; background color.
-; Note: 32 bit alpha blending is not supported.
 tray-background = ${root.background}
 
 ; Tray offset defined as pixel value (e.g. 35) or percentage (e.g. 50%)
