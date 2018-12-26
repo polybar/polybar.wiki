@@ -150,7 +150,7 @@ you could use the foreground tag like this:
 label-volume = %{F#f00}%percentage%%{F-}%
 ~~~
 **Pitfalls:** As described in [`#615`](https://github.com/jaagr/polybar/issues/615) using polybar variables inside 
-format tags is not possible. So something like this won't work:
+format tags is not possible. So something like this **won't** work:
 ```dosini
 label = "Some text %{F${colors.foreground-alt}}Colored%{F-}"
 ```
@@ -175,7 +175,7 @@ label = ${env:BAR_MODULE_LABEL}
 
 ### Background color `%{B}`
 ~~~
-%{B#f00 F#000} black text on red background %{B- F-}
+%{B#f00}%{F#000} black text on red background %{B- F-}
 ~~~
 
 ### Reverse back-/foreground colors `%{R}`
@@ -185,12 +185,12 @@ black bg, white fg %{R} white bg, black fg
 
 ### Underline color `%{u}`
 ~~~
-%{u#ff9900 +u} orange underline %{u#0000ff} blue underline %{u-} default underline color %{-u} underline disabled
+%{u#ff9900}%{+u} orange underline %{u#0000ff} blue underline %{u-} default underline color %{-u} underline disabled
 ~~~
 
 ### Overline color `%{o}`
 ~~~
-%{o#ff9900 +o} orange overline %{o#0000ff} blue overline %{o-} default overline color %{-o} overline disabled
+%{o#ff9900}%{+o} orange overline %{o#0000ff} blue overline %{o-} default overline color %{-o} overline disabled
 ~~~
 
 ### Font `%{T}`
