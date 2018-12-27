@@ -1,6 +1,6 @@
 The parameters below are using the default values unless stated otherwise. If the key is undefined (commented out) or its value is empty, it means there are no default value for the given parameter.
 
-## Syntax and DSL
+## Syntax and Domain Specific Language
 The configuration uses the [INI file format](https://en.wikipedia.org/wiki/INI_file).
 
 ~~~ dosini
