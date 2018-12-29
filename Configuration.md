@@ -149,10 +149,10 @@ height =
 offset-x = 0
 offset-y = 0
 
-; Background argb color (e.g. #f00, #ff992a, #ddff1023)
+; Background ARGB color (e.g. #f00, #ff992a, #ddff1023)
 background = #fff
 
-; Foreground argb color (e.g. #f00, #ff992a, #ddff1023)
+; Foreground ARGB color (e.g. #f00, #ff992a, #ddff1023)
 foreground = #000
 
 ; Background gradient (vertical steps)
