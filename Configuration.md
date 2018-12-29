@@ -122,7 +122,7 @@ monitor =
 monitor-fallback =
 
 ; Require the monitor to be in connected state
-; XRandR sometimes report my monitor as being disconnected (when in use)
+; XRandR sometimes reports my monitor as being disconnected (when in use)
 monitor-strict = false
 
 ; Tell the Window Manager not to configure the window.
