@@ -71,14 +71,6 @@ To do that, in the `cmake ..` step above, run the following command instead:
 cmake -DCMAKE_CXX_COMPILER="clang++" ..
 ```
 
-### Enabling Trace Logging (Debugging)
-**Note:** In versions newer than 3.1.0 trace logging is enabled by default.
-
-To enable trace logging (allowing you to run polybar with `-l trace`), you need to append the `DEBUG_LOGGER` option to cmake:
-```
-cmake -DDEBUG_LOGGER=ON ..
-```
-
 ### FreeBSD
 The building process on FreeBSD functions exactly the same as on linux, however, when using clang, you may have to pass `-DCMAKE_EXE_LINKER_FLAGS="-L/usr/local/lib"` to `cmake`. There is also a [port](https://svnweb.freebsd.org/ports/head/x11/polybar/) available.
 
