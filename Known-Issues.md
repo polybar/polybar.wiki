@@ -1,6 +1,7 @@
 This page lists some of the issues one can encounter when using polybar. Either quirks in polybar's behaviour or actual bugs we haven't been able to fix yet.
 
 # Contents
+- [`Missing required python module: xcbgen` with Anaconda](#missing-required-python-module-xcbgen-with-anaconda)
 - [Huge Emojis](#huge-emojis)
 - [Click Commands are not Executed](#click-commands-are-not-executed)
 - [With multiple modules of the same type, actions on those modules always control the leftmost module](#with-multiple-modules-of-the-same-type-actions-on-those-modules-control-the-leftmost-module)
@@ -9,6 +10,23 @@ This page lists some of the issues one can encounter when using polybar. Either 
 - [`override-redirect` in i3](#override-redirect-in-i3)
 - [KeyError: 'eventstruct'](#keyerror-eventstruct)
 - [Version Mismatch between `xcb-proto` and `libxcb-randr0-dev` on Ubuntu 17.04](#version-mismatch-between-xcb-proto-and-libxcb-randr0-dev-on-ubuntu-1704)
+
+## `Missing required python module: xcbgen` with Anaconda
+**Problem:** On systems using Anaconda it is possible that the build fails in the `cmake` step with the error
+```
+-- Searching for xcbgen with python2
+-- Searching for xcbgen with python2.7
+-- Searching for xcbgen with python3
+-- Searching for xcbgen with python
+CMake Error at lib/xpp/CMakeLists.txt:70 (message):
+  Missing required python module: xcbgen
+```
+
+**Fix:** The easiest fix is to uninstall Anaconda if you don't need it. During the build `xcbgen` should now be detected properly.
+
+If you cannot/don't want to uninstall Anaconda, installing xcb-proto with anaconda should also solve the problem. It 
+was reported in [`#502`](https://github.com/jaagr/polybar/issues/502) and 
+[`#733`](https://github.com/jaagr/polybar/issues/733) that `conda install -c conda-forge xorg-xcb-proto` works.
 
 ## Huge Emojis
 **Problem:** When using the Noto Emoji font, Emojis appear extremely big on the bar. Setting the `size` property doesn't help.
