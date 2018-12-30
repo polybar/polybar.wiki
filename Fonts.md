@@ -1,4 +1,4 @@
-Make sure you read the [Configuration wiki page](https://github.com/jaagr/polybar/wiki/Configuration) on how to define the list of fonts to use.
+Make sure you read the [Configuration wiki page](/jaagr/polybar/wiki/Configuration) on how to define the list of fonts to use.
 
 The sample config shipped with polybar uses the the following fonts by default: xorg's misc-fixed, [Unifont](http://unifoundry.com/unifont/index.html), and [siji](https://github.com/stark/siji).
 Siji on debian-based system won't work right away after you install it with their script, you need to make sure to run  sudo dpkg-reconfigure fontconfig-config and enable bitmap fonts.
