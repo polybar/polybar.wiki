@@ -249,7 +249,8 @@ tray-maxsize = 16
 ; background color is defined using `tray-background`
 tray-transparent = false
 
-; Background color for the tray container
+; Background color for the tray container 
+; ARGB color (e.g. #f00, #ff992a, #ddff1023)
 ; By default the tray container will use the bar
 ; background color.
 tray-background = ${root.background}
