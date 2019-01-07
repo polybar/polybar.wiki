@@ -10,8 +10,10 @@ The following dependencies are only needed during compilation, you can remove th
 | ---------- | ------- | ------ | -------- |
 | gcc >= 5.1 | `build-essential` | `gcc-c++` | `gcc` |
 | clang >= 3.4 | `clang-5.0` or <br /> `clang-6.0` or <br /> `clang-7.0` | `clang` | `clang` |
-| git | `git` | `git` | `git` |
+| git<sup>1</sup> | `git` | `git` | `git` |
 | cmake >= 3.1| `cmake`  <br />`cmake-data`  <br />`pkg-config` | `cmake` <br />`@development-tools` | `cmake` |
+
+<sup>1</sup> Only needed when not using the release archives
 
 **Note:** You only need either `gcc` or `clang`.
 
@@ -54,16 +56,41 @@ These dependencies enable optional features in polybar, if they are installed du
 **Note:** If you have enabled any optional feature during installation, the dependencies for that feature need to remain installed, otherwise polybar may not start.
 
 ## Building
-~~~ sh
+When building polybar from source, you can either build from a release archive 
+or directly against the newest commit in the repository.
+
+**Release Archive**
+
+Download the release archive `polybar-<version>.tar` over at our 
+[release page](https://github.com/jaagr/polybar/releases) and extract it with 
+`tar xvf polybar-<version>.tar`. Now change into the extracted folder 
+(generally `cd polybar`)
+
+**Repository**
+
+To get the sources directly from the repository, run the following commands:
+
+**Warning:** Compiling polybar this way will give you the latest unreleased 
+changes, there may be bugs.
+```sh
 # Make sure to type the `git' command as is to clone all git submodules too
 git clone --recursive https://github.com/jaagr/polybar
-mkdir polybar/build
-cd polybar/build
-cmake ..
-sudo make install
-~~~
+cd polybar
+```
 
-Before opening an issue about a failed build, please first try to [compile with clang](#building-with-clang) to make sure it fails with both gcc and clang.
+### Compiling
+Regardless of how you downloaded the sources, you should now be inside the 
+folder where the polybar sources are located.
+
+To compile, run the following commands:
+
+```sh
+mkdir build
+cd build
+cmake ..
+make -j$(nproc)
+sudo make install
+```
 
 ### Building with clang
 In some circumstances the compilation might fail when using gcc and you will have to use clang to compile polybar. 
