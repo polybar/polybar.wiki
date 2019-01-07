@@ -64,11 +64,11 @@ After any release is published, the following things should be done:
 * Mark deprecated features appropriately
 * Remove all `unreleased` notes from the wiki
 * Inform packagers of new release, specifically mention dependency changes. Look through the `Packaging` issue tag for packagers [here](https://github.com/jaagr/polybar/issues?q=is%3Aissue+label%3APackaging+is%3Aopen).
-* Create a source archive named `polybar.tar` that includes the submodule source code with the following commands and attach it to the github release:
+* Create a source archive named `polybar-@POLYBAR_VERSION@.tar` that includes the submodule source code with the following commands and attach it to the github release:
 ```bash
 git clone --branch @POLYBAR_VERSION@ --recursive git://github.com/jaagr/polybar.git
 find polybar -name ".git" -exec rm -rf {} \+
-tar cf polybar.tar polybar
+tar cf polybar-@POLYBAR_VERSION@.tar polybar
 ```
 * Update the github release with a download section that contains a link to `polybar.tar` and its sha256.
 
