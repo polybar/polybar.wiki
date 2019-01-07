@@ -41,7 +41,23 @@ You can do that by changing the order in which you define the fonts, although th
 
 
 ## Freetype Fonts
-Polybar uses fontconfig to match font descriptions to a specific font. To make sure that the correct font gets loaded, run polybar with the `-l info` argument (add `-l info` before that bar name when you run the polybar command): In the output on all the lines that start with `Loaded font` check that the font name in brackets matches the font name before the brackets, if they don't match you either don't have the given font installed or there is something wrong with the name you used.
+Polybar uses fontconfig to match font descriptions to a specific font. 
+To get the name for a font, use `fc-list` to list all fonts and their names installed on your system.
+For example one line in the output could look like this:
+
+```
+/usr/share/fonts/noto/NotoSansMono-Regular.ttf: Noto Sans Mono:style=Regular
+```
+
+If we wanted to add that font to polybar we would need to set:
+
+```dosini
+font-0 = Noto Sans Mono:style=Regular
+```
+
+You need to make sure that you copy the exact name (everything after the file path) otherwise polybar may not be able to match it. 
+
+To make sure that the correct font gets loaded, run polybar with the `-l info` argument (add `-l info` before that bar name when you run the `polybar` command): In the output on all the lines that start with `Loaded font` check that the font name in brackets matches the font name before the brackets, if they don't match you either don't have the given font installed or there is something wrong with the name you used.
 
 You can also test your pattern using `fc-match`, for example:
 
@@ -49,11 +65,13 @@ You can also test your pattern using `fc-match`, for example:
 $ fc-match myfont:weight=bold:size=14
 ~~~
 
+If `fc-match` doesn't properly match the name, then polybar won't either, so it's often more convenient to check your font names with `fc-match` first.
+
 **Note:** Polybar will not always print an error if a font is not found, it may just fall back to the default font (This is due to the library doing the font matching).
 
-If one of the fonts doesn't match, then either that fonts has a different name on your system or it isn't installed. You can use `fc-list` to figure out if a certain font is installed on your system and what name it uses.
+If one of the fonts doesn't match, then either that fonts has a different name on your system or it isn't installed. See the beginning of this section for finding out how you can figure out font names on your system.
 
-You can make fontconfig output the font results when launching the bar, using: 
+For debug purposes, you can make fontconfig output the font results when launching the bar, using: 
 
 ~~~ sh
 $ FC_DEBUG=1 polybar mybar ...
