@@ -177,6 +177,13 @@ line-color = #f00
 ; Individual side values can be defined using:
 ;   border-{left,top,right,bottom}-size
 ;   border-{left,top,right,bottom}-color
+; The top and bottom borders are added to the bar height, so the effective
+; window height is:
+;   height + border-top-size + border-bottom-size
+; Meanwhile the effective window width is defined entirely by the width key and
+; the border is placed withing this area. So you effectively only have the
+; following horizontal space on the bar:
+;   width - border-right-size - border-left-size
 border-size =
 border-color =
 
