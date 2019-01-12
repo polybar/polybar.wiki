@@ -87,6 +87,8 @@ label-disconnected-foreground = #66ffffff
 ;   %local_ip6% [wireless+wired]
 ;   %essid%     [wireless]
 ;   %signal%    [wireless]
+;   %upspeed%   [wireless+wired]
+;   %downspeed% [wireless+wired]
 ;   %linkspeed% [wired]
 ; Default: (none)
 ;label-packetloss = %essid%
