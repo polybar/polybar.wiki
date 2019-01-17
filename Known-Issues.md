@@ -1,6 +1,8 @@
 This page lists some of the issues one can encounter when using polybar. Either quirks in polybar's behaviour or actual bugs we haven't been able to fix yet.
 
 # Contents
+- [`Failed to get root pixmap, default to black (is there a wallpaper?)`](#failed-to-get-root-pixmap-default-to-black-is-there-a-wallpaper)
+- [`Cannot find root pixmap, try a different tool to set the desktop background`](#cannot-find-root-pixmap-try-a-different-tool-to-set-the-desktop-background)
 - [`Missing required python module: xcbgen` with Anaconda](#missing-required-python-module-xcbgen-with-anaconda)
 - [Huge Emojis](#huge-emojis)
 - [Click Commands are not Executed](#click-commands-are-not-executed)
@@ -9,6 +11,22 @@ This page lists some of the issues one can encounter when using polybar. Either 
 - [Setting Module Backgrounds when using Gradients](#setting-module-backgrounds-when-using-gradients)
 - [`override-redirect` in i3](#override-redirect-in-i3)
 - [Version Mismatch between `xcb-proto` and `libxcb-randr0-dev` on Ubuntu 17.04](#version-mismatch-between-xcb-proto-and-libxcb-randr0-dev-on-ubuntu-1704)
+
+
+## `Failed to get root pixmap, default to black (is there a wallpaper?)`
+Polybar prints this warning when there is no wallpaper set and `pseudo-transparency = true` is set. Polybar will still 
+run but assume the wallpaper is all black. 
+
+**Fix:** We suggest setting a wallpaper with `feh` or `nitrogen`.
+
+## `Cannot find root pixmap, try a different tool to set the desktop background`
+When you use a tool like ImageMagick (`display -window root`) to set the wallpaper and have `pseudo-transparency = true`
+set, polybar fails to find the wallpaper to use for making the bar transparent. It will assume the background is black 
+when rendering transparent colors.
+
+**Fix:** As [above](#failed-to-get-root-pixmap-default-to-black-is-there-a-wallpaper), we suggest to set the wallpaper 
+with a tool like `feh` or `nitrogen`
+
 
 ## `Missing required python module: xcbgen` with Anaconda
 **Problem:** On systems using Anaconda it is possible that the build fails in the `cmake` step with the error
