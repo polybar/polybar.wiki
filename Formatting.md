@@ -36,7 +36,7 @@ format-NAME-padding = N
 format-NAME-margin  = N
 format-NAME-spacing = N
 
-; Use Nth font for this format (1-indexed)
+; Use Nth font for this format (1-indexed) (unreleased)
 format-NAME-font = N
 
 ; Displace the format block horizontally by +/-N pixels
