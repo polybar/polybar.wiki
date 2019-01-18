@@ -27,3 +27,6 @@ class config_parser {
 For all other comments use `//` for single-line and `/* */` for multi-line comments.
 
 Your comments should describe the intent and purpose of your code, not necessarily what it does.
+
+## Line Width
+Lines should generally be held under 80 characters. This isn't a hard limit, but follow it if it seems reasonable in the current situation. No line should be longer than 120 characters.
