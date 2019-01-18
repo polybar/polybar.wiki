@@ -3,7 +3,7 @@
 To get started, copy the sample configuration:
 
 ~~~ sh
-$ install -Dm644 /usr/share/doc/polybar/config $HOME/.config/polybar/config
+$ install -Dm644 /usr/local/share/doc/polybar/config $HOME/.config/polybar/config
 $ polybar example
 ~~~
 
