@@ -12,7 +12,9 @@ GTEST_COLOR=1 CTEST_OUTPUT_ON_FAILURE=1 make test
 ```
 
 This runs all available tests and prints the output in color for failed tests
-only. 
+only.
+
+In master, there is now also the `check` target, so with `make check`, you can compile and run all tests with a single command. It also enables the `GTEST_COLOR=1` and `CTEST_OUTPUT_ON_FAILURE=1` options.
 
 ## Adding New Tests
 All new tests need to be added to the `tests/CMakeLists.txt` file. Have a look
