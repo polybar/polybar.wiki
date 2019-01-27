@@ -97,3 +97,37 @@ Most icon fonts make use of the Private Use Area unicode block and can conflict.
 ### [GNOME Character Map](https://en.wikipedia.org/wiki/GNOME_Character_Map) 
 `gucharmap` is a convenient utility for browsing selected fonts. Filter `View > By Unicode Block + Show only glyphs from this font` and navigate to Private Use Area.
 If you find an icon in `gucharmap` but don't know which font it's from, you can hover over it and right click to display the font.
+
+### Find Fonts for Glyphs
+If you have glyphs in your config but don't know which fonts provide that icon, [**@fbreitwieser**](https://github.com/fbreitwieser) has written a little perl script that searches all installed fonts for a given glyph:
+```perl
+#test-fonts.pl
+use strict;
+use warnings;
+use Font::FreeType;
+my ($char) = @ARGV;
+foreach my $font_def (`fc-list`) {
+    my ($file, $name) = split(/: /, $font_def);
+    my $face = Font::FreeType->new->face($file);
+    my $glyph = $face->glyph_from_char($char);
+    if ($glyph) {
+        print $font_def;
+    }
+}
+```
+
+Usage: `perl test-fonts.pl "😀"`
+
+```
+/usr/share/fonts/TTF/DejaVuSansCondensed.ttf: DejaVu Sans,DejaVu Sans Condensed:style=Condensed,Book
+/usr/share/fonts/TTF/DejaVuSans-BoldOblique.ttf: DejaVu Sans:style=Bold Oblique
+/usr/share/fonts/TTF/Symbola.ttf: Symbola:style=Regular
+/usr/share/fonts/TTF/Unifont_Upper.ttf: Unifont Upper:style=Medium
+/usr/share/fonts/TTF/DejaVuSansCondensed-Oblique.ttf: DejaVu Sans,DejaVu Sans Condensed:style=Condensed Oblique,Oblique
+/usr/share/fonts/TTF/DejaVuSansCondensed-BoldOblique.ttf: DejaVu Sans,DejaVu Sans Condensed:style=Condensed Bold Oblique,Bold Oblique
+/usr/share/fonts/TTF/DejaVuSans-Oblique.ttf: DejaVu Sans:style=Oblique
+/usr/share/fonts/TTF/DejaVuSansCondensed-Bold.ttf: DejaVu Sans,DejaVu Sans Condensed:style=Condensed Bold,Bold
+/usr/share/fonts/noto/NotoColorEmoji.ttf: Noto Color Emoji:style=Regular
+/usr/share/fonts/TTF/DejaVuSans.ttf: DejaVu Sans:style=Book
+/usr/share/fonts/TTF/DejaVuSans-Bold.ttf: DejaVu Sans:style=Bold
+```
