@@ -89,6 +89,7 @@ mkdir build
 cd build
 cmake ..
 make -j$(nproc)
+# Optional. This will install the polybar executable in /usr/local/bin
 sudo make install
 ```
 
