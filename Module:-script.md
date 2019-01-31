@@ -27,7 +27,7 @@ exec-if = pgrep -x myservice
 tail = true
 
 ; Seconds to sleep between updates
-; Default: 2 (0 if `tail = true`)
+; Default: 5 (0 if `tail = true`)
 interval = 90
 ~~~
 
