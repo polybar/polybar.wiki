@@ -131,3 +131,7 @@ Usage: `perl test-fonts.pl "😀"`
 /usr/share/fonts/TTF/DejaVuSans.ttf: DejaVu Sans:style=Book
 /usr/share/fonts/TTF/DejaVuSans-Bold.ttf: DejaVu Sans:style=Bold
 ```
+Note: maybe you need to install "Font::FreeType" module for the Script
+```
+$ perl -MCPAN -e 'install Font::FreeType'
+```
