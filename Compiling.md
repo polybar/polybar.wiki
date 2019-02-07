@@ -24,11 +24,9 @@ These are the hard dependencies, you cannot build or run polybar without them:
 | ---------- | ------- | ------ | -------- |
 | cairo | `libcairo2-dev` | `cairo-devel` | `cairo-devel` |
 | libxcb | `libxcb1-dev` <br />`libxcb-util0-dev` <br />`libxcb-randr0-dev` <br />`libxcb-composite0-dev` | `xcb-util-devel` <br />`libxcb-devel` | `libxcb-devel` |
-| xcb-proto<sup>1</sup> | `python-xcbgen`  <br />`xcb-proto` | `xcb-proto` | `python-devel` <br />`xcb-proto-devel` |
+| xcb-proto | `python-xcbgen`  <br />`xcb-proto` | `xcb-proto` | `python-devel` <br />`xcb-proto-devel` |
 | xcb-util-image | `libxcb-image0-dev` | `xcb-util-image-devel` | `xcb-util-image-devel` |
 | xcb-util-wm | `libxcb-ewmh-dev` <br />`libxcb-icccm4-dev` | `xcb-util-wm-devel` | `xcb-util-wm-devel` |
-
-<sup>1</sup> If you are using anaconda, see the note on the [Known Issues page](/jaagr/polybar/wiki/Known-Issues#missing-required-python-module-xcbgen-with-anaconda)
 
 All above dependencies paste-friendly for apt:
 ```bash
@@ -92,6 +90,8 @@ make -j$(nproc)
 # Optional. This will install the polybar executable in /usr/local/bin
 sudo make install
 ```
+
+**Note:** If you are using anaconda, see the note on the [Known Issues page](/jaagr/polybar/wiki/Known-Issues#building-with-anaconda-installed)
 
 ### Building with clang
 In some circumstances the compilation might fail when using gcc and you will have to use clang to compile polybar. 

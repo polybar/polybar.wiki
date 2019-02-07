@@ -3,7 +3,7 @@ This page lists some of the issues one can encounter when using polybar. Either 
 # Contents
 - [`Failed to get root pixmap, default to black (is there a wallpaper?)`](#failed-to-get-root-pixmap-default-to-black-is-there-a-wallpaper)
 - [`Cannot find root pixmap, try a different tool to set the desktop background`](#cannot-find-root-pixmap-try-a-different-tool-to-set-the-desktop-background)
-- [`Missing required python module: xcbgen` with Anaconda](#missing-required-python-module-xcbgen-with-anaconda)
+- [Building with Anaconda installed](#building-with-anaconda-installed)
 - [Huge Emojis](#huge-emojis)
 - [Click Commands are not Executed](#click-commands-are-not-executed)
 - [With multiple modules of the same type, actions on those modules always control the leftmost module](#with-multiple-modules-of-the-same-type-actions-on-those-modules-control-the-leftmost-module)
@@ -28,22 +28,39 @@ when rendering transparent colors.
 with a tool like `feh` or `nitrogen`
 
 
-## `Missing required python module: xcbgen` with Anaconda
-**Problem:** On systems using Anaconda it is possible that the build fails in the `cmake` step with the error
+## Building with Anaconda installed
+**Problem:** On systems using Anaconda compiling polybar will likely fail with one of these error messages:
+* `Missing required python module: xcbgen`
+* `ERROR: could not calc required_start_align of Struct "xcb.Setup"`
+* `Cairo was not compiled with support for the xcb backend`
+
+The general issue is that the libraries and programs provided by Anaconda cannot be used to build polybar in many cases.
+
+**Fix:** The easiest fix is to uninstall Anaconda if you don't need it.
+
+If you can't/don't want to uninstall Anaconda, we need to force polybar to not use any resources provided by Anaconda.
+This can be done by removing any paths that point to anaconda from both the `$PATH` and `$PKG_CONFIG_PATH` environment 
+variable before building polybar.
+
+For example if your `PATH` variable contains:
+
 ```
--- Searching for xcbgen with python2
--- Searching for xcbgen with python2.7
--- Searching for xcbgen with python3
--- Searching for xcbgen with python
-CMake Error at lib/xpp/CMakeLists.txt:70 (message):
-  Missing required python module: xcbgen
+/home/<user>/anaconda2/bin:/home/<user>/bin:...:/usr/bin
 ```
 
-**Fix:** The easiest fix is to uninstall Anaconda if you don't need it. During the build `xcbgen` should now be detected properly.
+Remove `/home/<user>/anaconda2/bin` and reexport the variable:
 
-If you cannot/don't want to uninstall Anaconda, installing xcb-proto with anaconda should also solve the problem. It 
-was reported in [`#502`](https://github.com/jaagr/polybar/issues/502) and 
-[`#733`](https://github.com/jaagr/polybar/issues/733) that `conda install -c conda-forge xorg-xcb-proto` works.
+```
+export PATH=/home/<user>/bin:...:/usr/bin
+```
+
+Do the same thing for `PKG_CONFIG_PATH` (though this variable is often already empty). Now you should be able to build 
+polybar with either the `build.sh` script or `cmake` and `make`. Make sure that you do a clean build (redownload all 
+polybar sources).
+
+This was reported in [`#502`](https://github.com/jaagr/polybar/issues/502), 
+[`#733`](https://github.com/jaagr/polybar/issues/733), [`#659`](https://github.com/jaagr/polybar/issues/659), 
+[`#1629`](https://github.com/jaagr/polybar/issues/1629)
 
 ## Huge Emojis
 **Problem:** When using the Noto Emoji font, Emojis appear extremely big on the bar. Setting the `size` property doesn't help.
