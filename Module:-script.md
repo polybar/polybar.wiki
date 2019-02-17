@@ -81,7 +81,7 @@ format-prefix = "🖧 "
 format-prefix-foreground = #5b
 ~~~
 
-The `%pid%` token can be used to send signals to the script, allowing for multiple states. However, `%pid%` cannot be used directly because it corresponds to the `sh` process used to execute the script. Use `pgrep` to find the oldest child belonging to %pid% and send the signal to that (child) pid. Here is an example of a date script with two states:
+The `%pid%` token can be used to send signals to the script, allowing for multiple states. However, `%pid%` cannot be used directly because it corresponds to the `sh` process used to execute the script. Use `pgrep` to find the oldest child belonging to `%pid%` and send the signal to that (child) pid. Here is an example of a date script with two states:
 ```dosini
 [module/date]
 type = custom/script
