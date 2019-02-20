@@ -7,6 +7,10 @@ $ install -Dm644 /usr/local/share/doc/polybar/config $HOME/.config/polybar/confi
 $ polybar example
 ~~~
 
+This sample configuration may not be fully functional on your machine without modifications. It is meant to be a starting point and to showcase the different configuration options.
+
+**Note:** The sample configuration may be also located at `/usr/share/doc/polybar/config` depending on how you installed polybar.
+
 [![](https://u.teknik.io/x32YI.png)](https://u.teknik.io/x32YI.png)
 
 See the [Configuration wiki page](https://github.com/jaagr/polybar/wiki/Configuration) for more details on how to configure the bar.
