@@ -51,6 +51,11 @@ These dependencies enable optional features in polybar, if they are installed du
 | wireless_tools (deprecated) | `internal/network` | `libiw-dev` | `wireless-tools-devel` | `wireless-tools` <br />`libiw-devel` |
 | libnl-genl | `internal/network` | `libnl-genl-3-dev` | `libnl3-devel` | `libnl3-devel` |
 
+All above dependencies paste-friendly for apt:
+```bash
+apt install libxcb-xkb-dev libxcb-xrm-dev libxcb-cursor-dev libasound2-dev libpulse-dev i3-wm libjsoncpp-dev libmpdclient-dev libcurl4-openssl-dev libiw-dev libnl-genl-3-dev
+```
+
 **Note:** If you have enabled any optional feature during installation, the dependencies for that feature need to remain installed, otherwise polybar may not start.
 
 ## Building
