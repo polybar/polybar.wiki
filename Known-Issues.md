@@ -39,8 +39,8 @@ The general issue is that the libraries and programs provided by Anaconda cannot
 **Fix:** The easiest fix is to uninstall Anaconda if you don't need it.
 
 If you can't/don't want to uninstall Anaconda, we need to force polybar to not use any resources provided by Anaconda.
-This can be done by removing any paths that point to anaconda from both the `$PATH` and `$PKG_CONFIG_PATH` environment 
-variable before building polybar.
+This can be done by temporarily removing any paths that point to anaconda from both the `$PATH` and `$PKG_CONFIG_PATH` environment 
+Variable si before building polybar.
 
 For example if your `PATH` variable contains:
 
