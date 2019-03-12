@@ -5,7 +5,7 @@ By default the project is built with a helper tool called `polybar-msg` used to 
 ## Message types
 
 ### Hook message for custom/ipc modules
-Format: `hook:module/<module-name>/<hook-id>`
+Format: `hook:module/<module-name><hook-id>`
 
 See the [module wiki page](https://github.com/jaagr/polybar/wiki/Module:-ipc) for more details on how to setup message hooks.
 
