@@ -288,7 +288,10 @@ tray-scale = 1.0
 
 ; Set a DPI values used when rendering text
 ; This only affects scalable fonts
+; Set this to 0 to let polybar calculate the dpi from the screen size.
 ; dpi = 
+dpi-x = 96
+dpi-y = 96
 
 ; Enable support for inter-process messaging
 ; See the Messaging wiki page for more details.
