@@ -40,7 +40,6 @@ As already mentioned, every release needs to be preceded by a release PR which u
 
 The release PR needs to update the version number in:
 * The `GIT_TAG` and `GIT_TAG_NAMESPACE` macro in `include/version.hpp`
-* The 'Building from source' section in `README.md`, this is only necessary for minor releases. Here it has to be set to the *branch name* of the release branch. This way users will always get the latest patch release for a given minor version.
 
 After it is reviewed, the release PR is squashed and the changelog for the new version is copied into the commit message body.
 **Note:** For patch releases the release PR also contains the bug fix commits, so it is not squashed.
