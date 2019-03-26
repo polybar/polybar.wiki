@@ -110,6 +110,9 @@ exec = ${root.myscript-command}
 ~~~
 
 ## Bar settings
+
+***Note*** For configuring multiple monitors automatically see https://github.com/jaagr/polybar/issues/763
+
 ~~~ dosini
 [bar/mybar]
 ; Use either of the following command to list available outputs:
