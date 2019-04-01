@@ -3,6 +3,7 @@
     * [Configuration](./Configuration)
     * [Fonts](./Fonts)
     * [Formatting](./Formatting)
+    * [Debugging your Config](./Debugging-your-Config)
 - [Inter process messaging](./Inter-process-messaging)
 - [Known Issues](./Known-Issues)
 - For Developers:
