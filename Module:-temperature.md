@@ -57,8 +57,9 @@ label-warn = TEMP %temperature-c%
 label-warn-foreground = #f00
 
 ; Requires the <ramp> tag
-; The icon selection will range from 0 to `warn-temperature`
-; with the current temperature as index.
+; The icon selection will range from 0 to `warn-temperature`,
+; temperatures above `warn-temperature` will use the last icon
+; and temperatures below 0°C will use `ramp-0`
 ramp-0 = A
 ramp-1 = B
 ramp-2 = C
