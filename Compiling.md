@@ -12,8 +12,10 @@ The following dependencies are only needed during compilation, you can remove th
 | clang >= 3.4 | `clang-5.0` or <br /> `clang-6.0` or <br /> `clang-7.0` | `clang` | `clang` |
 | git<sup>1</sup> | `git` | `git` | `git` |
 | cmake >= 3.1| `cmake`  <br />`cmake-data`  <br />`pkg-config` | `cmake` <br />`@development-tools` | `cmake` |
+| [sphinx](https://www.sphinx-doc.org/en/master/usage/installation.html)<sup>2</sup> | `python3-sphinx` | `python3-sphinx` | `python-Sphinx` |
 
-<sup>1</sup> Only needed when not using the release archives
+<sup>1</sup> Only needed when not using the release archives  
+<sup>2</sup> Can also be installed with `pip`: `pip install -U sphinx`
 
 **Note:** You only need either `gcc` or `clang`.
 
@@ -30,7 +32,7 @@ These are the hard dependencies, you cannot build or run polybar without them:
 
 All above dependencies paste-friendly for apt:
 ```bash
-apt install build-essential git cmake cmake-data pkg-config libcairo2-dev libxcb1-dev libxcb-util0-dev libxcb-randr0-dev libxcb-composite0-dev python-xcbgen xcb-proto libxcb-image0-dev libxcb-ewmh-dev libxcb-icccm4-dev
+apt install build-essential git cmake cmake-data pkg-config python3-sphinx libcairo2-dev libxcb1-dev libxcb-util0-dev libxcb-randr0-dev libxcb-composite0-dev python-xcbgen xcb-proto libxcb-image0-dev libxcb-ewmh-dev libxcb-icccm4-dev
 ```
 
 ### Optional Dependencies
