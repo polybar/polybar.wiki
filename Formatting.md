@@ -77,7 +77,7 @@ label-NAME = foobar
 ;label-NAME-underline = #aarrggbb
 ;label-NAME-font = N
 
-; Apply left and right padding to the label contents
+; Add N spaces to the left and right of the label contents
 ; Default: 0
 label-NAME-padding = N
 
