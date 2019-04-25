@@ -41,6 +41,8 @@ The general issue is that the libraries and programs provided by Anaconda cannot
 If you can't/don't want to uninstall Anaconda, we need to force polybar to not use any resources provided by Anaconda.
 This can be done by temporarily removing any paths that point to anaconda from both the `$PATH` and `$PKG_CONFIG_PATH` environment variables in the terminal before building polybar.
 
+People have reported that `conda deactivate` does that for you for the currently open terminal. If that doesn't work, try doing it manually:
+
 For example if your `PATH` variable contains:
 
 ```
