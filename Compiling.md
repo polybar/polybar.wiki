@@ -1,7 +1,7 @@
 ## Dependencies
-See the [README](/jaagr/polybar/#dependencies) for a general list of dependencies.
+See the [README](/polybar/polybar/#dependencies) for a general list of dependencies.
 
-Click [here](/jaagr/polybar#getting-started) to check if polybar was already packaged for your distro.
+Click [here](/polybar/polybar#getting-started) to check if polybar was already packaged for your distro.
 
 ### Build Dependencies
 The following dependencies are only needed during compilation, you can remove them, if you don't need them, after you built polybar
@@ -67,7 +67,7 @@ or directly against the newest commit in the repository.
 **Release Archive**
 
 Download the release archive `polybar-<version>.tar` over at our 
-[release page](https://github.com/jaagr/polybar/releases) and extract it with 
+[release page](https://github.com/polybar/polybar/releases) and extract it with 
 `tar xvf polybar-<version>.tar`. Now change into the extracted folder 
 (generally `cd polybar`)
 
@@ -79,7 +79,7 @@ To get the sources directly from the repository, run the following commands:
 changes, there may be bugs.
 ```sh
 # Make sure to type the `git' command as is to clone all git submodules too
-git clone --recursive https://github.com/jaagr/polybar
+git clone --recursive https://github.com/polybar/polybar
 cd polybar
 ```
 
@@ -89,7 +89,7 @@ folder where the polybar sources are located.
 
 To compile, run the following commands:
 
-**Note:** If you are using anaconda, run `conda deactivate` before running `cmake`, also see the note on the [Known Issues page](/jaagr/polybar/wiki/Known-Issues#building-with-anaconda-installed) if that doesn't work.
+**Note:** If you are using anaconda, run `conda deactivate` before running `cmake`, also see the note on the [Known Issues page](/polybar/polybar/wiki/Known-Issues#building-with-anaconda-installed) if that doesn't work.
 
 ```sh
 mkdir build

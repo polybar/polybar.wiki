@@ -1,6 +1,6 @@
 This module shows information related to [MPD](https://www.musicpd.org).
 
-You must have `libmpdclient` or `libmpdclient-dev` installed before you compile polybar. See [compiling](https://github.com/jaagr/polybar/wiki/Compiling).
+You must have `libmpdclient` or `libmpdclient-dev` installed before you compile polybar. See [compiling](https://github.com/polybar/polybar/wiki/Compiling).
 
 **NOTE**: The module won't be displayed if the current playlist is empty.
 

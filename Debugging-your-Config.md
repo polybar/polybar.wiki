@@ -53,15 +53,15 @@ when you just drop 200 lines of configs on them with the comment "It doesn't wor
 ## Read the Documentation
 
 The above should have given you a specific location where your bar has issues. The next step should be to read on the
-[Wiki](https://github.com/jaagr/polybar/wiki) about whatever component is not working. Most problems arise from incorrect
+[Wiki](https://github.com/polybar/polybar/wiki) about whatever component is not working. Most problems arise from incorrect
 or incomplete configuration, so make sure you haven't missed some configuration option that could solve your issue.
-Also consult the [Known Issues](https://github.com/jaagr/polybar/wiki/Known-Issues) page and search through the 
-[GitHub issues](https://github.com/jaagr/polybar/issues?utf8=%E2%9C%93&q=is%3Aissue) for people that had the same issue.
+Also consult the [Known Issues](https://github.com/polybar/polybar/wiki/Known-Issues) page and search through the 
+[GitHub issues](https://github.com/polybar/polybar/issues?utf8=%E2%9C%93&q=is%3Aissue) for people that had the same issue.
 
 ## Ask for Help (if needed)
 
 If you completed all the steps above and weren't able to fix the issue yourself, it may be time to ask someone for help.
-On our [SUPPORT.md](https://github.com/jaagr/polybar/blob/master/SUPPORT.md) page, you can find resources where you can 
+On our [SUPPORT.md](https://github.com/polybar/polybar/blob/master/SUPPORT.md) page, you can find resources where you can 
 ask for help. When you finally do reach out, make sure to include the MVCE that you created above as well as precise 
 instructions on how to reproduce your issue.
 

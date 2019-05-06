@@ -1,5 +1,5 @@
 
-Make sure you read the [Configuration wiki page](https://github.com/jaagr/polybar/wiki/Configuration).
+Make sure you read the [Configuration wiki page](https://github.com/polybar/polybar/wiki/Configuration).
 
 ## Formats
 
@@ -152,7 +152,7 @@ you could use the foreground tag like this:
 ~~~dosini
 label-volume = %{F#f00}%percentage%%{F-}%
 ~~~
-**Pitfalls:** As described in [`#615`](https://github.com/jaagr/polybar/issues/615) using polybar variables inside 
+**Pitfalls:** As described in [`#615`](https://github.com/polybar/polybar/issues/615) using polybar variables inside 
 format tags is not possible. So something like this **won't** work:
 ```dosini
 label = "Some text %{F${colors.foreground-alt}}Colored%{F-}"

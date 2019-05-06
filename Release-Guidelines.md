@@ -14,13 +14,13 @@ We try to follow [Semantic Versioning](https://semver.org/) in this project. Thi
 ## Publishing a new Release
 There can be three types of releases: major, minor and patch releases. The process for major and minor releases is the same, we're going to reference both of them as minor releases below.
 
-All releases, after their release PR was merged, have to be drafted and released with the [github release tool](https://github.com/jaagr/polybar/releases/new), this ensures that they show up in github's [list of releases](https://github.com/jaagr/polybar/releases) and that they are properly tagged.
+All releases, after their release PR was merged, have to be drafted and released with the [github release tool](https://github.com/polybar/polybar/releases/new), this ensures that they show up in github's [list of releases](https://github.com/polybar/polybar/releases) and that they are properly tagged.
 
 ### Minor Release
 A minor release marks the current state of the `master` branch as the new version. To retain our ability to do patch releases even when there have been new features added, on every minor release, a new branch is created for that release. The name of that branch is the numeric name of the release without the patch number (e.g. 3.2 or 4.0), this avoids name conflicts with the version tags. The branch points to the release commit on the `master` branch.
-The release commit is created by first opening a release PR (see [`#1338`](https://github.com/jaagr/polybar/pull/1338) or [`#863`](https://github.com/jaagr/polybar/pull/863)) and after review squashing it into a single commit containing the changelog for that release.
+The release commit is created by first opening a release PR (see [`#1338`](https://github.com/polybar/polybar/pull/1338) or [`#863`](https://github.com/polybar/polybar/pull/863)) and after review squashing it into a single commit containing the changelog for that release.
 
-After all this is done, a new release is drafted and published with the [github release tool](https://github.com/jaagr/polybar/releases/new) with the target set to the release branch. Ideally the release text is already drafted and only has to be published.
+After all this is done, a new release is drafted and published with the [github release tool](https://github.com/polybar/polybar/releases/new) with the target set to the release branch. Ideally the release text is already drafted and only has to be published.
 
 This way we can do normal development on the `master` branch and fix errors in minor releases by cherry-picking commits onto the release branch without having to release all the work on `master` (which would force us to do a minor release).
 
@@ -47,7 +47,7 @@ After it is reviewed, the release PR is squashed and the changelog for the new v
 ### Changelog
 Each release should come with a changelog briefly explaining what has changed for the user. It should generally be separated into 'Deprecations', 'Features', and 'Fixes', with 'Breaking Changes' listed separately at the top.
 
-See [old releases](https://github.com/jaagr/polybar/releases) for how to format the changelog.
+See [old releases](https://github.com/polybar/polybar/releases) for how to format the changelog.
 
 Since major releases generally break backwards compatibility in some way, their changelog should also prominently feature precisely what breaking changes were introduced. If suitable, maybe even separate documentation dedicated to the migration should be written.
 
@@ -57,10 +57,10 @@ After any release is published, the following things should be done:
 * Make sure all the new functionality is documented on the wiki
 * Mark deprecated features appropriately
 * Remove all `unreleased` notes from the wiki
-* Inform packagers of new release, specifically mention dependency changes. Look through the `Packaging` issue tag for packagers [here](https://github.com/jaagr/polybar/issues?q=is%3Aissue+label%3APackaging+is%3Aopen).
+* Inform packagers of new release, specifically mention dependency changes. Look through the `Packaging` issue tag for packagers [here](https://github.com/polybar/polybar/issues?q=is%3Aissue+label%3APackaging+is%3Aopen).
 * Create a source archive named `polybar-@POLYBAR_VERSION@.tar` that includes the submodule source code with the following commands and attach it to the github release:
 ```bash
-git clone --branch @POLYBAR_VERSION@ --recursive git://github.com/jaagr/polybar.git
+git clone --branch @POLYBAR_VERSION@ --recursive git://github.com/polybar/polybar.git
 find polybar -name ".git" -exec rm -rf {} \+
 tar cf polybar-@POLYBAR_VERSION@.tar polybar
 ```

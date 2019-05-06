@@ -59,29 +59,29 @@ Do the same thing for `PKG_CONFIG_PATH` (though this variable is often already e
 polybar with either the `build.sh` script or `cmake` and `make`. Make sure that you do a clean build (redownload all 
 polybar sources).
 
-This was reported in [`#502`](https://github.com/jaagr/polybar/issues/502), 
-[`#733`](https://github.com/jaagr/polybar/issues/733), [`#659`](https://github.com/jaagr/polybar/issues/659), 
-[`#1629`](https://github.com/jaagr/polybar/issues/1629)
+This was reported in [`#502`](https://github.com/polybar/polybar/issues/502), 
+[`#733`](https://github.com/polybar/polybar/issues/733), [`#659`](https://github.com/polybar/polybar/issues/659), 
+[`#1629`](https://github.com/polybar/polybar/issues/1629)
 
 ## Huge Emojis
 **Problem:** When using the Noto Emoji font, Emojis appear extremely big on the bar. Setting the `size` property doesn't help.
 
 **Fix:** Add the `scale` property to the font definition in your config. For example `font-7 = NotoEmoji:scale=10`. The larger the number the smaller the Emojis.
 
-This issue was discovered in [`#905`](https://github.com/jaagr/polybar/issues/905).
+This issue was discovered in [`#905`](https://github.com/polybar/polybar/issues/905).
 
 ## Click Commands are not Executed
 **Problem:** Some `click-*` commands are not executed when the bar is clicked. This is a bug that is triggered by the `click-*` command producing output on `stdout` or `stderr`.
 
 **Workaround:** The `click-*` command must not produce any output, so redirect any output to `/dev/null`. This can be done by appending `>/dev/null 2>&1` to the `click-*` command (If you background the program with `&`, make sure that `&` is still at the very end).
 
-This issue was discovered in [`#916`](https://github.com/jaagr/polybar/issues/916).
+This issue was discovered in [`#916`](https://github.com/polybar/polybar/issues/916).
 
 ## With multiple modules of the same type, actions on those modules control the leftmost module
 **Problem:** This affects all modules that provide their internal mouse actions that change the module behaviour:
 * `internal/alsa`
 * `internal/date`
-* `custom/menu` (Per it's [Wiki Page](https://github.com/jaagr/polybar/wiki/Module:-menu) you can already only define one menu per bar)
+* `custom/menu` (Per it's [Wiki Page](https://github.com/polybar/polybar/wiki/Module:-menu) you can already only define one menu per bar)
 * `internal/mpd`
 * `internal/pulseaudio`
 * `internal/xbacklight`
@@ -102,7 +102,7 @@ This issue occurs because `jsoncpp` changes the name of their `.so` file every r
 
 **Workaround:** If you want to explicitly set a module's (or parts of its) background to `background-0`, use a color that is almost the same. E.g. if `background-0` is `#FFFF00` use `#FFFF01`. 
 
-This behaviour was introduced in [`#831`](https://github.com/jaagr/polybar/pull/831), to resolve the issue described in [`#759`](https://github.com/jaagr/polybar/issues/759). There is no way to resolve this without some major code changes to the renderer.
+This behaviour was introduced in [`#831`](https://github.com/polybar/polybar/pull/831), to resolve the issue described in [`#759`](https://github.com/polybar/polybar/issues/759). There is no way to resolve this without some major code changes to the renderer.
 
 ## `override-redirect` in i3
 **Problem:** i3 and polybar sometimes interact quite weirdly and often `override-redirect = true` is needed to resolve it. This however makes i3 not reserve space for the polybar window, making other windows overlap polybar. There doesn't seem to be that much that we can do about this from polybar's side, because as soon as we need to use `override-redirect = true`, we can't tell i3 to reserve space for the polybar window.
@@ -132,4 +132,4 @@ Note that it will not be installed via `apt` and thus to uninstall you'll need t
 
 Now you should be able to compile polybar without problems, just clear the build directory first.
 
-This issue was discovered in [`#644`](https://github.com/jaagr/polybar/issues/644), you will find more details there.
+This issue was discovered in [`#644`](https://github.com/polybar/polybar/issues/644), you will find more details there.

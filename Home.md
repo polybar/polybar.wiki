@@ -13,7 +13,7 @@ This sample configuration may not be fully functional on your machine without mo
 
 [![](https://u.teknik.io/x32YI.png)](https://u.teknik.io/x32YI.png)
 
-See the [Configuration wiki page](https://github.com/jaagr/polybar/wiki/Configuration) for more details on how to configure the bar.
+See the [Configuration wiki page](https://github.com/polybar/polybar/wiki/Configuration) for more details on how to configure the bar.
 
 
 ## Running the app
