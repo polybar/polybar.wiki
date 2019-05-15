@@ -72,7 +72,7 @@ exec_always --no-startup-id $HOME/.config/polybar/launch.sh
 and remove these
 ~~~ sh
 bar {
-    i3bar_command $HOME/.config/polybar/launch.sh
+    i3bar_command i3bar
 }
 ~~~
 The first line executes the startup script; the second disables i3's default bar 
