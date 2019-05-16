@@ -1,4 +1,4 @@
-[**@x70b1**](https://github.com/x70b1) has started to maintain a repository for scripts contributed by the community: [polybar-scripts](https://github.com/x70b1/polybar-scripts).
+[**@x70b1**](https://github.com/x70b1) has started to maintain a repository for scripts contributed by the community: [polybar-scripts](https://github.com/polybar/polybar-scripts).
 
 This means that everything written in Shell, Python or Perl is collected there. Look over there!
 
