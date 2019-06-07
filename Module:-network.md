@@ -40,7 +40,8 @@ udspeed-minwidth = 5
 accumulate-stats = true
 
 ; Consider an `UNKNOWN` interface state as up.
-; Some devices have an unknown state, even when they're running
+; Some devices like USB network adapters have 
+; an unknown state, even when they're running
 ; Default: false
 unknown-as-up = true
 ~~~
