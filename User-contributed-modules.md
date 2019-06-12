@@ -2,6 +2,8 @@
 
 This means that everything written in Shell, Python or Perl is collected there. Look over there!
 
+See also [Awesome Polybar](https://github.com/TiagoDanin/Awesome-Polybar) for further links to cool scripts.
+
 
 ## Other languages
 
