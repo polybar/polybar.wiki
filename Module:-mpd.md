@@ -47,6 +47,7 @@ format-online = <icon-prev> <icon-seekb> <icon-stop> <toggle> <icon-seekf> <icon
 
 ; Available tags:
 ;   <label-offline>
+; Default: ""
 ;format-offline = <label-offline>
 
 ; Available tokens:
