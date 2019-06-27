@@ -128,6 +128,10 @@ monitor-fallback =
 ; XRandR sometimes reports my monitor as being disconnected (when in use)
 monitor-strict = false
 
+; Use fuzzy matching for monitors (currently only ignores dashes -) (unreleased)
+; Useful when monitors are named differently with different drivers.
+monitor-exact = true
+
 ; Tell the Window Manager not to configure the window.
 ; Use this to detach the bar if your WM is locking its size/position.
 ; Note: With this most WMs will no longer reserve space for 
