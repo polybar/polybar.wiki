@@ -61,8 +61,10 @@ These dependencies enable optional features in polybar, if they are installed du
 | jsoncpp | `internal/i3` | `libjsoncpp-dev` | `jsoncpp-devel` | `jsoncpp-devel` |
 | libmpdclient | `internal/mpd` | `libmpdclient-dev` | `libmpdclient-devel` | `libmpdclient-devel` |
 | libcurl | `internal/github` | `libcurl4-openssl-dev` <br /> (or `libcurlpp-dev`) | `libcurl-devel` | `libcurl-devel` |
-| wireless_tools (deprecated) | `internal/network` | `libiw-dev` | `wireless-tools-devel` | `wireless-tools` <br />`libiw-devel` |
-| libnl-genl | `internal/network` | `libnl-genl-3-dev` | `libnl3-devel` | `libnl3-devel` |
+| wireless_tools (deprecated)<sup>1</sup> | `internal/network` | `libiw-dev` | `wireless-tools-devel` | `wireless-tools` <br />`libiw-devel` |
+| libnl-genl<sup>1<sup> | `internal/network` | `libnl-genl-3-dev` | `libnl3-devel` | `libnl3-devel` |
+
+<sup>1</sup> You only need to install either `libnl-genl` or `wireless-tools`. If `libnl-genl` is installed it will be preferred over `wireless-tools` even if both are installed.
 
 All above dependencies paste-friendly for apt:
 ```bash
