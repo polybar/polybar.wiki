@@ -57,7 +57,7 @@ These dependencies enable optional features in polybar, if they are installed du
 | xcb-util-cursor | `cursor-click` <br />`cursor-scroll` | `libxcb-cursor-dev` | `xcb-util-cursor-devel` | `xcb-util-cursor-devel` |
 | alsa-lib | `internal/alsa` | `libasound2-dev` | `alsa-lib-devel` | `alsa-devel` |
 | libpulse | `internal/pulseaudio` | `libpulse-dev` | `pulseaudio-libs-devel` | `libpulse-devel` |
-| i3-wm | `internal/i3` | `i3-wm`  | `i3-ipc` | `i3-devel` or <br />`i3-gaps-devel` |
+| i3-wm | `internal/i3` | `i3-wm`  | `i3` | `i3-devel` or <br />`i3-gaps-devel` |
 | jsoncpp | `internal/i3` | `libjsoncpp-dev` | `jsoncpp-devel` | `jsoncpp-devel` |
 | libmpdclient | `internal/mpd` | `libmpdclient-dev` | `libmpdclient-devel` | `libmpdclient-devel` |
 | libcurl | `internal/github` | `libcurl4-openssl-dev` <br /> (or `libcurlpp-dev`) | `libcurl-devel` | `libcurl-devel` |
