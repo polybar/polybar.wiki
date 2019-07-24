@@ -22,6 +22,10 @@ thermal-zone = 0
 ; Default reverts to thermal zone setting
 hwmon-path = /sys/devices/platform/coretemp.0/hwmon/hwmon2/temp1_input
 
+; Base temperature for where to start the ramp (in degrees celsius)
+; Default: 0
+base-temperature = 20
+
 ; Threshold temperature to display warning label (in degrees celsius)
 ; Default: 80
 warn-temperature = 60
@@ -57,9 +61,9 @@ label-warn = TEMP %temperature-c%
 label-warn-foreground = #f00
 
 ; Requires the <ramp> tag
-; The icon selection will range from 0 to `warn-temperature`,
+; The icon selection will range from `base-temperature` to `warn-temperature`,
 ; temperatures above `warn-temperature` will use the last icon
-; and temperatures below 0°C will use `ramp-0`
+; and temperatures below `base-temperature` will use `ramp-0`
 ramp-0 = A
 ramp-1 = B
 ramp-2 = C

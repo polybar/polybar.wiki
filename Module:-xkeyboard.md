@@ -24,7 +24,7 @@ format-spacing = 0
 ;   %layout%
 ;   %name%
 ;   %number%
-;   %icon% (unreleased)
+;   %icon%
 ; Default: %layout%
 label-layout = %name%
 label-layout-padding = 2
@@ -34,13 +34,8 @@ label-layout-foreground = #000
 ; Available tokens:
 ;   %name%
 ; Default: %name%
+; @deprecated, use label-indicator-on
 label-indicator = %name%
-label-indicator-padding = 2
-label-indicator-background = #8139e8
-
-; ------------------------------------------------
-; The following features are currently unreleased:
-
 
 ; layout-icon-[0-9]+ = layout;icon
 ; Assign each layout an icon that will be available as %icon% token for the

@@ -54,21 +54,21 @@ format-discharging = <ramp-capacity> <label-discharging>
 
 ; Available tokens:
 ;   %percentage% (default) - is set to 100 if full-at is reached
-;   %percentage_raw% (unreleased)
+;   %percentage_raw%
 ;   %time%
 ;   %consumption% (shows current charge rate in watts)
 label-charging = Charging %percentage%%
 
 ; Available tokens:
 ;   %percentage% (default) - is set to 100 if full-at is reached
-;   %percentage_raw% (unreleased)
+;   %percentage_raw%
 ;   %time%
 ;   %consumption% (shows current discharge rate in watts)
 label-discharging = Discharging %percentage%%
 
 ; Available tokens:
 ;   %percentage% (default) - is set to 100 if full-at is reached
-;   %percentage_raw% (unreleased)
+;   %percentage_raw%
 label-full = Fully charged
 
 ; Only applies if <ramp-capacity> is used

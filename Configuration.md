@@ -119,6 +119,7 @@ exec = ${root.myscript-command}
 ; If unspecified, the application will pick the first one it finds.
 ; $ polybar -m | cut -d ':' -f 1
 ; $ xrandr -q | grep " connected" | cut -d ' ' -f1
+; If no monitor is given, the primary monitor is used if it exists
 monitor =
 
 ; Use the specified monitor as a fallback if the main one is not found.
@@ -128,7 +129,7 @@ monitor-fallback =
 ; XRandR sometimes reports my monitor as being disconnected (when in use)
 monitor-strict = false
 
-; Use fuzzy matching for monitors (currently only ignores dashes -) (unreleased)
+; Use fuzzy matching for monitors (only ignores dashes -)
 ; Useful when monitors are named differently with different drivers.
 monitor-exact = true
 
@@ -192,13 +193,13 @@ line-color = #f00
 ; window height is:
 ;   height + border-top-size + border-bottom-size
 ; Meanwhile the effective window width is defined entirely by the width key and
-; the border is placed withing this area. So you effectively only have the
+; the border is placed within this area. So you effectively only have the
 ; following horizontal space on the bar:
 ;   width - border-right-size - border-left-size
 ; border-size can be defined as pixel value (e.g. 35) or percentage (e.g. 50%),
 ; the percentage can optionally be extended with a pixel offset like so:
 ; 50%:-10, this will result in 50% minus 10 pixels. The percentage is relative
-; to the bar width or height depending on the border. (this way to specify border-size is unreleased)
+; to the bar width or height depending on the border. 
 border-size =
 border-color =
 
