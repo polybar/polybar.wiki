@@ -20,6 +20,10 @@ empty-notifications = false
 
 ; Number of seconds in between requests
 interval = 10
+
+; Github API URL (unreleased)
+; Default: https://api.github.com/
+api-url = https://hub.example.org/api/v3/
 ~~~
 
 ### Additional formatting
