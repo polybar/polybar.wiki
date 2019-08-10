@@ -53,7 +53,7 @@ These dependencies enable optional features in polybar, if they are installed du
 | Optional Dependency | Required for | apt-get | Fedora | openSUSE |
 | --------------------- | ------------ | ------- | ------ | -------- |
 | xcb-xkb | `internal/xkeyboard` | `libxcb-xkb-dev` | - | `libxcb-xkb1` |
-| xbc-util-xrm | `${xrdb:...}` | `libxcb-xrm-dev` | `xcb-util-xrm-devel` | `xcb-util-xrm-devel` |
+| xcb-util-xrm | `${xrdb:...}` | `libxcb-xrm-dev` | `xcb-util-xrm-devel` | `xcb-util-xrm-devel` |
 | xcb-util-cursor | `cursor-click` <br />`cursor-scroll` | `libxcb-cursor-dev` | `xcb-util-cursor-devel` | `xcb-util-cursor-devel` |
 | alsa-lib | `internal/alsa` | `libasound2-dev` | `alsa-lib-devel` | `alsa-devel` |
 | libpulse | `internal/pulseaudio` | `libpulse-dev` | `pulseaudio-libs-devel` | `libpulse-devel` |
