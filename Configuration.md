@@ -40,7 +40,7 @@ key = ${root.foreground}
 key = ${env:VAR:fallback value}
 
 ; Values in the X resources db can be referenced using:
-; NOTE: Requires `xcb-util-xrm`
+; NOTE: Requires `+xrm` (compiled with `xcb-util-xrm` dependency)
 ; Example: 
 ; Polybar config:
 ;     background = ${xrdb:color2:#00ff00}
@@ -51,6 +51,9 @@ key = ${xrdb:KEY:fallback value}
 ; File contents can be referenced using:
 key = ${file:/absolute/file/path:fallback value}
 ~~~
+
+**Note:** References can only be used on their own. That means something like 
+`key = text ${section.key} text` will not work (the reference will not be resolved).
 
 ## Inheritance
 Values can be inherit from another section by defining the parameter `inherit = section/base`.
@@ -78,6 +81,13 @@ It is possible to include a file with pre-defined key-value pairs using:
 [section/base]
 include-file = /absolute/path/to/file
 ~~~
+
+This will replace the `include-file` key with the contents of the file at
+`/absolute/path/to/file`.
+
+**Note:** The files included that way can also contain further ``include-file``
+keys. Make sure that you do not create a cycle where a file includes itself
+directly or indirectly.
 
 ## Custom variables
 ~~~ dosini
