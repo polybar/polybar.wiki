@@ -109,6 +109,8 @@ To compile, run the following commands:
 
 **Note:** If you are using anaconda, run `conda deactivate` before running `cmake`, also see the note on the [Known Issues page](/polybar/polybar/wiki/Known-Issues#building-with-anaconda-installed) if that doesn't work.
 
+**Note:** Similarly, if you are using `pyenv`, you will likely need to use system python during compilation. You can revert to system python in the current directory by executing `pyenv local system` directly before executing `cmake`.
+
 ```sh
 mkdir build
 cd build
