@@ -1,7 +1,49 @@
-## Dependencies
-See the [README](/polybar/polybar/#dependencies) for a general list of dependencies.
+Please [report any problems](https://github.com/polybar/polybar/issues/new?template=build.md) 
+you run into when building the project.
 
-Click [here](/polybar/polybar#getting-started) to check if polybar was already packaged for your distro.
+Click [here](/polybar/polybar#getting-started) to check if polybar was already 
+packaged for your distro.
+
+## Table of Contents
+
+* [Dependencies](#dependencies)
+  * [Build Dependencies](#build-dependencies)
+  * [Dependencies](#dependencies-1)
+  * [Optional Dependencies](#optional-dependencies)
+* [Building](#building)
+  * [Compiling](#compiling)
+  * [Building with clang](#building-with-clang)
+  * [FreeBSD](#freebsd)
+* [Uninstalling](#uninstalling)
+
+## Dependencies
+
+Here is a quick rundown of packages polybar needs to build and run correctly. 
+See further below for more details and concrete package names for different
+distros.
+
+A compiler with C++14 support ([clang-3.4+](http://llvm.org/releases/download.html), [gcc-5.1+](https://gcc.gnu.org/releases.html)), [cmake 3.1+](https://cmake.org/download/), [git](https://git-scm.com/downloads)
+- `pkg-config`
+- `cairo`
+- `libxcb`
+- `python2`
+- `xcb-proto`
+- `xcb-util-image`
+- `xcb-util-wm`
+- `python-sphinx`
+
+**Optional dependencies:**
+- `xcb-util-cursor` *required for the `cursor-click` and `cursor-scroll` settings*
+- `xcb-util-xrm` *required for accessing X resources with `${xrdb:...}`*
+
+**Optional dependencies for extended module support:**
+- `xcb-xkb` *required by `internal/xkeyboard`*
+- `alsa-lib` *required by `internal/alsa`*
+- `libpulse` *required by `internal/pulseaudio`*
+- `i3-wm` and `jsoncpp` *required by `internal/i3`*
+- `libmpdclient` *required by `internal/mpd`*
+- `libcurl` *required by `internal/github`*
+- `libnl-genl` or `wireless_tools` *required by `internal/network`*
 
 ### Build Dependencies
 The following dependencies are only needed during compilation, you can remove them, if you don't need them, after you built polybar
@@ -79,8 +121,8 @@ sudo dnf install -y xcb-util-xrm-devel xcb-util-cursor-devel alsa-lib-devel puls
 **Note:** If you have enabled any optional feature during installation, the dependencies for that feature need to remain installed, otherwise polybar may not start.
 
 ## Building
-When building polybar from source, you can either build from a release archive 
-or directly against the newest commit in the repository.
+When building polybar from source, you can either download the polybar source code 
+from a release archive or directly from the git repository.
 
 **Release Archive**
 
