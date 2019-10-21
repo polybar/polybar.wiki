@@ -1,7 +1,7 @@
 ### The module is still in development ❗️
 
 Things to be done:
-- Occupied state
+- Persistent urgent state
 - Filtering (only display workspaces with defined name/index/range)
 - Label for visible but not focused workspaces (on multiple monitors, see [`#950`](https://github.com/polybar/polybar/issues/950))
 
