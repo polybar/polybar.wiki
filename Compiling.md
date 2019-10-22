@@ -55,6 +55,7 @@ The following dependencies are only needed during compilation, you can remove th
 | git<sup>1</sup> | `git` | `git` | `git` |
 | cmake >= 3.1| `cmake`  <br />`cmake-data` | `cmake` <br />`@development-tools` | `cmake` |
 | pkg-config | `pkg-config` | - | - |
+| python3 | `python3` | `python3` | `python3` |
 | [sphinx](https://www.sphinx-doc.org/en/master/usage/installation.html)<sup>2</sup> | `python3-sphinx` | `python3-sphinx` | `python-Sphinx` |
 
 <sup>1</sup> Only needed when not using the release archives  
