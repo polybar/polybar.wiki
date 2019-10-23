@@ -192,7 +192,7 @@ radius = 0.0
 ; Individual values can be defined using:
 ;   {overline,underline}-size
 ;   {overline,underline}-color
-line-size = 1
+line-size = 0
 line-color = #f00
 
 ; Values applied to all borders
