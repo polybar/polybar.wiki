@@ -10,6 +10,7 @@ Formatting sequences such as `%-I` (12-hour time without padding) will not work.
 type = internal/date
 
 ; Seconds to sleep between updates
+; Default: 1.0
 interval = 1.0
 
 ; See "http://en.cppreference.com/w/cpp/io/manip/put_time" for details on how to format the date string
