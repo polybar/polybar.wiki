@@ -4,7 +4,7 @@ Things to be done:
 - Persistent urgent state
 - Filtering (only display workspaces with defined name/index/range)
 - Label for visible but not focused workspaces (on multiple monitors, see [`#950`](https://github.com/polybar/polybar/issues/950))
-
+- Proper support for multiple monitors. (see [`#1849`](https://github.com/polybar/polybar/issues/1849))
 ---
 
 This module displays EWMH desktops configured by the window manager.
