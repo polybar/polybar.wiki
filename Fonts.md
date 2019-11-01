@@ -38,8 +38,8 @@ If you have any issues with characters/icons not displaying correctly or **`Drop
 To do that, follow the instructions in the [Freetype Fonts](#freetype-fonts) section.
 2. **Check that all the icons you use are available in the fonts used:**
 Use `gucharmap` to search (`Ctrl-F`) for the dropped characters (copy them from the terminal output), then switch to each font in your config, using the dropdown in the top left. For each font hold down right click on the highlighted character to show which font it's from. If that never shows any font from your config, you'll need to add the font for that character to your config.
-3. **Check font order:** If you have no more **`Dropping unmatched character`** warnings but still some weird looking icons, make sure that none of the fonts in the font list, before the font that the icon is from, have a character at the same position.
-You can do that by changing the order in which you define the fonts, although this can lead to some other characters looking weird. The safest way is to use the `-font` property or the `%{T}` tag to specify which font to use, as described at the beginning of this page.
+3. **Check font order:** If you have no more **`Dropping unmatched character`** warnings but the wrong icons are displayed, you may have a font conflict where two fonts provide a font icon in the same position (codepoint). Make sure that none of the fonts in the font list, before the font that the icon is from, have a character at the same position.
+You can do that by changing the order in which you define the fonts, although this can lead to conflicts in the other direction. The safest way is to use the `-font` property or the `%{T}` tag to specify which font to use, as described at the beginning of this page.
 4. **Try using `size` instead of `pixelsize`**: some fonts will **not** display if you try setting their size using the `pixelsize` property; try setting it with `size` instead, for example: `font-0: Inconsolata for Powerline:size=12;0`
 
 
