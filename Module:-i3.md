@@ -10,6 +10,7 @@ The messages `i3wm-ws{prev,next}` are handled internally by the running i3 modul
 
 ~~~ dosini
 [bar/mybar]
+modules-left = i3
 scroll-up = i3wm-wsnext
 scroll-down = i3wm-wsprev
 ;scroll-up = i3-msg workspace next_on_output
