@@ -10,7 +10,7 @@ The messages `i3wm-ws{prev,next}` are handled internally by the running i3 modul
 
 ~~~ dosini
 [bar/mybar]
-; To show the i3 workspace number
+; To display the i3 workspace or to change it with the mouse
 modules-left = i3
 scroll-up = i3wm-wsnext
 scroll-down = i3wm-wsprev
