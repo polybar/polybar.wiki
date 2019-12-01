@@ -48,4 +48,8 @@ ramp-volume-0 = 🔈
 ramp-volume-1 = 🔉
 ramp-volume-2 = 🔊
 
+; Left and Middle click (unreleased)
+click-left = pavucontrol &
+; click-middle = 
+
 ~~~
