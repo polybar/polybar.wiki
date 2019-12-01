@@ -85,6 +85,14 @@ label-NAME-padding = N
 ; Default: 0
 label-NAME-maxlen = 30
 
+; Pad with spaces if the text doesn't have at least minlen characters (unreleased)
+; Default: 0
+label-NAME-minlen = 10
+; Alignment when the text is shorter than minlen (unreleased)
+; Possible Values: left, center, right
+; Default: left
+label-NAME-alignment = center
+
 ; Optionally append ... to the truncated string.
 ; Default: true
 label-NAME-ellipsis = false
