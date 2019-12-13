@@ -47,7 +47,7 @@ _TODO: Improve section_
 
 ## Tokens
 
-Modules define tokens that you can use as placeholders for content values.
+Tokens represent a value from a module, e.g. %local_ip% will show your local IP in the label.
 
 ~~~dosini
 label = %token%
@@ -67,7 +67,15 @@ label = %token:0:10:---%
 
 
 ## Content types
+
+There are different ways to display a value or values from a module, these are Content Types. 
+
 ### Label
+
+A label is simply text. You may include a token which represents a value. 
+
+NAME represents the name of the label.
+
 _TODO: Improve section_
 ~~~dosini
 label-NAME = foobar
