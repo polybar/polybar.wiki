@@ -27,6 +27,8 @@ type = internal/bspwm
 
 ; Only show workspaces defined on the same output as the bar
 ; NOTE: The bspwm and XRandR monitor names must match, which they do by default.
+; But if you rename your bspwm monitors with bspc -n this option will no longer
+; behave correctly.
 ; Default: true
 pin-workspaces = true
 
