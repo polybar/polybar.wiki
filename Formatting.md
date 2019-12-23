@@ -47,7 +47,7 @@ _TODO: Improve section_
 
 ## Tokens
 
-Tokens represent a value from a module, e.g. %local_ip% will show your local IP in the label.
+Tokens can be used in many labels to display dynamic values set by the module. For example in the [`internal/date`](https://github.com/polybar/polybar/wiki/Module:-date) module, `%time%` will be replaced with the formatted time string.
 
 ~~~dosini
 label = %token%
