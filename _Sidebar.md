@@ -6,6 +6,7 @@
     * [Debugging your Config](./Debugging-your-Config)
 - [Inter process messaging](./Inter-process-messaging)
 - [Known Issues](./Known-Issues)
+- [Packaging Polybar](https://polybar.readthedocs.io/en/latest/dev/packaging.html)
 - For Developers:
     * [Release Guidelines](./Release-Guidelines)
     * [Style Guide](./Style-Guide)
