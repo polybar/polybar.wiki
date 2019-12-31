@@ -4,7 +4,7 @@ If there are more than one layout configured for the keyboard there will be a cl
 
 ### Basic settings
 ~~~ ini
-[module/keyboard]
+[module/xkeyboard]
 type = internal/xkeyboard
 
 ; List of indicators to ignore
