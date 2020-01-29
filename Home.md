@@ -54,7 +54,7 @@ polybar bar2 >>/tmp/polybar2.log 2>&1 &
 echo "Bars launched..."
 ~~~
 
-Make sure you use the name(s) of the bar(s) in your config.
+Make sure you use the name(s) of the bar(s) from your config.
 
 Make it executable:
 ~~~ sh
