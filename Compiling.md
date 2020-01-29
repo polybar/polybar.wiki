@@ -74,7 +74,7 @@ These are the hard dependencies, you cannot build or run polybar without them:
 | Dependency | apt-get | Fedora | openSUSE |
 | ---------- | ------- | ------ | -------- |
 | cairo | `libcairo2-dev` | `cairo-devel` | `cairo-devel` |
-| libxcb | `libxcb1-dev` <br />`libxcb-util0-dev` <br />`libxcb-randr0-dev` <br />`libxcb-composite0-dev` | `xcb-util-devel` <br />`libxcb-devel` | `libxcb-devel` |
+| libxcb | `libxcb1-dev` <br />`libxcb-util0-dev` <br />`libxcb-randr0-dev` <br />`libxcb-composite0-dev` | `xcb-util-devel` <br />`libxcb-devel` | `xcb-util-devel` <br />`libxcb-devel` |
 | xcb-proto | `python-xcbgen`  <br />`xcb-proto` | `xcb-proto` | `xcb-proto-devel` |
 | xcb-util-image | `libxcb-image0-dev` | `xcb-util-image-devel` | `xcb-util-image-devel` |
 | xcb-util-wm | `libxcb-ewmh-dev` <br />`libxcb-icccm4-dev` | `xcb-util-wm-devel` | `xcb-util-wm-devel` |
