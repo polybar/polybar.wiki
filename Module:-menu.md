@@ -17,7 +17,7 @@ expand-right = true
 ; Available exec commands:
 ;   menu-open-LEVEL
 ;   menu-close
-; Other commands will be executed using "/usr/bin/env sh -c $COMMAND"
+; Other commands will be executed using "/bin/sh -c $COMMAND"
 
 menu-0-0 = Browsers
 menu-0-0-exec = menu-open-1

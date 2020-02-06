@@ -14,7 +14,7 @@ type = custom/script
 
 ; Available tokens:
 ;   %counter%
-; Command to be executed (using "/usr/bin/env sh -c [command]")
+; Command to be executed (using "/bin/sh -c [command]")
 exec = checkforupdates
 
 ; Conditional command that, if defined, needs to exit successfully
@@ -50,7 +50,7 @@ label = %output:0:15:...%
 ;   %counter%
 ;   %pid%
 ;
-; "click-(left|middle|right)" will be executed using "/usr/bin/env sh -c [command]"
+; "click-(left|middle|right)" will be executed using "/bin/sh -c [command]"
 click-left = echo left %counter%
 click-middle = echo middle %counter%
 click-right = echo right %counter%
@@ -62,7 +62,7 @@ double-click-right = echo double right %counter%
 ;   %counter%
 ;   %pid%
 ;
-; "scroll-(up|down)" will be executed using "/usr/bin/env sh -c [command]"
+; "scroll-(up|down)" will be executed using "/bin/sh -c [command]"
 scroll-up = echo scroll up %counter%
 scroll-down = echo scroll down %counter%
 ~~~

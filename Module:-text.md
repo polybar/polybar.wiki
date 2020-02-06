@@ -14,12 +14,12 @@ content-background = #000
 content-foreground = #fff
 content-padding = 4
 
-; "click-(left|middle|right)" will be executed using "/usr/bin/env sh -c $COMMAND"
+; "click-(left|middle|right)" will be executed using "/bin/sh -c $COMMAND"
 click-left = echo left
 click-middle = echo middle
 click-right = echo right
 
-; "scroll-(up|down)" will be executed using "/usr/bin/env sh -c $COMMAND"
+; "scroll-(up|down)" will be executed using "/bin/sh -c $COMMAND"
 scroll-up = echo scroll up
 scroll-down = echo scroll down
 ~~~
