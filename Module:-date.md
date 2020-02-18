@@ -13,7 +13,7 @@ type = internal/date
 ; Default: 1.0
 interval = 1.0
 
-; See "http://en.cppreference.com/w/cpp/io/manip/put_time" for details on how to format the date string
+; See "https://en.cppreference.com/w/cpp/io/manip/put_time" for details on how to format the date string
 ; NOTE: if you want to use syntax tags here you need to use %%{...}
 date = %Y-%m-%d%
 

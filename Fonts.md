@@ -1,6 +1,6 @@
 Make sure you read the [Configuration wiki page](/polybar/polybar/wiki/Configuration) on how to define the list of fonts to use.
 
-The sample config shipped with polybar uses the the following fonts by default: xorg's misc-fixed, [Unifont](http://unifoundry.com/unifont/index.html), and [siji](https://github.com/stark/siji).
+The sample config shipped with polybar uses the the following fonts by default: xorg's misc-fixed, [Unifont](https://unifoundry.com/unifont/index.html), and [siji](https://github.com/stark/siji).
 Siji on debian-based system won't work right away after you install it with their script, you need to make sure to run `sudo dpkg-reconfigure fontconfig-config` and enable bitmap fonts.
 On Ubuntu even that command doesn't work and you have to manually `sudo rm /etc/fonts/conf.d/70-no-bitmaps.conf && fc-cache`.
 
@@ -92,7 +92,7 @@ font-0 = "myfont:antialias=false"
 
 ### Icon Fonts
 Icons can be provided in the form of text characters. Popular icon fonts include:
-- [FontAwesome](http://fontawesome.io/) - SIL OFL 1.1
+- [FontAwesome](https://fontawesome.io/) - SIL OFL 1.1
 - [Material icons](https://material.io/icons/) - Apache 2.0
 - [IcoMoon](https://icomoon.io/app/#/select/library) - Custom/Mixed Licenses
 - [Nerd Patched Fonts](https://github.com/ryanoasis/nerd-fonts) - Mixed Licenses
