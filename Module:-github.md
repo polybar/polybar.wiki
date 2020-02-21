@@ -36,4 +36,15 @@ format = <label>
 ;   %notifications% (default)
 ; Default: Notifications: %notifications%
 label = %notifications%
+
+; Used when GitHub can't be reached (unreleased)
+; Available tags:
+;   <label-offline> (default)
+format-offline = <label-offline>
+
+; (unreleased)
+; Available tokens:
+;   None
+; Default: Offline
+label-offline = Offline
 ~~~
