@@ -60,6 +60,7 @@ fuzzy-match = true
 ~~~ ini
 ; ws-icon-[0-9]+ = label;icon
 ; Note that the label needs to correspond with the bspwm workspace name
+; Neither <desktop-name> nor <icon> can contain a semicolon (;)
 ws-icon-0 = code;♚
 ws-icon-1 = office;♛
 ws-icon-2 = graphics;♜
