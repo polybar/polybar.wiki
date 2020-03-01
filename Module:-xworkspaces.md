@@ -39,6 +39,7 @@ enable-scroll = false
 ; NOTE: The desktop name needs to match the name configured by the WM
 ; You can get a list of the defined desktops using:
 ; $ xprop -root _NET_DESKTOP_NAMES
+; Note: Neither <desktop-name> nor <icon> can contain a semicolon (;)
 icon-0 = code;♚
 icon-1 = office;♛
 icon-2 = graphics;♜
