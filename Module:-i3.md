@@ -67,9 +67,9 @@ fuzzy-match = true
 
 ### Additional formatting
 ~~~ ini
-; ws-icon-[0-9]+ = label;icon
-; NOTE: The label needs to match the name of the i3 workspace
-; Neither <desktop-name> nor <icon> can contain a semicolon (;)
+; ws-icon-[0-9]+ = <label>;<icon>
+; NOTE: The <label> needs to match the name of the i3 workspace
+; Neither <label> nor <icon> can contain a semicolon (;)
 ws-icon-0 = 1;♚
 ws-icon-1 = 2;♛
 ws-icon-2 = 3;♜
