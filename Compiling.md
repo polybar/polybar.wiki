@@ -75,9 +75,11 @@ These are the hard dependencies, you cannot build or run polybar without them:
 | ---------- | ------- | ------ | -------- |
 | cairo | `libcairo2-dev` | `cairo-devel` | `cairo-devel` |
 | libxcb | `libxcb1-dev` <br />`libxcb-util0-dev` <br />`libxcb-randr0-dev` <br />`libxcb-composite0-dev` | `xcb-util-devel` <br />`libxcb-devel` | `xcb-util-devel` <br />`libxcb-devel` |
-| xcb-proto | `python3-xcbgen`  <br />`xcb-proto` | `xcb-proto` | `xcb-proto-devel` |
+| xcb-proto | `python-xcbgen`<sup>1</sup>  <br />`xcb-proto` | `xcb-proto` | `xcb-proto-devel` |
 | xcb-util-image | `libxcb-image0-dev` | `xcb-util-image-devel` | `xcb-util-image-devel` |
 | xcb-util-wm | `libxcb-ewmh-dev` <br />`libxcb-icccm4-dev` | `xcb-util-wm-devel` | `xcb-util-wm-devel` |
+
+<sup>1</sup> On newer Ubuntu and Debian versions there is a package called `python3-xcbgen` which should always be preferred.
 
 All above dependencies paste-friendly for apt:
 ```bash
