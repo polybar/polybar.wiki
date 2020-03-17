@@ -213,7 +213,7 @@ line-color = #f00
 ; border-size can be defined as pixel value (e.g. 35) or percentage (e.g. 50%),
 ; the percentage can optionally be extended with a pixel offset like so:
 ; 50%:-10, this will result in 50% minus 10 pixels. The percentage is relative
-; to the bar width or height depending on the border. 
+; to the monitor width or height depending on the border direction. 
 border-size =
 border-color =
 
