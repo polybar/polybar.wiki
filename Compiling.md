@@ -13,7 +13,7 @@ packaged for your distro.
 * [Building](#building)
   * [Compiling](#compiling)
   * [Building with clang](#building-with-clang)
-  * [FreeBSD](#freebsd)
+  * [BSD](#bsd)
 * [Uninstalling](#uninstalling)
 
 ## Dependencies
@@ -173,8 +173,16 @@ To do that, in the `cmake ..` step above, run the following command instead:
 cmake -DCMAKE_CXX_COMPILER="clang++" ..
 ```
 
-### FreeBSD
-The building process on FreeBSD functions exactly the same as on linux, however, when using clang, you may have to pass `-DCMAKE_EXE_LINKER_FLAGS="-L/usr/local/lib"` to `cmake`. There is also a [port](https://svnweb.freebsd.org/ports/head/x11/polybar/) available.
+### BSD
+
+Polybar was built with linux in mind and does not officially support the BSDs.
+That being said, there are a few lines of code to make polybar at least build on FreeBSD. 
+So it should be possible to build polybar on FreeBSD using the same process as
+on linux (though you may need to pass the
+`-DCMAKE_EXE_LINKER_FLAGS="-L/usr/local/lib"` flag to `cmake`).
+
+There are ports available for [OpenBSD](https://openports.se/x11/polybar) and 
+[FreeBSD](https://www.freshports.org/x11/polybar), we suggest you use these for installing polybar.
 
 ## Uninstalling
 If you have installed polybar using a package manager, the package manager will provide the uninstall feature.
