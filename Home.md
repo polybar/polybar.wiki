@@ -1,20 +1,28 @@
 ## Where to start
 
-To get started, copy the sample configuration:
+To get started, you need to create a configuration file in 
+`~/.config/polybar/config`.
 
-~~~ sh
-$ install -Dm644 /usr/local/share/doc/polybar/config $HOME/.config/polybar/config
-$ polybar example
-~~~
-
-This sample configuration may not be fully functional on your machine without modifications. It is meant to be a starting point and to showcase the different configuration options.
-
-**Note:** The sample configuration may be also located at `/usr/share/doc/polybar/config` depending on how you installed polybar.
-
-[![](https://u.teknik.io/x32YI.png)](https://u.teknik.io/x32YI.png)
+The config file requires a [bar section](Configuration#bar-settings) for each
+bar you want to define.
+Each module also has its own section and can be added to `modules-left`,
+`modules-center` or `modules-right` in the bar section to have it display on
+that bar.
 
 See the [Configuration wiki page](https://github.com/polybar/polybar/wiki/Configuration) for more details on how to configure the bar.
 
+Polybar also installs a sample configuration file either at 
+`/usr/share/doc/polybar/config` or `/usr/local/share/doc/polybar/config`.
+It showcases many of polybar's built-in modules and configuration options.
+
+The sample configuration will likely not be completely functional out of the
+box. 
+It requires very specific [fonts](Fonts) and it may not have the right names for
+your network interfaces or battery.
+It is meant to be a starting point and to showcase the different configuration
+options, not as a ready to use config.
+
+[![](https://u.teknik.io/x32YI.png)](https://u.teknik.io/x32YI.png)
 
 ## Running the app
 ~~~
