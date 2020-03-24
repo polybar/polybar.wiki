@@ -1,7 +1,3 @@
-**If this module doesn't work for you, try to use [the new xbacklight module](https://github.com/polybar/polybar/wiki/Module:-xbacklight)**
-
----
-
 This module shows information about the current monitor backlight setting.
 
 ### Basic settings

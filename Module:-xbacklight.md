@@ -1,3 +1,7 @@
+**If this module doesn't work for you, try to use [the backlight module](https://github.com/polybar/polybar/wiki/Module:-backlight)**
+
+---
+
 This module shows information about the defined output's backlight level.
 
 ### Basic settings
