@@ -15,6 +15,11 @@ token = ${file:/path/to/file/containing/github/access.token}
 ; Accessing an access token stored in an environment variable
 token = ${env:GITHUB_ACCESS_TOKEN}
 
+; The github user for the token (unreleased)
+; If not specified, this module uses the deprecated method of accessing your
+; notifications, which may stop working at some point.
+user = github_user
+
 ; Whether empty notifications should be displayed or not
 empty-notifications = false
 
