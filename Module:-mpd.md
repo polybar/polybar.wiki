@@ -59,6 +59,10 @@ format-online = <icon-prev> <icon-seekb> <icon-stop> <toggle> <icon-seekf> <icon
 ; Default: %artist% - %title%
 label-song = 𝄞 %artist% - %title%
 
+; This will trim your song label to the specified
+; characters 
+label-song-maxlen = 40
+
 ; Available tokens:
 ;   %elapsed%
 ;   %total%
