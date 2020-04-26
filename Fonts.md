@@ -110,7 +110,7 @@ font-0 = "myfont:antialias=false"
 
 ### Icon Fonts
 Icons can be provided in the form of text characters. Popular icon fonts include:
-- [FontAwesome](https://fontawesome.io/) - SIL OFL 1.1
+- [FontAwesome](https://fontawesome.com/) - SIL OFL 1.1
 - [Material icons](https://material.io/icons/) - Apache 2.0
 - [IcoMoon](https://icomoon.io/app/#/select/library) - Custom/Mixed Licenses
 - [Nerd Patched Fonts](https://github.com/ryanoasis/nerd-fonts) - Mixed Licenses
