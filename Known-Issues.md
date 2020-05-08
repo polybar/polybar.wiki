@@ -73,7 +73,10 @@ This issue was discovered in [`#905`](https://github.com/polybar/polybar/issues/
 ## Click Commands are not Executed
 **Problem:** Some `click-*` commands are not executed when the bar is clicked. This is a bug that is triggered by the `click-*` command producing output on `stdout` or `stderr`.
 
-**Workaround:** The `click-*` command must not produce any output, so redirect any output to `/dev/null`. This can be done by appending `>/dev/null 2>&1` to the `click-*` command (If you background the program with `&`, make sure that `&` is still at the very end).
+This issue is resolved but the fix is currently unreleased, it will appear in polybar 3.5.0.
+
+**Workaround:** 
+The `click-*` command must not produce any output, so redirect any output to `/dev/null`. This can be done by appending `>/dev/null 2>&1` to the `click-*` command (If you background the program with `&`, make sure that `&` is still at the very end).
 
 This issue was discovered in [`#916`](https://github.com/polybar/polybar/issues/916).
 
