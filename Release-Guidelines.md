@@ -56,7 +56,7 @@ After any release is published, the following things should be done:
 
 * Make sure all the new functionality is documented on the wiki
 * Mark deprecated features appropriately
-* Remove all `unreleased` notes from the wiki
+* Remove all `unreleased` notes from the wiki (not for patch releases)
 * Inform packagers of new release in
   [`#1971`](https://github.com/polybar/polybar/issues/1971). Mention any
   dependency changes and any changes to the build workflow. Also mention when new files are created by the installation.
