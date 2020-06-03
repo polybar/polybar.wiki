@@ -39,7 +39,7 @@ $ echo message >/tmp/polybar_mqueue.$(pidof polybar)
 
 To write a message to all running instances.
 ~~~ sh
-$ echo message >/tmp/polybar_mqueue.*
+$ echo message | tee /tmp/polybar_mqueue.* >/dev/null
 ~~~
 
 For setups with multiple bars I'd recommend creating symlinks to each channel after launching the process to make it easier to send messages to a specific instance.
