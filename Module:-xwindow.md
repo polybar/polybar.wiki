@@ -1,4 +1,4 @@
-This module show the title of the currently focused window.
+This module shows the title of the currently focused window.
 
 **NOTE**: Requires a WM that supports the EWMH atom `_NET_ACTIVE_WINDOW`.
 
