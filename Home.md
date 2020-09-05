@@ -1,4 +1,4 @@
-## Where to start
+## Where too start
 
 To get started, you need to create a configuration file in 
 `~/.config/polybar/config`.
