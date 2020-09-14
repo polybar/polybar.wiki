@@ -67,6 +67,7 @@ label-active = %icon% %name%
 label-active-foreground = #ffffff
 label-active-background = #3f3f3f
 label-active-underline = #fba922
+label-active-padding = 4
 
 ; (unreleased)
 ; Available tokens:
@@ -86,6 +87,7 @@ label-urgent = %icon%
 label-urgent-foreground = #000000
 label-urgent-background = #bd2c40
 label-urgent-underline = #9b0a20
+label-urgent-padding = 4
 
 ; Available tokens:
 ;   %name%
@@ -94,4 +96,5 @@ label-urgent-underline = #9b0a20
 ; Default: %icon%  %name%
 label-empty = %icon%
 label-empty-foreground = #55
+label-empty-padding = 2
 ~~~
