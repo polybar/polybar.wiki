@@ -1,0 +1,1 @@
+bro i discovered you can edit some parts of the wiki. so far i have been able to edit this header and create new pages. check your settings! this might be risky!
