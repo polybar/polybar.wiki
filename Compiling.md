@@ -79,7 +79,7 @@ These are the hard dependencies, you cannot build or run polybar without them:
 | xcb-util-image | `libxcb-image0-dev` | `xcb-util-image-devel` | `xcb-util-image-devel` |
 | xcb-util-wm | `libxcb-ewmh-dev` <br />`libxcb-icccm4-dev` | `xcb-util-wm-devel` | `xcb-util-wm-devel` |
 
-<sup>1</sup> On newer Ubuntu and Debian versions there is a package called `python3-xcbgen` which should always be preferred.
+<sup>1</sup> Starting with Ubuntu 20.04 (focal) and Debian 11 (bullseye), you need to install the `python3-xcbgen` package because the `python-xcbgen` package no longer exists.
 
 All above dependencies paste-friendly for apt:
 ```bash
