@@ -10,6 +10,7 @@ This page lists some of the issues one can encounter when using polybar. Either 
 - [Error While Loading Shared Libraries: libjsoncpp](#error-while-loading-shared-libraries-libjsoncpp)
 - [Setting Module Backgrounds when using Gradients](#setting-module-backgrounds-when-using-gradients)
 - [`override-redirect` in i3](#override-redirect-in-i3)
+- [Mouse Interactions not Working in AwesomeWM](#mouse-interactions-not-working-in-awesomewm)
 
 
 ## `Failed to get root pixmap, default to black (is there a wallpaper?)`
@@ -113,3 +114,11 @@ This behaviour was introduced in [`#831`](https://github.com/polybar/polybar/pul
 
 If you are using i3-gaps (>= 4.17), you can set `gaps top X` or `gaps bottom X` in your i3 config to reserve space for the bar where `X` is the number of pixels you want to reserve. **Note:** On multi-monitor setups this will be applied to all monitors.
 
+## Mouse Interactions not Working in AwesomeWM
+
+**Problem:** For some reason AwesomeWM seems to prevent polybar from receiving
+mouse events on the bar once polybar is the focused window. 
+
+**Solution:** The only fix for this seems to be to set `override-redirect =
+true` in your bar section. This tells AwesomeWM to not manage the polybar
+window.
