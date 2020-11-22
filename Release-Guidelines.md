@@ -1,6 +1,6 @@
 
 
-**The information on this page is outdated❗️**
+**The information on this page is outdated starting with polybar version 3.5.0❗️**
 
 Please find the newest version of this document [here](https://polybar.readthedocs.io/en/latest/dev/release-workflow.html).
 
