@@ -8,7 +8,7 @@
 - [Known Issues](./Known-Issues)
 - [Packaging Polybar](https://polybar.readthedocs.io/en/latest/dev/packaging.html)
 - For Developers:
-    * [Release Guidelines](./Release-Guidelines)
+    * [Release Guidelines](https://polybar.readthedocs.io/en/latest/dev/release-workflow.html)
     * [Style Guide](./Style-Guide)
     * [Testing](./Testing)
 - Modules:
