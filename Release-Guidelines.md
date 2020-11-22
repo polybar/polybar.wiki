@@ -1,3 +1,11 @@
+
+
+**The information on this page is outdated❗️**
+
+Please find the newest version of this document [here](https://polybar.readthedocs.io/en/latest/dev/release-workflow.html).
+
+---
+
 We try to follow [Semantic Versioning](https://semver.org/) in this project. This basically means breaking changes require a new major release, new features require a minor release and bug fixes require a patch release. For unintended breaking changes, we don't always bump the major version number, it depends on the severity.
 
 *From version 3.2.0 onwards we try to follow the following guidelines on how to do releases and where to put them.*
