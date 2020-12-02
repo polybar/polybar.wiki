@@ -12,8 +12,8 @@ The bspwm module supports the `next` and `prev` [actions](https://polybar.readth
 ~~~ dosini
 [bar/mybar]
 ; replace bspwm with the name of your bspwm module
-scroll-up = #bspwm.next
-scroll-down = #bspwm.prev
+scroll-up = #bspwm.prev
+scroll-down = #bspwm.next
 ; Alternatively, you can send commands directly to bspwm
 ;scroll-up = bspc desktop -f prev.local
 ;scroll-down = bspc desktop -f next.local

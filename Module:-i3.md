@@ -13,7 +13,7 @@ The i3 module supports the `next` and `prev` [actions](https://polybar.readthedo
 ~~~ dosini
 [bar/mybar]
 ; replace i3 with the name of your i3 module
-scroll-up = "#i3.next"
+scroll-up = "#i3.prev"
 scroll-down = "#i3.next"
 ; Alternatively, you can send commands directly to i3
 ;scroll-up = i3-msg workspace next_on_output
