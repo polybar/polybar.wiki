@@ -7,12 +7,14 @@ See the [Configuration wiki page](https://github.com/polybar/polybar/wiki/Config
 
 You are able to define fallback click handlers for the whole bar window. Using those you could cycle your desktops by scrolling anywhere on the bar (except existing areas setup for the same button). You should probably disable scrolling for the module (`enable-scroll = false`) if you are using this method.
 
-The messages `bspwm-desk{prev,next}` are handled internally by the running bspwm module and they will send the appropriate commands using the bspwm ipc. You can replace it by any other command if you want a different behavior
+The bspwm module supports the `next` and `prev` [actions](https://polybar.readthedocs.io/en/stable/user/actions.html) and will send the correct commands to bspwm to change the current workspace. 
 
 ~~~ dosini
 [bar/mybar]
-scroll-up = bspwm-desknext
-scroll-down = bspwm-deskprev
+; replace bspwm with the name of your bspwm module
+scroll-up = #bspwm.next
+scroll-down = #bspwm.prev
+; Alternatively, you can send commands directly to bspwm
 ;scroll-up = bspc desktop -f prev.local
 ;scroll-down = bspc desktop -f next.local
 ~~~

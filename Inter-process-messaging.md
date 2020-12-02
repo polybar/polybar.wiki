@@ -12,10 +12,13 @@ See the [module wiki page](https://github.com/polybar/polybar/wiki/Module:-ipc) 
 ### Action message to simulate mouse action
 Format: `action:<message>`
 
+The full action name specification can be found
+[here](https://polybar.readthedocs.io/en/stable/user/actions.html).
+
 This could be used to control a menu module, for example:
 ~~~ sh
-$ echo action:menu-open-1 >/tmp/polybar_mqueue.<pid>
-$ echo action:menu-close >/tmp/polybar_mqueue.<pid>
+$ echo "action:#modulename.open.0" >/tmp/polybar_mqueue.<pid>
+$ echo "action:#modulename.close" >/tmp/polybar_mqueue.<pid>
 ~~~
 
 ### Command messages to control polybar

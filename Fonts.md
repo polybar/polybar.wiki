@@ -81,7 +81,7 @@ You need to make sure that you copy the **exact** name (everything after the fil
 
 You will likely need all of them.
 
-To make sure that the correct font gets loaded, run polybar with the `-l info` argument (add `-l info` before that bar name when you run the `polybar` command): In the output on all the lines that start with `Loaded font` check that the font name in brackets matches the font name before the brackets, if they don't match you either don't have the given font installed or there is something wrong with the name you used.
+To make sure that the correct font gets loaded, check the polybar output in the terminal: For all the lines that start with `notice: Loaded font` check that the font name in brackets matches the font name before the brackets, if they don't match you either don't have the given font installed or there is something wrong with the name you used.
 
 You can also test your pattern using `fc-match`, for example:
 

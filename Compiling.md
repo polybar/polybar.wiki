@@ -139,7 +139,7 @@ Download the release archive `polybar-<version>.tar` over at our
 To get the sources directly from the repository, run the following commands:
 
 **Warning:** Compiling polybar this way will give you the latest unreleased 
-changes, there may be bugs.
+changes, there may be bugs and it may break your config.
 ```sh
 # Make sure to type the `git' command as is to clone all git submodules too
 git clone --recursive https://github.com/polybar/polybar

@@ -5,8 +5,6 @@ This page lists some of the issues one can encounter when using polybar. Either 
   * [`Failed to get root pixmap, default to black (is there a wallpaper?)`](#failed-to-get-root-pixmap-default-to-black-is-there-a-wallpaper)
   * [`Cannot find root pixmap, try a different tool to set the desktop background`](#cannot-find-root-pixmap-try-a-different-tool-to-set-the-desktop-background)
   * [Huge Emojis](#huge-emojis)
-  * [Click Commands are not Executed](#click-commands-are-not-executed)
-  * [With multiple modules of the same type, actions on those modules control the leftmost module](#with-multiple-modules-of-the-same-type-actions-on-those-modules-control-the-leftmost-module)
   * [Error While Loading Shared Libraries: libjsoncpp](#error-while-loading-shared-libraries-libjsoncpp)
   * [Setting Module Backgrounds when using Gradients](#setting-module-backgrounds-when-using-gradients)
   * [`override-redirect` in i3](#override-redirect-in-i3)
@@ -37,27 +35,6 @@ with a tool like `feh` or `nitrogen`
 **Fix:** Add the `scale` property to the font definition in your config. For example `font-7 = NotoEmoji:scale=10`. The larger the number the smaller the Emojis.
 
 This issue was discovered in [`#905`](https://github.com/polybar/polybar/issues/905).
-
-## Click Commands are not Executed
-**Problem:** Some `click-*` commands are not executed when the bar is clicked. This is a bug that is triggered by the `click-*` command producing output on `stdout` or `stderr`.
-
-This issue is resolved but the fix is currently unreleased, it will appear in polybar 3.5.0.
-
-**Workaround:** 
-The `click-*` command must not produce any output, so redirect any output to `/dev/null`. This can be done by appending `>/dev/null 2>&1` to the `click-*` command (If you background the program with `&`, make sure that `&` is still at the very end).
-
-This issue was discovered in [`#916`](https://github.com/polybar/polybar/issues/916).
-
-## With multiple modules of the same type, actions on those modules control the leftmost module
-**Problem:** This affects all modules that provide their internal mouse actions that change the module behaviour:
-* `internal/alsa`
-* `internal/date`
-* `custom/menu` (Per it's [Wiki Page](https://github.com/polybar/polybar/wiki/Module:-menu) you can already only define one menu per bar)
-* `internal/mpd`
-* `internal/pulseaudio`
-* `internal/xbacklight`
-
-**Fix/Workaround:** There is currently no fix for this (besides not having the same module type twice on your bar). Just be aware of this issue when using multiple modules of the same type.
 
 ## Error While Loading Shared Libraries: libjsoncpp
 **Problem:** When you update the `jsoncpp` package, you might get the following error, when trying to run polybar:

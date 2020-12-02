@@ -93,10 +93,10 @@ label-NAME-padding = N
 ; Default: 0
 label-NAME-maxlen = 30
 
-; Pad with spaces if the text doesn't have at least minlen characters (unreleased)
+; Pad with spaces if the text doesn't have at least minlen characters
 ; Default: 0
 label-NAME-minlen = 10
-; Alignment when the text is shorter than minlen (unreleased)
+; Alignment when the text is shorter than minlen
 ; Possible Values: left, center, right
 ; Default: left
 label-NAME-alignment = center

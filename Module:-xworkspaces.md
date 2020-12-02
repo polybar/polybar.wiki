@@ -69,7 +69,6 @@ label-active-background = #3f3f3f
 label-active-underline = #fba922
 label-active-padding = 4
 
-; (unreleased)
 ; Available tokens:
 ;   %name%
 ;   %icon%

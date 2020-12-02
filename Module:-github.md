@@ -15,7 +15,7 @@ token = ${file:/path/to/file/containing/github/access.token}
 ; Accessing an access token stored in an environment variable
 token = ${env:GITHUB_ACCESS_TOKEN}
 
-; The github user for the token (unreleased)
+; The github user for the token
 ; If not specified, this module uses the deprecated method of accessing your
 ; notifications, which may stop working at some point.
 user = github_user
@@ -26,7 +26,7 @@ empty-notifications = false
 ; Number of seconds in between requests
 interval = 10
 
-; Github API URL (unreleased)
+; Github API URL
 ; Default: https://api.github.com/
 api-url = https://hub.example.org/api/v3/
 ~~~
@@ -42,12 +42,11 @@ format = <label>
 ; Default: Notifications: %notifications%
 label = %notifications%
 
-; Used when GitHub can't be reached (unreleased)
+; Used when GitHub can't be reached
 ; Available tags:
 ;   <label-offline> (default)
 format-offline = <label-offline>
 
-; (unreleased)
 ; Available tokens:
 ;   None
 ; Default: Offline

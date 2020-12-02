@@ -1,7 +1,9 @@
 The parameters below are using the default values unless stated otherwise. If the key is undefined (commented out) or its value is empty, it means there is no default value for the given parameter.
 
 ## Syntax and Domain Specific Language
-The configuration uses the [INI file format](https://en.wikipedia.org/wiki/INI_file).
+The configuration uses the [INI file
+format](https://en.wikipedia.org/wiki/INI_file), the full specification can be
+found [here](https://polybar.readthedocs.io/en/stable/man/polybar.5.html).
 
 ~~~ dosini
 [section/name]
@@ -92,8 +94,6 @@ included in alphabetical order.
 ``` dosini
 include-directory = /absolute/path/to/directory
 ```
-
-**Note:** `include-directory` is unreleased and will be available in polybar 3.5.0
 
 **Note:** The files included that way can also contain further `include-file`
 and `include-directory` keys. Make sure that you do not create a cycle where a
@@ -255,6 +255,7 @@ modules-center =
 modules-right =
 
 ; The separator will be inserted between the output of each module
+; This has the same properties as a label
 separator =
 
 ; This value is used to add extra spacing between elements
@@ -383,6 +384,7 @@ margin-top = 0
 throttle-output = 5
 throttle-output-for = 10
 
+; @deprecated The setting is ignored since 3.5.0
 ; Time in milliseconds that the input handler will wait between processing events
 throttle-input-for = 30
 

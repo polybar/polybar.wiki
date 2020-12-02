@@ -34,12 +34,12 @@ format-volume = <ramp-volume> <label-volume>
 
 ; Available tokens:
 ;   %percentage% (default)
-;   %decibels% (unreleased)
+;   %decibels%
 ;label-volume = %percentage%%
 
 ; Available tokens:
 ;   %percentage% (default)
-;   %decibels% (unreleased)
+;   %decibels%
 label-muted = 🔇 muted
 label-muted-foreground = #666
 
@@ -48,8 +48,8 @@ ramp-volume-0 = 🔈
 ramp-volume-1 = 🔉
 ramp-volume-2 = 🔊
 
-; Right and Middle click (unreleased)
-click-right = pavucontrol &
+; Right and Middle click
+click-right = pavucontrol
 ; click-middle = 
 
 ~~~

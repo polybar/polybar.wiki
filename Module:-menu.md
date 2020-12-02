@@ -1,8 +1,21 @@
 This module lets you create text menus. It is possible to control the menu using [Inter-process messaging](https://github.com/polybar/polybar/wiki/Inter-process-messaging).
 
-**NOTE:** Currently there can only be one menu defined for each bar.
+**Note:** With version 3.5.0, the way to open and close the menu levels has
+changed.
+In particular, if you use `menu-open-*` or `menu-close` in your menu module, you
+should update the module to use the new action names.
+A guide for this can be found
+[here](https://polybar.readthedocs.io/en/stable/user/actions.html#deprecated-action-names).
 
 ### Basic settings
+
+The menu module uses
+[actions](https://polybar.readthedocs.io/en/stable/user/actions.html) for
+opening and closing menu levels. 
+For example to open level N, the action is `open.N`, to close the menu, the
+action is called `close`. Please read the link above to learn how to construct
+the full action string.
+
 ~~~ ini
 [module/menu-apps]
 type = custom/menu
@@ -14,25 +27,22 @@ expand-right = true
 ; "menu-LEVEL-N" has the same properties as "label-NAME" with
 ; the additional "exec" property
 ;
-; Available exec commands:
-;   menu-open-LEVEL
-;   menu-close
-; Other commands will be executed using "/bin/sh -c $COMMAND"
+; Commands will be executed using "/bin/sh -c $COMMAND"
 
 menu-0-0 = Browsers
-menu-0-0-exec = menu-open-1
+menu-0-0-exec = #menu-apps.open.1
 menu-0-1 = Multimedia
-menu-0-1-exec = menu-open-2
+menu-0-1-exec = #menu-apps.open.2
 
 menu-1-0 = Firefox
-menu-1-0-exec = firefox &
+menu-1-0-exec = firefox
 menu-1-1 = Chromium
-menu-1-1-exec = chromium &
+menu-1-1-exec = chromium
 
 menu-2-0 = Gimp
-menu-2-0-exec = gimp &
+menu-2-0-exec = gimp
 menu-2-1 = Scrot
-menu-2-1-exec = scrot &
+menu-2-1-exec = scrot
 ~~~
 
 ### Additional formatting

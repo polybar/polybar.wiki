@@ -6,14 +6,16 @@ This module uses the i3 ipc to display information about workspaces and active m
 
 You are able to define fallback click handlers for the whole bar window. Using those you could cycle your workspaces by scrolling anywhere on the bar (except existing areas setup for the same button). You should probably disable scrolling for the module (`enable-scroll = false`) if you are using this method.
 
-The messages `i3wm-ws{prev,next}` are handled internally by the running i3 module and they will send the appropriate commands using the i3 ipc. You can replace it by any other command if you want a different behavior.
+The i3 module supports the `next` and `prev` [actions](https://polybar.readthedocs.io/en/stable/user/actions.html) and will send the correct commands to i3 to change the current workspace. 
 
 **Note:** You will need to have an i3 module in your bar for this to work.
 
 ~~~ dosini
 [bar/mybar]
-scroll-up = i3wm-wsnext
-scroll-down = i3wm-wsprev
+; replace i3 with the name of your i3 module
+scroll-up = "#i3.next"
+scroll-down = "#i3.next"
+; Alternatively, you can send commands directly to i3
 ;scroll-up = i3-msg workspace next_on_output
 ;scroll-down = i3-msg workspace prev_on_output
 ~~~
