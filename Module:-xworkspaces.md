@@ -62,7 +62,7 @@ label-monitor = %name%
 ;   %name%
 ;   %icon%
 ;   %index%
-; Default: %icon%  %name%
+; Default: %icon% %name%
 label-active = %icon% %name%
 label-active-foreground = #ffffff
 label-active-background = #3f3f3f
@@ -73,7 +73,7 @@ label-active-padding = 4
 ;   %name%
 ;   %icon%
 ;   %index%
-; Default: %icon%  %name%
+; Default: %icon% %name%
 label-occupied = %icon%
 label-occupied-underline = #555555
 
@@ -81,7 +81,7 @@ label-occupied-underline = #555555
 ;   %name%
 ;   %icon%
 ;   %index%
-; Default: %icon%  %name%
+; Default: %icon% %name%
 label-urgent = %icon%
 label-urgent-foreground = #000000
 label-urgent-background = #bd2c40
@@ -92,7 +92,7 @@ label-urgent-padding = 4
 ;   %name%
 ;   %icon%
 ;   %index%
-; Default: %icon%  %name%
+; Default: %icon% %name%
 label-empty = %icon%
 label-empty-foreground = #55
 label-empty-padding = 2
