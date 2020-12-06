@@ -129,10 +129,10 @@ from a release archive or directly from the git repository.
 
 **Release Archive**
 
-Download the release archive `polybar-<version>.tar` over at our 
+Download the release archive `polybar-<version>.tar.gz` over at our 
 [release page](https://github.com/polybar/polybar/releases) and extract it with 
-`tar xvf polybar-<version>.tar`. Now change into the extracted folder 
-(generally `cd polybar`)
+`tar xvzf polybar-<version>.tar`. Now change into the extracted folder 
+(generally `cd polybar-<version>`)
 
 **Repository**
 
@@ -141,7 +141,7 @@ To get the sources directly from the repository, run the following commands:
 **Warning:** Compiling polybar this way will give you the latest unreleased 
 changes, there may be bugs and it may break your config.
 ```sh
-# Make sure to type the `git' command as is to clone all git submodules too
+# Make sure to type the `git' command as-is to clone all git submodules too
 git clone --recursive https://github.com/polybar/polybar
 cd polybar
 ```
