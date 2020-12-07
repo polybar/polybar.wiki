@@ -27,6 +27,11 @@ poll-interval = 5
 
 ### Additional formatting
 ~~~ ini
+; see "man date" for details on how to format the time string
+; NOTE: if you want to use syntax tags here you need to use %%{...}
+; Default: %H:%M:%S
+time-format = %H:%M
+
 ; Available tags:
 ;   <label-charging> (default)
 ;   <bar-capacity>
