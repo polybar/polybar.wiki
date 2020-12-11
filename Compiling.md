@@ -75,11 +75,11 @@ These are the hard dependencies, you cannot build or run polybar without them:
 | ---------- | ------- | ------ | -------- |
 | cairo | `libcairo2-dev` | `cairo-devel` | `cairo-devel` |
 | libxcb | `libxcb1-dev` <br />`libxcb-util0-dev` <br />`libxcb-randr0-dev` <br />`libxcb-composite0-dev` | `xcb-util-devel` <br />`libxcb-devel` | `xcb-util-devel` <br />`libxcb-devel` |
-| xcb-proto | `python-xcbgen`<sup>1</sup>  <br />`xcb-proto` | `xcb-proto` | `xcb-proto-devel` |
+| xcb-proto | `python3-xcbgen`<sup>1</sup>  <br />`xcb-proto` | `xcb-proto` | `xcb-proto-devel` |
 | xcb-util-image | `libxcb-image0-dev` | `xcb-util-image-devel` | `xcb-util-image-devel` |
 | xcb-util-wm | `libxcb-ewmh-dev` <br />`libxcb-icccm4-dev` | `xcb-util-wm-devel` | `xcb-util-wm-devel` |
 
-<sup>1</sup> Starting with Ubuntu 20.04 (focal) and Debian 11 (bullseye), you need to install the `python3-xcbgen` package because the `python-xcbgen` package no longer exists.
+<sup>1</sup> Before Ubuntu 20.04 (focal) and Debian 11 (bullseye), you need to install the `python-xcbgen` package because the `python3-xcbgen` package does not exist for those versions.
 
 All above dependencies paste-friendly for apt:
 ```bash
