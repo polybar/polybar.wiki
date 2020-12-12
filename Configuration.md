@@ -77,6 +77,9 @@ bar = 0.15
 baz = false
 ~~~
 
+Multiple sections can be inherited by adding multiple space separated section
+names to the inherit key: `inherit = section1 section2`.
+
 ## File inclusion
 It is possible to include a file with pre-defined key-value pairs using:
 ``` dosini
