@@ -3,6 +3,7 @@
     * 🏗️ [Compiling](./Compiling)
     * ⚙️ [Configuration](./Configuration)
     * 🗛 [Fonts](./Fonts)
+    * 💥 [Actions](https://polybar.readthedocs.io/en/stable/user/actions.html)
     * 🎨 [Formatting](./Formatting)
     * 🔧 [Debugging your Config](./Debugging-your-Config)
 - 💬 [Inter process messaging](./Inter-process-messaging)
