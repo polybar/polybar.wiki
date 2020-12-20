@@ -25,6 +25,7 @@ format-spacing = 0
 ;   %name%
 ;   %number%
 ;   %icon%
+;   %variant%
 ; Default: %layout%
 label-layout = %name%
 label-layout-padding = 2
