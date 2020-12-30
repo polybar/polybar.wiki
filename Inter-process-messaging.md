@@ -28,11 +28,11 @@ The following values for `<command>` are available:
 * `quit`: Terminates the bar this message was sent to
 * `restart`: Restarts the bar
 * `hide`: Hides the bar
-* `hide.mod_name`: Hides the module named `mod_name`
+* `hide.mod_name`: Hides the module named `mod_name` (unreleased)
 * `show`: Makes the bar visible again, if it was hidden
-* `show.mod_name`: Shows the module named `mod_name`
+* `show.mod_name`: Shows the module named `mod_name` (unreleased)
 * `toggle`: Toggles between the hidden and visible state
-* `toggle.mod_name`: Toggles between the hidden and visible state of the module named `mod_name`
+* `toggle.mod_name`: Toggles between the hidden and visible state of the module named `mod_name` (unreleased)
 
 ## Sending messages
 
