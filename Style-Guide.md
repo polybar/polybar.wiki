@@ -15,7 +15,8 @@ clang-format -style=file -i <FILES>
 ```
 
 **Note:** Depending on which file you change, this may produce a lot of changes
-because we have not run `clang-format` on all files in the project.
+because we have not run `clang-format` on all files in the project. This is
+fine.
 
 ### Line Width
 Lines should not be longer than 120 characters, `clang-format` will enforce this
