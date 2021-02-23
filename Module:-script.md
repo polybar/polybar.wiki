@@ -100,11 +100,15 @@ click-left = "kill -USR1 $(pgrep --oldest --parent %pid%)"
 
 `date.sh`:
 ```bash
-
 t=0
+sleep_pid=0
 
 toggle() {
     t=$(((t + 1) % 2))
+
+    if [ "$sleep_pid" -ne 0 ]; then
+        kill $sleep_pid >/dev/null 2>&1
+    fi
 }
 
 
@@ -117,6 +121,7 @@ while true; do
         date --rfc-3339=seconds
     fi
     sleep 1 &
+    sleep_pid=$!
     wait
 done
 ```
