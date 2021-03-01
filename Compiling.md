@@ -31,6 +31,7 @@ A compiler with C++14 support ([clang-3.4+](https://llvm.org/releases/download.h
 - `xcb-util-image`
 - `xcb-util-wm`
 - `python-sphinx`
+- `python-packaging`
 
 **Optional dependencies:**
 - `xcb-util-cursor` *required for the `cursor-click` and `cursor-scroll` settings*
@@ -57,6 +58,7 @@ The following dependencies are only needed during compilation, you can remove th
 | pkg-config | `pkg-config` | - | - |
 | python3 | `python3` | `python3` | `python3` |
 | [sphinx](https://www.sphinx-doc.org/en/master/usage/installation.html)<sup>2</sup> | `python3-sphinx` | `python3-sphinx` | `python3-Sphinx` |
+| python-packaging | `python3-packaging` |`python3-packaging` |`python3-packaging` |
 
 <sup>1</sup> Only needed when not using the release archives  
 <sup>2</sup> Can also be installed with `pip`: `pip install -U sphinx`
@@ -65,7 +67,7 @@ The following dependencies are only needed during compilation, you can remove th
 
 All above dependencies paste-friendly for dnf (includes both `gcc` and `clang`):
 ```bash
-sudo dnf install -y gcc-c++ clang git cmake @development-tools python3-sphinx
+sudo dnf install -y gcc-c++ clang git cmake @development-tools python3-sphinx python3-packaging
 ```
 
 ### Dependencies
@@ -83,7 +85,7 @@ These are the hard dependencies, you cannot build or run polybar without them:
 
 All above dependencies paste-friendly for apt:
 ```bash
-apt install build-essential git cmake cmake-data pkg-config python3-sphinx libcairo2-dev libxcb1-dev libxcb-util0-dev libxcb-randr0-dev libxcb-composite0-dev python3-xcbgen xcb-proto libxcb-image0-dev libxcb-ewmh-dev libxcb-icccm4-dev
+apt install build-essential git cmake cmake-data pkg-config python3-sphinx python3-packaging libcairo2-dev libxcb1-dev libxcb-util0-dev libxcb-randr0-dev libxcb-composite0-dev python3-xcbgen xcb-proto libxcb-image0-dev libxcb-ewmh-dev libxcb-icccm4-dev
 ```
 
 All above dependencies paste-friendly for dnf:
