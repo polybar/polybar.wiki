@@ -53,7 +53,7 @@ eventLogHook = do
   title <- maybe (return "") (fmap show . getName) . W.peek $ winset
   let currWs = W.currentTag winset
   let wss = map W.tag $ W.workspaces winset
-  let wsStr = join $ map (fmt currWs) wss
+  let wsStr = join $ map (fmt currWs) $ sort' wss
 
   io $ appendFile "/tmp/.xmonad-title-log" (title ++ "\n")
   io $ appendFile "/tmp/.xmonad-workspace-log" (wsStr ++ "\n")
@@ -61,4 +61,5 @@ eventLogHook = do
   where fmt currWs ws
           | currWs == ws = "[" ++ ws ++ "]"
           | otherwise    = " " ++ ws ++ " "
+        sort' = sortBy (compare `on` (!! 0))
 ```
