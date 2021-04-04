@@ -3,7 +3,7 @@ Make sure you read the [Configuration wiki page](https://github.com/polybar/poly
 
 ## Formats
 
-Most modules define a `format-NAME` field, which lets you configure the output format of the module.
+Most modules define a `format-NAME` field, which lets you configure the output format of the module. Formats contain [labels](#label), [progress bars](#progressbar), [ramps](#ramp), etc and labels in turn contain [tokens](#tokens). Formats are what ultimately decide the output of a module.
 
 For example, the mpd module defines the following formats that will be used depending on connection state
 
@@ -257,3 +257,5 @@ If you nest actions for the same button, the innermost action tag will be chosen
 ```
 %{A1:firefox:}%{A1:chromium:}This opens chromium%{A} and this one firefox%{A}
 ```
+
+
