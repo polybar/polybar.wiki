@@ -9,6 +9,7 @@ type = internal/backlight
 ; $ ls -1 /sys/class/backlight/
 card = intel_backlight
 
+; (unreleased)
 ; Use the `/sys/class/backlight/actual-brightness` file
 ; rather than the regular `brightness` file.
 ; Defaults to true unless the specified card is an amdgpu backlight.
