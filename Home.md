@@ -14,6 +14,7 @@ See the [Configuration wiki page](https://github.com/polybar/polybar/wiki/Config
 Polybar also installs a sample configuration file either at 
 `/usr/share/doc/polybar/config` or `/usr/local/share/doc/polybar/config`.
 It showcases many of polybar's built-in modules and configuration options.
+The name of the bar in that file is `example`.
 
 The sample configuration will likely not be completely functional out of the
 box. 
@@ -42,6 +43,12 @@ Usage: polybar [OPTION]... BAR
   -s, --stdout                 Output data to stdout instead of drawing it to the X window
   -p, --png=FILE               Save png snapshot to FILE after running for 3 seconds
 ~~~
+
+By default polybar will load the config file from `~/.config/polybar/config`, so the following command will load the bar defined in the `[bar/example]` section:
+
+```
+polybar example
+```
 
 
 ## Launching the bar in your wm's bootstrap routine
