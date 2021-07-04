@@ -200,7 +200,7 @@ background-0 =
 ; Value used for drawing rounded corners
 ; Note: This shouldn't be used together with border-size because the border 
 ; doesn't get rounded. For this to work you may also need to enable 
-; pseudo-transparency or use a compositor like compton.
+; pseudo-transparency or use a compositor like picom.
 ; Individual values can be defined using:
 ;   radius-{top,bottom}
 ; or
