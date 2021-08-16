@@ -54,7 +54,7 @@ The following dependencies are only needed during compilation, you can remove th
 | gcc >= 5.1 | `build-essential` | `gcc-c++` | `gcc` |
 | clang >= 3.4 | `clang-5.0` or <br /> `clang-6.0` or <br /> `clang-7.0` | `clang` | `clang` |
 | git<sup>1</sup> | `git` | `git` | `git` |
-| cmake >= 3.5 | `cmake`  <br />`cmake-data` | `cmake` <br />`@development-tools` | `cmake` |
+| cmake >= 3.16 | `cmake`  <br />`cmake-data` | `cmake` <br />`@development-tools` | `cmake` |
 | pkg-config | `pkg-config` | - | - |
 | python3 | `python3` | `python3` | `python3` |
 | [sphinx](https://www.sphinx-doc.org/en/master/usage/installation.html) | `python3-sphinx` | `python3-sphinx` | `python3-Sphinx` |
