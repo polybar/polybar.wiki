@@ -139,8 +139,7 @@ exec = ${root.myscript-command}
 ~~~ dosini
 [bar/mybar]
 ; Use either of the following command to list available outputs:
-; If unspecified, the application will pick the first one it finds.
-; $ polybar -m | cut -d ':' -f 1
+; $ polybar -M | cut -d ':' -f 1
 ; $ xrandr -q | grep " connected" | cut -d ' ' -f1
 ; If no monitor is given, the primary monitor is used if it exists
 monitor =
@@ -149,7 +148,6 @@ monitor =
 monitor-fallback =
 
 ; Require the monitor to be in connected state
-; XRandR sometimes reports my monitor as being disconnected (when in use)
 monitor-strict = false
 
 ; Use fuzzy matching for monitors (only ignores dashes -)
