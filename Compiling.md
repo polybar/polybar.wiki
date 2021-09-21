@@ -74,6 +74,7 @@ These are the hard dependencies, you cannot build or run polybar without them:
 
 | Dependency | apt-get | Fedora | openSUSE |
 | ---------- | ------- | ------ | -------- |
+| [libuv](https://github.com/libuv/libuv)<sup>2</sup>  >= 1.3 | `libuv1-dev` | `libuv` | `libuv-devel` |
 | cairo | `libcairo2-dev` | `cairo-devel` | `cairo-devel` |
 | libxcb | `libxcb1-dev` <br />`libxcb-util0-dev` <br />`libxcb-randr0-dev` <br />`libxcb-composite0-dev` | `xcb-util-devel` <br />`libxcb-devel` | `xcb-util-devel` <br />`libxcb-devel` |
 | xcb-proto | `python3-xcbgen`<sup>1</sup>  <br />`xcb-proto` | `xcb-proto` | `xcb-proto-devel` |
@@ -82,14 +83,16 @@ These are the hard dependencies, you cannot build or run polybar without them:
 
 <sup>1</sup> Before Ubuntu 20.04 (focal) and Debian 11 (bullseye), you need to install the `python-xcbgen` package because the `python3-xcbgen` package does not exist for those versions.
 
+<sup>2</sup> Only required if you build an unreleased version.
+
 All above dependencies paste-friendly for apt:
 ```bash
-apt install build-essential git cmake cmake-data pkg-config python3-sphinx python3-packaging libcairo2-dev libxcb1-dev libxcb-util0-dev libxcb-randr0-dev libxcb-composite0-dev python3-xcbgen xcb-proto libxcb-image0-dev libxcb-ewmh-dev libxcb-icccm4-dev
+apt install build-essential git cmake cmake-data pkg-config python3-sphinx python3-packaging libuv1-dev libcairo2-dev libxcb1-dev libxcb-util0-dev libxcb-randr0-dev libxcb-composite0-dev python3-xcbgen xcb-proto libxcb-image0-dev libxcb-ewmh-dev libxcb-icccm4-dev
 ```
 
 All above dependencies paste-friendly for dnf:
 ```bash
-sudo dnf install -y cairo-devel xcb-util-devel libxcb-devel xcb-proto xcb-util-image-devel xcb-util-wm-devel
+sudo dnf install -y cairo-devel libuv xcb-util-devel libxcb-devel xcb-proto xcb-util-image-devel xcb-util-wm-devel
 ```
 
 ### Optional Dependencies
