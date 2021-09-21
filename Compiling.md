@@ -24,6 +24,7 @@ distros.
 
 A compiler with C++14 support ([clang-3.4+](https://llvm.org/releases/download.html), [gcc-5.1+](https://gcc.gnu.org/releases.html)), [cmake 3.5+](https://cmake.org/download/), [git](https://git-scm.com/downloads)
 - `pkg-config`
+- `libuv`
 - `cairo`
 - `libxcb`
 - `python3`
