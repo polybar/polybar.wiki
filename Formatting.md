@@ -148,6 +148,23 @@ ramp-NAME-1 = B
 ramp-NAME-2 = C
 ~~~
 
+Each ramp element also has a weight associated with it (defaults to `1`) which
+defines how much of the overall range, the element is assigned to:
+
+**Note:** This feature is currently unreleased.
+
+```dosini
+ramp-NAME-0 = A
+ramp-NAME-1 = B
+ramp-NAME-1-weight = 8
+ramp-NAME-2 = C
+```
+
+Here, the first and last element have the default weight of `1` while the second element has weight `8`.
+This means for the first 10% of the ramp range, the first element is used, for
+the next 80%, the second element is used and for the last 10%, the last ramp
+element is used.
+
 ### Animation
 _TODO: Improve section_
 
