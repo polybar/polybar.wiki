@@ -29,6 +29,10 @@ tail = true
 ; Seconds to sleep between updates
 ; Default: 5 (0 if `tail = true`)
 interval = 90
+
+; Set environment variables in the 'exec' script (unreleased) 
+; env-NAME = VALUE
+; env-FOO = BAR
 ~~~
 
 ### Additional formatting
