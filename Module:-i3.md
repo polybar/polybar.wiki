@@ -99,7 +99,7 @@ label-mode-background = #e60053
 ;   %icon%
 ;   %index%
 ;   %output%
-; Default: %icon%  %name%
+; Default: %icon% %name%
 label-focused = %index%
 label-focused-foreground = #ffffff
 label-focused-background = #3f3f3f
@@ -111,7 +111,7 @@ label-focused-padding = 4
 ;   %icon%
 ;   %index%
 ;   %output%
-; Default: %icon%  %name%
+; Default: %icon% %name%
 label-unfocused = %index%
 label-unfocused-padding = 4
 
@@ -120,7 +120,7 @@ label-unfocused-padding = 4
 ;   %icon%
 ;   %index%
 ;   %output%
-; Default: %icon%  %name%
+; Default: %icon% %name%
 label-visible = %index%
 label-visible-underline = #555555
 label-visible-padding = 4
@@ -130,7 +130,7 @@ label-visible-padding = 4
 ;   %icon%
 ;   %index%
 ;   %output%
-; Default: %icon%  %name%
+; Default: %icon% %name%
 label-urgent = %index%
 label-urgent-foreground = #000000
 label-urgent-background = #bd2c40

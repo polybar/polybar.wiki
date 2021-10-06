@@ -97,7 +97,7 @@ label-dimmed-focused-background = #f00
 ;   %name%
 ;   %icon%
 ;   %index%
-; Default: %icon%  %name%
+; Default: %icon% %name%
 label-focused = %icon%
 label-focused-foreground = #ffffff
 label-focused-background = #3f3f3f
@@ -107,7 +107,7 @@ label-focused-underline = #fba922
 ;   %name%
 ;   %icon%
 ;   %index%
-; Default: %icon%  %name%
+; Default: %icon% %name%
 label-occupied = %icon%
 label-occupied-underline = #555555
 
@@ -115,7 +115,7 @@ label-occupied-underline = #555555
 ;   %name%
 ;   %icon%
 ;   %index%
-; Default: %icon%  %name%
+; Default: %icon% %name%
 label-urgent = %icon%
 label-urgent-foreground = #000000
 label-urgent-background = #bd2c40
@@ -125,7 +125,7 @@ label-urgent-underline = #9b0a20
 ;   %name%
 ;   %icon%
 ;   %index%
-; Default: %icon%  %name%
+; Default: %icon% %name%
 label-empty = %icon%
 label-empty-foreground = #55
 
