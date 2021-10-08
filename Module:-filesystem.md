@@ -4,7 +4,7 @@ This module shows information about mounted filesystems.
 
 ### Basic settings
 
-~~~ ini
+```ini
 [module/filesystem]
 type = internal/fs
 
@@ -24,10 +24,10 @@ fixed-values = true
 ; Spacing between entries
 ; Default: 2
 spacing = 4
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; Available tags:
 ;   <label-mounted> (default)
 ;   <bar-free>
@@ -56,4 +56,30 @@ label-mounted = %mountpoint%: %percentage_free%% of %total%
 ; Default: %mountpoint% is not mounted
 label-unmounted = %mountpoint%: not mounted
 label-unmounted-foreground = #55
-~~~
+```
+
+If you want different customization per mountpoint, we suggest creating
+multiple modules and using
+[inheritance](https://github.com/polybar/polybar/wiki/Configuration#inheritance)
+to reuse common configuration options:
+
+```ini
+[bar/example]
+modules-left = fs-root fs-home
+separator = |
+separator-padding = 1
+
+[fs-base]
+type = internal/fs
+fixed-values = true
+label-mounted = %mountpoint%: %free%
+
+[module/fs-root]
+inherit = fs-base
+mount-0 = /
+label-mounted = ROOT: %free%
+
+[module/fs-home]
+inherit = fs-base
+mount-0 = /home
+```
