@@ -3,7 +3,7 @@
 To get started, you need to create a configuration file in 
 `~/.config/polybar/config`.
 
-The config file requires a [bar section](Configuration#bar-settings) for each
+The config file requires a [bar section](https://github.com/polybar/polybar/wiki/Configuration#bar-settings) for each
 bar you want to define.
 Each module also has its own section and can be added to `modules-left`,
 `modules-center` or `modules-right` in the bar section to have it display on
