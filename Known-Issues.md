@@ -9,8 +9,11 @@ This page lists some of the issues one can encounter when using polybar. Either 
   * [Setting Module Backgrounds when using Gradients](#setting-module-backgrounds-when-using-gradients)
   * [`override-redirect` in i3](#override-redirect-in-i3)
   * [Mouse Interactions not Working in AwesomeWM](#mouse-interactions-not-working-in-awesomewm)
+  * [`xkeyboard` module starts with 'us' layout at startup](#xkeyboard-module-starts-with-us-layout-at-startup)
 - [Compiling Polybar](#compiling-polybar)
   * [Building with Anaconda installed](#building-with-anaconda-installed)
+
+
 
 # Running Polybar
 
@@ -73,6 +76,15 @@ mouse events on the bar once polybar is the focused window.
 **Solution:** The only fix for this seems to be to set `override-redirect =
 true` in your bar section. This tells AwesomeWM to not manage the polybar
 window.
+
+## `xkeyboard` module starts with 'us' layout at startup
+
+When polybar is started as part of a WM's startup routine, it is possible that
+the xkeyboard module mistakenly displays the layout as 'us' and then corrects
+itself once any key is pressed.
+
+This is a known issue in the xcb library that we use to access the X server:
+https://gitlab.freedesktop.org/xorg/xserver/-/issues/257
 
 # Compiling Polybar
 
