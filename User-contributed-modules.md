@@ -63,3 +63,5 @@ eventLogHook = do
           | otherwise    = " " ++ ws ++ " "
         sort' = sortBy (compare `on` (!! 0))
 ```
+
+Another approach for XMonad users is that want to use polybar as panel is to use a dbus aproach. One of the ways of doing that is using a wrapper program and dumping XMonad's info into the session bus just like in [xmonad-log](https://github.com/xintron/xmonad-log). It should be noted that dbus should be started at session or user level.
