@@ -1,4 +1,4 @@
-Polybar uses [googletest](https://github.com/google/googletest/blob/master/googletest/docs/primer.md)
+Polybar uses [googletest](https://github.com/google/googletest/blob/main/docs/primer.md)
 as its testing framework. Tests live in the `tests/` directory. They can be
 enabled during cmake with `-DBUILD_TESTS=ON` and compiled with `make 
 all_unit_tests`.
