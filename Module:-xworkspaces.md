@@ -11,7 +11,7 @@ In particular, certain atoms need to be available on your root window (you can c
 Not all atoms are required, but functionality may be limited if some of them are not supported:
 
 * `_NET_NUMBER_OF_DESKTOPS`: Required
-* `_NET_CURRENT_DESKTOP`: `labe-active`
+* `_NET_CURRENT_DESKTOP`: `label-active`
 * `_NET_CLIENT_LIST`: `label-urgent`, `label-occupied`, `%nwin%`
 * `_NET_DESKTOP_NAMES`: `%name%`
 * `_NET_DESKTOP_VIEWPORT`: `pin-workspaces = true`
