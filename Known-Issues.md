@@ -56,8 +56,10 @@ way to force a rebuild or a way to clear the cache for certain packages.
 
 **Example:** Try to remove polybar with your AUR helper, and perhaps remove the orphans also.
 Go to /var/cache to find and remove leftover files, they could be:
+```
 /var/cache/pacman/pkg/polybar-...pkg.tar.zst
 /var/cache/aur-helper/pkgbuilds/polybar.pb
+```
 Re-install polybar with AUR helper.
 
 ## Setting Module Backgrounds when using Gradients
