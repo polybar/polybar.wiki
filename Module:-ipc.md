@@ -2,17 +2,17 @@ This module lets you define hooks to be triggered when a matching ipc message is
 
 The name of the defined hooks will be the module name plus the hooks 1-based index number, for example: `module/ipc1`. The resulting payload to be used when sending an ipc message would be `hook:module/ipc1`, for example:
 
-~~~ sh
+```sh
 $ echo hook:module/ipc1 >>/tmp/polybar_mqueue.*
 # or with the available ipc tool
 $ polybar-msg [-p pid] hook ipc 1
-~~~
+```
 
 **NOTE:** Requires messaging support to be enabled for the parent bar: `enable-ipc = true`
 
 ### Basic settings
 
-~~~ ini
+```ini
 [module/subscriber]
 type = custom/ipc
 
@@ -28,10 +28,10 @@ hook-2 = echo "Files in ${HOME}: $(ls -1a ~ | wc -l)"
 ; If 0 is specified, no hook is run on launch
 ; Default: 0
 initial = 2
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; Available tags:
 ;   <output> (default)
 format = <output>
@@ -48,13 +48,13 @@ scroll-up =
 scroll-down =
 double-click-left =
 double-click-right =
-~~~
+```
 
 ### Examples
 
 Sample module with self-updating click actions:
 
-~~~ dosini
+```dosini
 [module/demo]
 type = custom/ipc
 hook-0 = echo foobar
@@ -64,4 +64,4 @@ initial = 1
 click-left = polybar-msg -p %pid% hook demo 1
 click-right = polybar-msg -p %pid% hook demo 2
 double-click-left = polybar-msg -p %pid% hook demo 3
-~~~
+```

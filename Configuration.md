@@ -5,7 +5,7 @@ The configuration uses the [INI file
 format](https://en.wikipedia.org/wiki/INI_file), the full specification can be
 found [here](https://polybar.readthedocs.io/en/stable/man/polybar.5.html).
 
-~~~ dosini
+```dosini
 [section/name]
 str = My string
 bool = true
@@ -22,10 +22,10 @@ mylist-1 = value
 mylist-2 = value
 ; Lists cannot have gaps. To define mylist-4 
 ; you will also have to define mylist-3
-~~~
+```
 
 ## Referencing values
-~~~ dosini
+```dosini
 ; You can reference a value in another section using:
 key = ${section.key}
 
@@ -52,7 +52,7 @@ key = ${xrdb:KEY:fallback value}
 
 ; File contents can be referenced using:
 key = ${file:/absolute/file/path:fallback value}
-~~~
+```
 
 **Note:** References can only be used on their own. That means something like 
 `key = text ${section.key} text` will not work (the reference will not be resolved).
@@ -60,7 +60,7 @@ key = ${file:/absolute/file/path:fallback value}
 ## Inheritance
 Values can be inherited from another section by defining the parameter `inherit = section/base`.
 All undefined keys will be cloned.
-~~~ dosini
+```dosini
 [section/base]
 foo = 1
 bar = 0.15
@@ -75,14 +75,14 @@ baz = false
 foo = 1
 bar = 0.15
 baz = false
-~~~
+```
 
 Multiple sections can be inherited by adding multiple space separated section
 names to the inherit key: `inherit = section1 section2`.
 
 ## File inclusion
 It is possible to include a file with pre-defined key-value pairs using:
-``` dosini
+```dosini
 [section/base]
 include-file = /absolute/path/to/file
 ```
@@ -94,7 +94,7 @@ The `include-directory` key will include all files in the given directory
 (non-recursively) the same way as multiple `include-file` keys. Files are
 included in alphabetical order.
 
-``` dosini
+```dosini
 include-directory = /absolute/path/to/directory
 ```
 
@@ -103,7 +103,7 @@ and `include-directory` keys. Make sure that you do not create a cycle where a
 file includes itself directly or indirectly.
 
 ## Custom variables
-~~~ dosini
+```dosini
 ; You can create your own local variables, for example:
 [colors]
 black = #000
@@ -114,11 +114,11 @@ green = #0f0
 [modules/tmp]
 format-background = ${colors.black}
 format-foreground = ${colors.white}
-~~~
+```
 
 ### Using the same module for multiple bars
 If you are using the same module for more than one bar, there's a neat way to make bar specific changes to the module configuration. Define some custom parameters, for both bars, and then reference them from the module. For example:
-~~~ dosini
+```dosini
 [bar/top]
 myscript-background = #f00
 myscript-command = whoami
@@ -130,13 +130,13 @@ myscript-command = date +%s
 [module/myscript]
 format-background = ${root.myscript-background}
 exec = ${root.myscript-command}
-~~~
+```
 
 ## Bar settings
 
 ***Note*** For configuring multiple monitors automatically see https://github.com/polybar/polybar/issues/763
 
-~~~ dosini
+```dosini
 [bar/mybar]
 ; Use either of the following command to list available outputs:
 ; $ polybar -M | cut -d ':' -f 1
@@ -359,11 +359,11 @@ double-click-right =
 ; - ns-resize : Up and down arrows, can be used to indicate scrolling
 cursor-click = 
 cursor-scroll = 
-~~~
+```
 
 
 ## Global WM settings
-~~~ dosini
+```dosini
 [global/wm]
 ; Adjust the _NET_WM_STRUT_PARTIAL top value
 ;   Used for top aligned bars
@@ -372,10 +372,10 @@ margin-bottom = 0
 ; Adjust the _NET_WM_STRUT_PARTIAL bottom value
 ;   Used for bottom aligned bars
 margin-top = 0
-~~~
+```
 
 ## Application settings
-~~~ dosini
+```dosini
 [settings]
 ; The throttle settings lets the eventloop swallow up til X events
 ; if they happen within Y millisecond after first event was received.
@@ -416,4 +416,4 @@ format-offset =
 ; Enables pseudo-transparency for the bar
 ; If set to true the bar can be transparent without a compositor.
 pseudo-transparency = false
-~~~
+```

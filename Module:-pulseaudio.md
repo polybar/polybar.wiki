@@ -1,7 +1,7 @@
 This module shows volume and mute state for Pulseaudio. It uses the specified sink in the config if available, and uses the default sink if it is not available or provided.
 
 ### Basic settings
-~~~ ini
+```ini
 [module/pulseaudio]
 type = internal/pulseaudio
 
@@ -16,10 +16,10 @@ use-ui-max = true
 ; Interval for volume increase/decrease (in percent points)
 ; Default: 5
 interval = 5
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; Available tags:
 ;   <label-volume> (default)
 ;   <ramp-volume>
@@ -52,4 +52,4 @@ ramp-volume-2 = 🔊
 click-right = pavucontrol
 ; click-middle = 
 
-~~~
+```

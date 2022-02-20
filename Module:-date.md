@@ -5,7 +5,7 @@ This module shows information about the current date.
 Formatting sequences such as `%-I` (12-hour time without padding) will not work. Use a custom script with the `date` command as a workaround.
 
 ### Basic settings
-~~~ ini
+```ini
 [module/date]
 type = internal/date
 
@@ -24,10 +24,10 @@ time = %H:%M
 ; the module will toggle between formats
 date-alt = %A, %d %B %Y
 time-alt = %H:%M:%S
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; Available tags:
 ;   <label> (default)
 format = 🕓 <label>
@@ -41,4 +41,4 @@ format-foreground = #fff
 label = %date% %time%
 label-font = 3
 label-foreground = #9A32DB
-~~~
+```

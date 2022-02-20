@@ -16,10 +16,10 @@ The full action name specification can be found
 [here](https://polybar.readthedocs.io/en/stable/user/actions.html).
 
 This could be used to control a menu module, for example:
-~~~ sh
+```sh
 $ echo "action:#modulename.open.0" >/tmp/polybar_mqueue.<pid>
 $ echo "action:#modulename.close" >/tmp/polybar_mqueue.<pid>
-~~~
+```
 
 ### Command messages to control polybar
 Format: `cmd:<command>`
@@ -36,29 +36,29 @@ The following values for `<command>` are available:
 Messages are written to the processes unique FIFO created at `/tmp/polybar_mqueue.<pid>` on startup.
 
 If you only have one bar running, you could use the following command to send messages:
-~~~ sh
+```sh
 $ echo message >/tmp/polybar_mqueue.$(pidof polybar)
-~~~
+```
 
 To write a message to all running instances.
-~~~ sh
+```sh
 $ echo message | tee /tmp/polybar_mqueue.* >/dev/null
-~~~
+```
 
 For setups with multiple bars I'd recommend creating symlinks to each channel after launching the process to make it easier to send messages to a specific instance.
-~~~ sh
+```sh
 $ polybar mybar1 &
 $ ln -s /tmp/polybar_mqueue.$! /tmp/ipc-mybar1
 $ polybar mybar2 &
 $ ln -s /tmp/polybar_mqueue.$! /tmp/ipc-mybar2
 
 $ echo message >/tmp/ipc-mybar2
-~~~
+```
 
 By using `xprop` you could send a message to a specific bar by clicking on it:
-~~~ sh
+```sh
 $ echo message >/tmp/polybar_mqueue.$(xprop -f c 32 _NET_WM_PID | cut -d ' ' -f 3)
-~~~
+```
 
 ### Using `polybar-msg`
 The executable `polybar-msg` can be used to simplify passing messages to polybar.

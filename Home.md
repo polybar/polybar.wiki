@@ -26,7 +26,7 @@ options, not as a ready to use config.
 [![](https://u.teknik.io/x32YI.png)](https://u.teknik.io/x32YI.png)
 
 ## Running the app
-~~~
+```
 Usage: polybar [OPTION]... BAR
 
   -h, --help                   Display this help and exit
@@ -42,7 +42,7 @@ Usage: polybar [OPTION]... BAR
   -w, --print-wmname           Print the generated WM_NAME and exit
   -s, --stdout                 Output data to stdout instead of drawing it to the X window
   -p, --png=FILE               Save png snapshot to FILE after running for 3 seconds
-~~~
+```
 
 By default polybar will load the config file from `~/.config/polybar/config`, so the following command will load the bar defined in the `[bar/example]` section:
 
@@ -54,7 +54,7 @@ polybar example
 ## Launching the bar in your wm's bootstrap routine
 
 Create an executable file containing the startup logic, for example `$HOME/.config/polybar/launch.sh`:
-~~~ sh
+```sh
 #!/usr/bin/env bash
 
 # Terminate already running bar instances
@@ -68,58 +68,58 @@ polybar bar1 2>&1 | tee -a /tmp/polybar1.log & disown
 polybar bar2 2>&1 | tee -a /tmp/polybar2.log & disown
 
 echo "Bars launched..."
-~~~
+```
 
 Make sure you use the name(s) of the bar(s) from your config.
 
 Make it executable:
-~~~ sh
+```sh
 $ chmod +x $HOME/.config/polybar/launch.sh
-~~~
+```
 
 If you are using **bspwm**, add the following line to `bspwmrc`:
-~~~ sh
+```sh
 $HOME/.config/polybar/launch.sh
-~~~
+```
 
 If you are using **i3**, add the following lines to your configuration:
-~~~ sh
+```sh
 exec_always --no-startup-id $HOME/.config/polybar/launch.sh
-~~~
+```
 
 and remove these
-~~~ sh
+```sh
 bar {
     i3bar_command i3bar
 }
-~~~
+```
 The first line executes the startup script; the second disables i3's default bar 
 
 ## Override monitor
 
 By defining a reference to an environment variable you could override the monitor at launch:
-~~~ dosini
+```dosini
 [bar/mybar]
 monitor = ${env:MONITOR:fallback-value}
 ....
-~~~
-~~~ sh
+```
+```sh
 $ MONITOR=override-value polybar mybar
-~~~
+```
 
 ### Dealing with XRandR 1.5+ randomized monitor names
 If your polybar configuration uses the `monitor` configuration variable and sometimes fails to start because XRandR 1.5+ is creating randomized monitor names, you can fix this by specifying the `MONITOR` environment variable as shown above, and setting it in your launch.sh script like this:
 
-~~~ sh
+```sh
 MONITOR=$(polybar -m|tail -1|sed -e 's/:.*$//g')
-~~~
+```
 
 ## i3: Make the bar appear below windows
 
 To allow other windows to be placed above the bar, or to avoid having the bar visible when in fullscreen mode, you need to use the following two parameters. Note that it will tell the window manager to back off so no area will be reserved, etc.
 
-~~~ dosini
+```dosini
 [bar/mybar]
 override-redirect = true
 wm-restack = i3
-~~~
+```

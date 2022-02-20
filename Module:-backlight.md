@@ -1,7 +1,7 @@
 This module shows information about the current monitor backlight setting.
 
 ### Basic settings
-~~~ ini
+```ini
 [module/backlight]
 type = internal/backlight
 
@@ -26,10 +26,10 @@ use-actual-brightness = true
 ; https://wiki.archlinux.org/index.php/Backlight#ACPI
 ; Default: false
 enable-scroll = true
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; Available tags:
 ;   <label> (default)
 ;   <ramp>
@@ -52,4 +52,4 @@ bar-width = 10
 bar-indicator = |
 bar-fill = ─
 bar-empty = ─
-~~~
+```

@@ -7,14 +7,14 @@ Most modules define a `format-NAME` field, which lets you configure the output f
 
 For example, the mpd module defines the following formats that will be used depending on connection state
 
-~~~dosini
+```dosini
 [module/mpd]
 format-online = ...
 format-offline = ...
-~~~
+```
 
 All formats can be configured using the following parameters:
-~~~dosini
+```dosini
 format-NAME = ...
 
 ; The prefix and suffix properties contains all
@@ -41,7 +41,7 @@ format-NAME-font = N
 
 ; Displace the format block horizontally by +/-N pixels
 format-NAME-offset  = N
-~~~
+```
 _TODO: Improve section_
 
 
@@ -49,7 +49,7 @@ _TODO: Improve section_
 
 Tokens can be used in many labels to display dynamic values set by the module. For example in the [`internal/date`](https://github.com/polybar/polybar/wiki/Module:-date) module, `%time%` will be replaced with the formatted time string.
 
-~~~dosini
+```dosini
 label = %token%
 
 ; Set value min width
@@ -63,7 +63,7 @@ label = %token:0:10%
 ; Specify suffix to be used if truncated to max width
 label = %token:0:10:...%
 label = %token:0:10:---%
-~~~
+```
 
 
 ## Content types
@@ -77,7 +77,7 @@ A label is simply text. You may include a token which represents a value.
 NAME represents the name of the label.
 
 _TODO: Improve section_
-~~~dosini
+```dosini
 label-NAME = foobar
 ;label-NAME-foreground = #aarrggbb
 ;label-NAME-background = #aarrggbb
@@ -104,11 +104,11 @@ label-NAME-alignment = center
 ; Optionally append ... to the truncated string.
 ; Default: true
 label-NAME-ellipsis = false
-~~~
+```
 
 ### Progressbar
 _TODO: Improve section_
-~~~dosini
+```dosini
 bar-NAME-format = %fill%%indicator%%empty%
 bar-NAME-width = 10
 
@@ -121,32 +121,32 @@ bar-NAME-foreground-2 = #ff0000
 bar-NAME-fill = x
 bar-NAME-indicator = x
 bar-NAME-empty = x
-~~~
+```
 
 ### Ramp
 _TODO: Improve section_
-~~~dosini
+```dosini
 ramp-NAME-0 = 🔈
 ramp-NAME-1 = 🔉
 ramp-NAME-2 = 🔊
-~~~
+```
 
 Ramp entries are based on labels which means that you can define all properties that are available for a `<label>`, for example:
-~~~dosini
+```dosini
 ramp-NAME-0-foreground = #00f
 ramp-NAME-1-background = #f90
-~~~
+```
 
 To avoid repetition it's possible to define default values for each entry on the `<ramp>` itself.
 The following would set the background/foreground color for all entries with a custom foreground color for `ramp-NAME-0`.
-~~~dosini
+```dosini
 ramp-NAME-background = #fff
 ramp-NAME-foreground = #000
 ramp-NAME-0 = A
 ramp-NAME-0-foreground = #f00
 ramp-NAME-1 = B
 ramp-NAME-2 = C
-~~~
+```
 
 Each ramp element also has a weight associated with it (defaults to `1`) which
 defines how much of the overall range, the element is assigned to:
@@ -182,9 +182,9 @@ Of course you can use the format tags inside other modules also, but since most 
 `foreground`, `background`, etc suffixes, this often is not necessary. One use case is to style only parts of a label, for
 example if in the volume module you wanted to only display the percentage in a certain color but not the percent sign, 
 you could use the foreground tag like this:
-~~~dosini
+```dosini
 label-volume = %{F#f00}%percentage%%{F-}%
-~~~
+```
 **Pitfalls:** As described in [`#615`](https://github.com/polybar/polybar/issues/615) using polybar variables inside 
 format tags is not possible. So something like this **won't** work:
 ```dosini
@@ -205,47 +205,47 @@ label = ${env:BAR_MODULE_LABEL}
 ```
 
 ### Foreground color `%{F}`
-~~~
+```
 %{F#f00} red text %{F-} default text
-~~~
+```
 
 ### Background color `%{B}`
-~~~
+```
 %{B#f00}%{F#000} black text on red background %{B- F-}
-~~~
+```
 
 ### Reverse back-/foreground colors `%{R}`
-~~~
+```
 black bg, white fg %{R} white bg, black fg
-~~~
+```
 
 ### Underline color `%{u}`
-~~~
+```
 %{u#ff9900}%{+u} orange underline %{u#0000ff} blue underline %{u-} default underline color %{-u} underline disabled
-~~~
+```
 
 ### Overline color `%{o}`
-~~~
+```
 %{o#ff9900}%{+o} orange overline %{o#0000ff} blue overline %{o-} default overline color %{-o} overline disabled
-~~~
+```
 
 ### Font `%{T}`
-~~~
+```
 %{T3} Uses font-2 %{T-} use first (default) font
-~~~
+```
 
 Notice how the font tag uses a 1-based index, same as the `-font` property. See also [[Fonts]].
 
 ### Offset `%{O}`
-~~~
+```
 %{O10} pushed 10 pixels to the right %{O-5} 5 pixels to the left
-~~~
+```
 
 ### Action `%{A}`
 Actions handlers are defined using the following syntax: `%{A<button-index><colon><command><colon>}<inner-text>%{A}`
-~~~
+```
 %{A1:command:} clickable text %{A}
-~~~
+```
 **Note:** If `command` contains any colons (`:`), you have to escape them with a backslash like this: `\:`. Otherwise the colon acts as the command delimiter and polybar would only parse the command until the colon.
 
 The following values for `<button-index>` are allowed:

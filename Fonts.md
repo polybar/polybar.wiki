@@ -11,7 +11,7 @@ If you don't explicitly set the font-index for a tag, the bar will iterate the f
 
 **NOTE**: The `-font` property is a 1-based index of available fonts (which means that `*-font = 1` will use `font-0`).
 
-~~~dosini
+```dosini
 [bar/example]
 ; font-N = <fontconfig pattern>;<vertical offset>
 font-0 = "Tamsyn:pixelsize=12;0"
@@ -27,7 +27,7 @@ label-active-font = 2
 ; Using raw formatting tags, you can mix fonts.
 ; %{T3} tells the bar to use Noto Sans and %{T-} resets it to default.
 label-inactive = %{T3}Inactive%{T-} %time%
-~~~
+```
 
 When using icon fonts, you normally won't have to specify a font index because the other fonts probably doesn't contain the icon glyph. But in case the icon doesn't show up or the result looks odd, you should manually specify the font to be used.
 
@@ -85,9 +85,9 @@ To make sure that the correct font gets loaded, check the polybar output in the 
 
 You can also test your pattern using `fc-match`, for example:
 
-~~~ sh
+```sh
 $ fc-match myfont:weight=bold:size=14
-~~~
+```
 
 If `fc-match` doesn't properly match the name, then polybar won't either, so it's often more convenient to check your font names with `fc-match` first.
 
@@ -97,16 +97,16 @@ If one of the fonts doesn't match, then either that fonts has a different name o
 
 For debug purposes, you can make fontconfig output the font results when launching the bar, using: 
 
-~~~ sh
+```sh
 $ FC_DEBUG=1 polybar mybar ...
-~~~
+```
 
 ### Anti-aliasing
 You might get better results for some fonts if you turn off antialiasing:
 
-~~~ dosini
+```dosini
 font-0 = "myfont:antialias=false"
-~~~
+```
 
 ### Icon Fonts
 Icons can be provided in the form of text characters. Popular icon fonts include:

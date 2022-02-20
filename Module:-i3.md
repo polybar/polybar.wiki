@@ -10,7 +10,7 @@ The i3 module supports the `next` and `prev` [actions](https://polybar.readthedo
 
 **Note:** You will need to have an i3 module in your bar for this to work.
 
-~~~ dosini
+```dosini
 [bar/mybar]
 ; replace i3 with the name of your i3 module
 scroll-up = "#i3.prev"
@@ -18,11 +18,11 @@ scroll-down = "#i3.next"
 ; Alternatively, you can send commands directly to i3
 ;scroll-up = i3-msg workspace next_on_output
 ;scroll-down = i3-msg workspace prev_on_output
-~~~
+```
 
 
 ### Basic settings
-~~~ ini
+```ini
 [module/i3]
 type = internal/i3
 
@@ -65,10 +65,10 @@ reverse-scroll = false
 ; containing 'code' in the label
 ; Default: false
 fuzzy-match = true
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; ws-icon-[0-9]+ = <label>;<icon>
 ; NOTE: The <label> needs to match the name of the i3 workspace
 ; Neither <label> nor <icon> can contain a semicolon (;)
@@ -140,13 +140,13 @@ label-urgent-padding = 4
 label-separator = |
 label-separator-padding = 2
 label-separator-foreground = #ffb52a
-~~~
+```
 
 ### Generate ws-icon list
-~~~ bash
+```bash
 #!/bin/bash
 counter=0
 i3-msg -t get_workspaces | tr ',' '\n' | sed -nr 's/"name":"([^"]+)"/\1/p' | while read -r name; do
   printf 'ws-icon-%i = "%s;<insert-icon-here>"\n' $((counter++)) $name
 done
-~~~
+```

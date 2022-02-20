@@ -9,7 +9,7 @@ You are able to define fallback click handlers for the whole bar window. Using t
 
 The bspwm module supports the `next` and `prev` [actions](https://polybar.readthedocs.io/en/stable/user/actions.html) and will send the correct commands to bspwm to change the current workspace. 
 
-~~~ dosini
+```dosini
 [bar/mybar]
 ; replace bspwm with the name of your bspwm module
 scroll-up = #bspwm.prev
@@ -17,13 +17,13 @@ scroll-down = #bspwm.next
 ; Alternatively, you can send commands directly to bspwm
 ;scroll-up = bspc desktop -f prev.local
 ;scroll-down = bspc desktop -f next.local
-~~~
+```
 
 
 ### Basic settings
 To override the default path to the bspwm socket file, define the environment variable `BSPWM_SOCKET`.
 
-~~~ ini
+```ini
 [module/bspwm]
 type = internal/bspwm
 
@@ -56,10 +56,10 @@ reverse-scroll = false
 ; containing 'code' in the label
 ; Default: false
 fuzzy-match = true
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; ws-icon-[0-9]+ = <label>;<icon>
 ; Note that the <label> needs to correspond with the bspwm workspace name
 ; Neither <label> nor <icon> can contain a semicolon (;)
@@ -151,13 +151,13 @@ label-empty-foreground = #55
 label-separator = |
 label-separator-padding = 2
 label-separator-foreground = #ffb52a
-~~~
+```
 
 ### Generate ws-icon list
-~~~ bash
+```bash
 #!/bin/bash
 counter=0
 bspc query -D --names | while read -r name; do
   printf 'ws-icon-%i = "%s;<insert-icon-here>"\n' $((counter++)) $name
 done
-~~~
+```

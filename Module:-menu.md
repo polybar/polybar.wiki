@@ -16,7 +16,7 @@ For example to open level N, the action is `open.N`, to close the menu, the
 action is called `close`. Please read the link above to learn how to construct
 the full action string.
 
-~~~ ini
+```ini
 [module/menu-apps]
 type = custom/menu
 
@@ -43,10 +43,10 @@ menu-2-0 = Gimp
 menu-2-0-exec = gimp
 menu-2-1 = Scrot
 menu-2-1-exec = scrot
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; Available tags:
 ;   <label-toggle> (default) - gets replaced with <label-(open|close)>
 ;   <menu> (default)
@@ -62,4 +62,4 @@ label-close = x
 ; Optional item separator
 ; Default: none
 label-separator = |
-~~~
+```

@@ -17,7 +17,7 @@ Not all atoms are required, but functionality may be limited if some of them are
 * `_NET_DESKTOP_VIEWPORT`: `pin-workspaces = true`
 
 ### Basic settings
-~~~ ini
+```ini
 [module/ewmh]
 type = internal/xworkspaces
 
@@ -36,10 +36,10 @@ enable-click = false
 ; Create scroll handlers used to cycle desktops
 ; Default: true
 enable-scroll = false
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; icon-[0-9]+ = <desktop-name>;<icon>
 ; NOTE: The desktop name needs to match the name configured by the WM
 ; You can get a list of the defined desktops using:
@@ -101,4 +101,4 @@ label-urgent-padding = 4
 label-empty = %icon%
 label-empty-foreground = #55
 label-empty-padding = 2
-~~~
+```

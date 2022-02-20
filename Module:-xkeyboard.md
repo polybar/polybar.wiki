@@ -3,17 +3,17 @@ This module shows the current layout and active indicators.
 If there are more than one layout configured for the keyboard there will be a click handler attached to the module that will cycle the ones found.
 
 ### Basic settings
-~~~ ini
+```ini
 [module/xkeyboard]
 type = internal/xkeyboard
 
 ; List of indicators to ignore
 blacklist-0 = num lock
 blacklist-1 = scroll lock
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; Available tags:
 ;   <label-layout> (default)
 ;   <label-indicator> (default)
@@ -74,4 +74,4 @@ label-indicator-on-numlock =
 label-indicator-off-numlock = 
 label-indicator-on-scrolllock = 
 label-indicator-off-scrolllock = 
-~~~
+```

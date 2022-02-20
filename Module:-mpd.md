@@ -5,7 +5,7 @@ You must have `libmpdclient` or `libmpdclient-dev` installed before you compile 
 **NOTE**: The module won't be displayed if the current playlist is empty.
 
 ### Basic settings
-~~~ ini
+```ini
 [module/mpd]
 type = internal/mpd
 
@@ -18,10 +18,10 @@ password = mysecretpassword
 ; Seconds to sleep between progressbar/song timer sync
 ; Default: 1
 interval = 2
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; Available tags:
 ;   <label-song> (default)
 ;   <label-time>
@@ -93,4 +93,4 @@ bar-progress-width = 45
 bar-progress-indicator = |
 bar-progress-fill = ─
 bar-progress-empty = ─
-~~~
+```

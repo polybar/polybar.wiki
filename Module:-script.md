@@ -8,7 +8,7 @@ To be displayed on the bar, the script's output has to be newline terminated (as
 If you want that your module disappear from the bar in some cases, your output has to be created with `echo ""` Otherwise an outdated output is still on the bar. See [#504](https://github.com/polybar/polybar/issues/504).
 
 ### Basic settings
-~~~ ini
+```ini
 [module/pkgupdates-available]
 type = custom/script
 
@@ -33,10 +33,10 @@ interval = 90
 ; Set environment variables in the 'exec' script (unreleased) 
 ; env-NAME = VALUE
 ; env-FOO = BAR
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; Available tags:
 ;   <output> - deprecated
 ;   <label> (default)
@@ -69,12 +69,12 @@ double-click-right = echo double right %counter%
 ; "scroll-(up|down)" will be executed using "/bin/sh -c [command]"
 scroll-up = echo scroll up %counter%
 scroll-down = echo scroll down %counter%
-~~~
+```
 
 ### Examples
 
 You can use `exec-if` to only display output once the defined condition is met. For example:
-~~~ dosini
+```dosini
 [module/vpn]
 type = custom/script
 exec = echo vpn
@@ -83,7 +83,7 @@ interval = 5
 format-underline = #268bd2
 format-prefix = "🖧 "
 format-prefix-foreground = #5b
-~~~
+```
 
 The `%pid%` token can be used to send signals to the script, allowing for multiple states. Here is an example of a date 
 script with two states:

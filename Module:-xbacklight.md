@@ -5,7 +5,7 @@
 This module shows information about the defined output's backlight level.
 
 ### Basic settings
-~~~ ini
+```ini
 [module/backlight]
 type = internal/xbacklight
 
@@ -16,10 +16,10 @@ output = HDMI-1
 ; Create scroll handlers used to set the backlight value
 ; Default: true
 enable-scroll = false
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; Available tags:
 ;   <label> (default)
 ;   <ramp>
@@ -42,4 +42,4 @@ bar-width = 10
 bar-indicator = |
 bar-fill = ─
 bar-empty = ─
-~~~
+```

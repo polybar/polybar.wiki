@@ -12,7 +12,7 @@ pulseaudio server.
 **NOTE**: This module requires the project to be built with ALSA support.
 
 ### Basic settings
-~~~ ini
+```ini
 [module/alsa]
 type = internal/alsa
 
@@ -53,10 +53,10 @@ mapped = true
 ; Interval for volume increase/decrease (in percent points)
 ; Default: 5
 interval = 5
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; Available tags:
 ;   <label-volume> (default)
 ;   <ramp-volume>
@@ -89,4 +89,4 @@ ramp-volume-2 = 🔊
 ; Only applies if <ramp-volume> is used
 ramp-headphones-0 = 
 ramp-headphones-1 = 
-~~~
+```

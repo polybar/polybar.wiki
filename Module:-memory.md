@@ -1,17 +1,17 @@
 This module shows information about the current memory usage.
 
 ### Basic settings
-~~~ ini
+```ini
 [module/memory]
 type = internal/memory
 
 ; Seconds to sleep between updates
 ; Default: 1
 interval = 3
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; Available tags:
 ;   <label> (default)
 ;   <bar-used>
@@ -75,4 +75,4 @@ ramp-free-5 = ▆
 ramp-free-6 = ▇
 ramp-free-7 = █
 
-~~~
+```

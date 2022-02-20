@@ -1,7 +1,7 @@
 This module shows information about the battery.
 
 ### Basic settings
-~~~ ini
+```ini
 [module/battery]
 type = internal/battery
 
@@ -23,10 +23,10 @@ adapter = ADP1
 ;
 ; Default: 5
 poll-interval = 5
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; see "man date" for details on how to format the time string
 ; NOTE: if you want to use syntax tags here you need to use %%{...}
 ; Default: %H:%M:%S
@@ -98,6 +98,6 @@ animation-discharging-3 = 
 animation-discharging-4 = 
 ; Framerate in milliseconds
 animation-discharging-framerate = 500
-~~~
+```
 
 

@@ -1,14 +1,14 @@
 This module shows the defined content string.
 
 ### Basic settings
-~~~ ini
+```ini
 [module/my-text-label]
 type = custom/text
 content = Some random label
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; "content" has the same properties as "format-NAME"
 content-background = #000
 content-foreground = #fff
@@ -22,4 +22,4 @@ click-right = notify-send right
 ; "scroll-(up|down)" will be executed using "/bin/sh -c $COMMAND"
 scroll-up = notify-send scroll up
 scroll-down = notify-send scroll down
-~~~
+```

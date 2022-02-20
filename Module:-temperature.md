@@ -1,7 +1,7 @@
 This module shows the information about the current temperature.
 
 ### Basic settings
-~~~ ini
+```ini
 [module/temperature]
 type = internal/temperature
 
@@ -29,10 +29,10 @@ base-temperature = 20
 ; Threshold temperature to display warning label (in degrees celsius)
 ; Default: 80
 warn-temperature = 60
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; Whether or not to show units next to the temperature tokens (°C, °F)
 ; Default: true
 units = false
@@ -69,4 +69,4 @@ ramp-0 = A
 ramp-1 = B
 ramp-2 = C
 ramp-foreground = #55
-~~~
+```

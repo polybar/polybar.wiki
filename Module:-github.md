@@ -5,7 +5,7 @@ This module shows the unread notification count using the GitHub API.
 You will need to [generate a GitHub personal access token](https://github.com/settings/tokens/new?scopes=notifications&description=Notifier+for+Polybar) where at least `notifications` is in the scope.
 
 ### Basic settings
-~~~ ini
+```ini
 [module/github]
 type = internal/github
 
@@ -29,10 +29,10 @@ interval = 10
 ; Github API URL
 ; Default: https://api.github.com/
 api-url = https://hub.example.org/api/v3/
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; Available tags:
 ;   <label> (default)
 format = <label>
@@ -51,4 +51,4 @@ format-offline = <label-offline>
 ;   None
 ; Default: Offline
 label-offline = Offline
-~~~
+```

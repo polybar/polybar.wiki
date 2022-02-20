@@ -3,7 +3,7 @@ This module shows information about the specified network interface.
 **NOTE:** If you use both a wired and a wireless network, you need two module 
 definitions if you want both to be displayed.  For example:
 
-> ~~~ ini
+> ```ini
 > [module/wired-network]
 > type = internal/network
 > interface = eth1
@@ -11,10 +11,10 @@ definitions if you want both to be displayed.  For example:
 > [module/wireless-network]
 > type = internal/network
 > interface = wlan1
-> ~~~
+> ```
 
 ### Basic settings
-~~~ ini
+```ini
 [module/network]
 type = internal/network
 ; Name of the network interface to display. You can get the names of the
@@ -47,10 +47,10 @@ accumulate-stats = true
 ; an unknown state, even when they're running
 ; Default: false
 unknown-as-up = true
-~~~
+```
 
 ### Additional formatting
-~~~ ini
+```ini
 ; Available tags:
 ;   <label-connected> (default)
 ;   <ramp-signal>
@@ -103,4 +103,4 @@ animation-packetloss-1 = 📶
 animation-packetloss-1-foreground = #000000
 ; Framerate in milliseconds
 animation-packetloss-framerate = 500
-~~~
+```
