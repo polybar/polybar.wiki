@@ -34,14 +34,14 @@ classes:
 
 ```cpp
 /**
- * Generates a config object from a config file
+ * @brief Generates a config object from a config file
  *
  * For modularity the parsing and storing of the config is separated
  */
 class config_parser {
 ...
   /**
-   * Is used to resolve ${root...} references
+   * @brief Is used to resolve ${root...} references
    */
   string m_barname;
 ...
