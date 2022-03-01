@@ -202,7 +202,7 @@ background-0 =
 ; Individual values can be defined using:
 ;   radius-{top,bottom}
 ; or
-;   radius-{top,bottom}-{left,right} (unreleased)
+;   radius-{top,bottom}-{left,right}
 ; Polybar always uses the most specific radius definition for each corner.
 radius = 0.0
 

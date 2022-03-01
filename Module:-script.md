@@ -30,7 +30,7 @@ tail = true
 ; Default: 5 (0 if `tail = true`)
 interval = 90
 
-; Set environment variables in the 'exec' script (unreleased) 
+; Set environment variables in the 'exec' script
 ; env-NAME = VALUE
 ; env-FOO = BAR
 ```

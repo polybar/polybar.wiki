@@ -151,8 +151,6 @@ ramp-NAME-2 = C
 Each ramp element also has a weight associated with it (defaults to `1`) which
 defines how much of the overall range, the element is assigned to:
 
-**Note:** This feature is currently unreleased.
-
 ```dosini
 ramp-NAME-0 = A
 ramp-NAME-1 = B

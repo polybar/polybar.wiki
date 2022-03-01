@@ -75,7 +75,7 @@ These are the hard dependencies, you cannot build or run polybar without them:
 
 | Dependency | apt-get | Fedora | openSUSE |
 | ---------- | ------- | ------ | -------- |
-| [libuv](https://github.com/libuv/libuv)<sup>2</sup>  >= 1.3 | `libuv1-dev` | `libuv` | `libuv-devel` |
+| [libuv](https://github.com/libuv/libuv) >= 1.3 | `libuv1-dev` | `libuv` | `libuv-devel` |
 | cairo | `libcairo2-dev` | `cairo-devel` | `cairo-devel` |
 | libxcb | `libxcb1-dev` <br />`libxcb-util0-dev` <br />`libxcb-randr0-dev` <br />`libxcb-composite0-dev` | `xcb-util-devel` <br />`libxcb-devel` | `xcb-util-devel` <br />`libxcb-devel` |
 | xcb-proto | `python3-xcbgen`<sup>1</sup>  <br />`xcb-proto` | `xcb-proto` | `xcb-proto-devel` |
@@ -83,8 +83,6 @@ These are the hard dependencies, you cannot build or run polybar without them:
 | xcb-util-wm | `libxcb-ewmh-dev` <br />`libxcb-icccm4-dev` | `xcb-util-wm-devel` | `xcb-util-wm-devel` |
 
 <sup>1</sup> Before Ubuntu 20.04 (focal) and Debian 11 (bullseye), you need to install the `python-xcbgen` package because the `python3-xcbgen` package does not exist for those versions.
-
-<sup>2</sup> Only required if you build an unreleased version.
 
 All above dependencies paste-friendly for apt:
 ```bash
