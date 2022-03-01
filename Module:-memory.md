@@ -27,6 +27,9 @@ format = <label> <bar-used>
 ; Available tokens:
 ;   %percentage_used% (default)
 ;   %percentage_free%
+;   %used%
+;   %free%
+;   %total%
 ;   %gb_used%
 ;   %gb_free%
 ;   %gb_total%
@@ -35,12 +38,15 @@ format = <label> <bar-used>
 ;   %mb_total%
 ;   %percentage_swap_used%
 ;   %percentage_swap_free%
-;   %mb_swap_total%
-;   %mb_swap_free%
-;   %mb_swap_used%
+;   %swap_total%
+;   %swap_free%
+;   %swap_used%
 ;   %gb_swap_total%
 ;   %gb_swap_free%
 ;   %gb_swap_used%
+;   %mb_swap_total%
+;   %mb_swap_free%
+;   %mb_swap_used%
 
 label = RAM %gb_used%/%gb_free%
 
