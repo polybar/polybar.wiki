@@ -1,11 +1,9 @@
-This module lets you define hooks to be triggered when a matching ipc message is received. The hook will execute its defined shell command and the output from it will be printed as the module content.
-
-The name of the defined hooks will be the module name plus the hooks 1-based index number, for example: `module/ipc1`. The resulting payload to be used when sending an ipc message would be `hook:module/ipc1`, for example:
+This module lets you define hooks to be triggered when a matching ipc [action](https://polybar.readthedocs.io/en/stable/user/actions.html#custom-ipc) is received.
+The hook will execute its defined shell command and the output from it will be printed as the module content.
 
 ```sh
-$ echo hook:module/ipc1 >>/tmp/polybar_mqueue.*
-# or with the available ipc tool
-$ polybar-msg [-p pid] hook ipc 1
+# Triggers hook-0 in ipc module named 'subscriber'
+$ polybar-msg [-p pid] action subscriber hook 0
 ```
 
 **NOTE:** Requires messaging support to be enabled for the parent bar: `enable-ipc = true`
@@ -61,7 +59,7 @@ hook-0 = echo foobar
 hook-1 = date +%s
 hook-2 = whoami
 initial = 1
-click-left = polybar-msg -p %pid% hook demo 1
-click-right = polybar-msg -p %pid% hook demo 2
-double-click-left = polybar-msg -p %pid% hook demo 3
+click-left = "#demo.hook.0"
+click-right = "#demo.hook.1"
+double-click-left = "#demo.hook.2"
 ```

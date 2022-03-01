@@ -1,7 +1,7 @@
 ## Where to start
 
 To get started, you need to create a configuration file in 
-`~/.config/polybar/config`.
+`~/.config/polybar/config.ini`.
 
 The config file requires a [bar section](https://github.com/polybar/polybar/wiki/Configuration#bar-settings) for each
 bar you want to define.
@@ -12,7 +12,7 @@ that bar.
 See the [Configuration wiki page](https://github.com/polybar/polybar/wiki/Configuration) for more details on how to configure the bar.
 
 Polybar also installs a sample configuration file either at 
-`/usr/share/doc/polybar/config` or `/usr/local/share/doc/polybar/config`.
+`/usr/share/doc/polybar/examples/config.ini` or `/usr/local/share/doc/polybar/examples/config.ini`.
 It showcases many of polybar's built-in modules and configuration options.
 The name of the bar in that file is `example`.
 
@@ -44,7 +44,7 @@ Usage: polybar [OPTION]... BAR
   -p, --png=FILE               Save png snapshot to FILE after running for 3 seconds
 ```
 
-By default polybar will load the config file from `~/.config/polybar/config`, so the following command will load the bar defined in the `[bar/example]` section:
+By default polybar will load the config file from `~/.config/polybar/config.ini`, so the following command will load the bar defined in the `[bar/example]` section:
 
 ```
 polybar example

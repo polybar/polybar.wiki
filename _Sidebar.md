@@ -6,7 +6,7 @@
     * 💥 [Actions](https://polybar.readthedocs.io/en/stable/user/actions.html)
     * 🎨 [Formatting](./Formatting)
     * 🔧 [Debugging your Config](./Debugging-your-Config)
-- 💬 [Inter process messaging](./Inter-process-messaging)
+- 💬 [Inter process messaging](https://polybar.readthedocs.io/en/stable/user/ipc.html)
 - 🤫 [Known Issues](./Known-Issues)
 - 📦 [Packaging Polybar](https://polybar.readthedocs.io/en/latest/dev/packaging.html)
 - For Developers:

@@ -377,19 +377,11 @@ margin-top = 0
 ## Application settings
 ```dosini
 [settings]
-; The throttle settings lets the eventloop swallow up til X events
-; if they happen within Y millisecond after first event was received.
-; This is done to prevent flood of update event.
-;
-; For example if 5 modules emit an update event at the same time, we really
-; just care about the last one. But if we wait too long for events to swallow
-; the bar would appear sluggish so we continue if timeout
-; expires or limit is reached.
+; @deprecated These settings are ignored since 3.6.0
 throttle-output = 5
 throttle-output-for = 10
 
 ; @deprecated The setting is ignored since 3.5.0
-; Time in milliseconds that the input handler will wait between processing events
 throttle-input-for = 30
 
 ; Reload upon receiving XCB_RANDR_SCREEN_CHANGE_NOTIFY events
