@@ -48,7 +48,7 @@ label = CPU %percentage%%
 ; New in version 3.6.0
 label-warn = CPU %percentage%%
 
-; Spacing between individual per-core ramps
+; Spacing (number of spaces, pixels, points) between individual per-core ramps
 ramp-coreload-spacing = 1
 ramp-coreload-0 = ▁
 ramp-coreload-1 = ▂

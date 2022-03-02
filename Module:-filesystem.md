@@ -21,7 +21,7 @@ interval = 10
 ; Default: false
 fixed-values = true
 
-; Spacing between entries
+; Spacing (number of spaces, pixels, points) between entries
 ; Default: 2
 spacing = 4
 

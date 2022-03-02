@@ -31,19 +31,18 @@ format-NAME-background = #aa[rrggbb]
 format-NAME-underline  = #aa[rrggbb]
 format-NAME-overline   = #aa[rrggbb]
 
-; Number of whitespaces
-format-NAME-padding = N
-format-NAME-margin  = N
-format-NAME-spacing = N
+; Number of spaces, points or pixels
+format-NAME-padding = N[pt|px]
+format-NAME-margin  = N[pt|px]
+format-NAME-spacing = N[pt|px]
 
 ; Use Nth font for this format (1-indexed)
 format-NAME-font = N
 
-; Displace the format block horizontally by +/-N pixels
-format-NAME-offset  = N
+; Displace the format block horizontally by +/-N pixels or points
+format-NAME-offset = N{pt,px}
 ```
 _TODO: Improve section_
-
 
 ## Tokens
 
@@ -85,9 +84,15 @@ label-NAME = foobar
 ;label-NAME-underline = #aarrggbb
 ;label-NAME-font = N
 
-; Add N spaces to the left and right of the label contents
+; Add N spaces, points, pixels before and after the label
+; Spacing added this way is not affected by the label colors
 ; Default: 0
-label-NAME-padding = N
+label-NAME-padding = N[pt|px]
+
+; Add N spaces, points, pixels before and after the label text
+; Spacing added this way is affected by the label colors
+; Default: 0
+label-NAME-margin = N[pt|px]
 
 ; Truncate text if it exceeds given limit. 
 ; Default: 0
@@ -178,6 +183,58 @@ and for the remaining 10%, the third element is used.
 ### Animation
 _TODO: Improve section_
 
+## Sizes & Spacing
+
+*New in version 3.6.0*
+
+In many parts of the config, you can specify some kind of size (width, height,
+border) or spacing (margin, padding). These are similar but all differ
+slightly.
+We differentiate between three types: [spacing](#spacing), [extents](#extent),
+and ["percentage with offset"](#percentage-with-offset).
+
+### Spacing
+
+Spacing can be specified as either a number of spaces (no unit), pixels (`px`) or points (`pt`).
+For example:
+
+```dosini
+; 10 spaces
+label-padding = 10
+; 20 pixels
+label-padding = 20px
+; 15 points
+label-padding = 15pt
+```
+
+Spaces are just added as whitespace characters, the size depends on the active font.
+One point is 1/72th of an inch and is translated to a number of pixels according to the specified DPI.
+
+### Extent
+
+Extent values are almost like [spacing](#spacing) but don't support spaces, only pixels (no unit or `px`) and points (`pt`).
+These are mainly used to described the size of something (and thus can't support spaces)
+
+### Percentage with Offset
+
+A percentage with offset specifies the size of something using a relative percentage together with an [extent](#extent) value that is added to it.
+For example:
+
+```dosini
+[bar/...]
+...
+width = 90%:-10pt
+```
+
+This specifies a bar width of 90% minus 10 points. What exactly the percentage is relative to depends on the setting. For the bar width, it is relative to the width of the monitor.
+
+Both the percentage value and the [extent](#extent) value can also be specified on their own:
+
+```dosini
+width = 100%
+height = 12pt
+```
+
 ## Format tags
 
 Polybar has built-in support for basic [lemonbar tags](https://github.com/LemonBoy/bar#formatting).
@@ -247,9 +304,14 @@ black bg, white fg %{R} white bg, black fg
 Notice how the font tag uses a 1-based index, same as the `-font` property. See also [[Fonts]].
 
 ### Offset `%{O}`
+
+Inserts a gap of the specified size (can also be negative).
+
 ```
-%{O10} pushed 10 pixels to the right %{O-5} 5 pixels to the left
+%{O10} pushed 10 pixels to the right %{O-5pt} 5 points to the left
 ```
+
+The value specified can be any [extent](#extent) value.
 
 ### Action `%{A}`
 Actions handlers are defined using the following syntax: `%{A<button-index><colon><command><colon>}<inner-text>%{A}`

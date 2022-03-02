@@ -183,16 +183,16 @@ bottom = false
 ; the left and right block.
 fixed-center = true
 
-; Dimension defined as pixel value (e.g. 35) or percentage (e.g. 50%),
-; the percentage can optionally be extended with a pixel offset like so:
-; 50%:-10, this will result in a width or height of 50% minus 10 pixels
+; Width and height of the bar window.
+; Supports any percentage with offset.
+; For 'width', the percentage is relative to the monitor width and for 'height'
+relative to the monitor height
 width =
 height =
 
-; Offset defined as pixel value (e.g. 35) or percentage (e.g. 50%)
-; the percentage can optionally be extended with a pixel offset like so:
-; 50%:-10, this will result in an offset in the x or y direction 
-; of 50% minus 10 pixels
+; Offset the bar window in the x and/or y direction.
+; Supports any percentage with offset relative to the monitor width (offset-x)
+; or height (offset-y)
 offset-x = 0
 offset-y = 0
 
@@ -234,19 +234,19 @@ line-color = #f00
 ; the border is placed within this area. So you effectively only have the
 ; following horizontal space on the bar:
 ;   width - border-right-size - border-left-size
-; border-size can be defined as pixel value (e.g. 35) or percentage (e.g. 50%),
-; the percentage can optionally be extended with a pixel offset like so:
-; 50%:-10, this will result in 50% minus 10 pixels. The percentage is relative
-; to the monitor width or height depending on the border direction. 
+; border-size supports any percentage with offset.
+; For border-{left,right}-size, the percentage is relative to the monitor width
+; and for border-{top,bottom}-size, it is relative to the monitor height.
 border-size =
 border-color =
 
-; Number of spaces to add at the beginning/end of the bar
+; Padding (number of spaces, pixels, or points) to add at the beginning/end of
+; the bar
 ; Individual side values can be defined using:
 ;   padding-{left,right}
 padding = 0
 
-; Number of spaces to add before/after each module
+; Margin (number of spaces, pixels, or points) to add before/after each module
 ; Individual side values can be defined using:
 ;   module-margin-{left,right}
 module-margin = 0
@@ -327,7 +327,10 @@ tray-background = ${root.background}
 ; New in version 3.6.0
 tray-foreground = ${root.foreground}
 
-; Tray offset defined as pixel value (e.g. 35) or percentage (e.g. 50%)
+; Offset the tray in the x and/or y direction
+; Supports any percentage with offset
+; Percentages are relative to the monitor width or height for detached trays
+; and relative to the bar window (without borders) for non-detached tray.
 tray-offset-x = 0
 tray-offset-y = 0
 
@@ -393,10 +396,12 @@ cursor-scroll =
 [global/wm]
 ; Adjust the _NET_WM_STRUT_PARTIAL top value
 ;   Used for top aligned bars
+; Supports any percentage with offset relative to the monitor height
 margin-bottom = 0
 
 ; Adjust the _NET_WM_STRUT_PARTIAL bottom value
 ;   Used for bottom aligned bars
+; Supports any percentage with offset relative to the monitor height
 margin-top = 0
 ```
 
