@@ -24,6 +24,10 @@ fixed-values = true
 ; Spacing between entries
 ; Default: 2
 spacing = 4
+
+; Default: 90
+; New in version 3.6.0
+warn-percentage = 75
 ```
 
 ### Additional formatting
@@ -38,6 +42,16 @@ format-mounted = <label-mounted>
 ; Available tags:
 ;   <label-unmounted> (default)
 format-unmounted = <label-unmounted>
+
+; Format used when mountpoint %percentage_used% reaches warn-percentage
+; If not defined, format-mounted is used instead.
+; Available tags:
+;   <label-warn>
+;   <bar-free>
+;   <bar-used>
+;   <ramp-capacity>
+; New in version 3.6.0
+; format-warn = <label-warn>
 
 ; Available tokens:
 ;   %mountpoint%
@@ -56,6 +70,19 @@ label-mounted = %mountpoint%: %percentage_free%% of %total%
 ; Default: %mountpoint% is not mounted
 label-unmounted = %mountpoint%: not mounted
 label-unmounted-foreground = #55
+
+; Available tokens:
+;   %mountpoint%
+;   %type%
+;   %fsname%
+;   %percentage_free%
+;   %percentage_used%
+;   %total%
+;   %free%
+;   %used%
+; Default: %mountpoint% %percentage_free%%
+; New in version 3.6.0
+label-warn = %mountpoint%: WARNING
 ```
 
 If you want different customization per mountpoint, we suggest creating

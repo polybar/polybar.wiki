@@ -81,26 +81,33 @@ Multiple sections can be inherited by adding multiple space separated section
 names to the inherit key: `inherit = section1 section2`.
 
 ## File inclusion
-It is possible to include a file with pre-defined key-value pairs using:
+It is possible to include a file or all files in a directory with pre-defined
+key-value pairs using:
+
 ```dosini
-[section/base]
 include-file = /absolute/path/to/file
-```
-
-This will replace the `include-file` key with the contents of the file at
-`/absolute/path/to/file`.
-
-The `include-directory` key will include all files in the given directory
-(non-recursively) the same way as multiple `include-file` keys. Files are
-included in alphabetical order.
-
-```dosini
 include-directory = /absolute/path/to/directory
+; Relative paths are new in version 3.6.0
+include-file = relative/path/to/file
+include-directory = relative/path/to/directory
 ```
+
+This is equivalent to replacing the `include-file` directive with the contents
+of the file.
+
+The `include-directory` directive will include all files in the given directory
+(non-recursively) the same way as multiple `include-file` directives. Files are
+included in alphabetical order.
 
 **Note:** The files included that way can also contain further `include-file`
 and `include-directory` keys. Make sure that you do not create a cycle where a
 file includes itself directly or indirectly.
+
+Multiple include directives can be defined inside a section because they are not
+proper config keys.
+
+When specifying a relative path, the path is taken relative to the file where
+the include directive is defined. 
 
 ## Custom variables
 ```dosini
@@ -133,6 +140,10 @@ exec = ${root.myscript-command}
 ```
 
 ## Bar settings
+
+Each bar you want to display needs a so called "bar section".
+The bar section is defined as a config section that begins with `bar/` and is
+followed by the name of the bar.
 
 ***Note*** For configuring multiple monitors automatically see https://github.com/polybar/polybar/issues/763
 
@@ -196,13 +207,12 @@ foreground = #000
 background-0 = 
 
 ; Value used for drawing rounded corners
-; Note: This shouldn't be used together with border-size because the border 
-; doesn't get rounded. For this to work you may also need to enable 
-; pseudo-transparency or use a compositor like picom.
+; For this to work you may also need to enable pseudo-transparency or use a
+; compositor like picom.
 ; Individual values can be defined using:
 ;   radius-{top,bottom}
 ; or
-;   radius-{top,bottom}-{left,right}
+;   radius-{top,bottom}-{left,right} (New in version 3.6.0)
 ; Polybar always uses the most specific radius definition for each corner.
 radius = 0.0
 
@@ -297,7 +307,7 @@ tray-detached = false
 ; Tray icon max size
 tray-maxsize = 16
 
-; DEPRECATED! Since 3.3.0 the tray always uses pseudo-transparency
+; @deprecated Since 3.3.0 the tray always uses pseudo-transparency
 ; Enable pseudo transparency
 ; Will automatically be enabled if a fully transparent
 ; background color is defined using `tray-background`
@@ -308,6 +318,14 @@ tray-transparent = false
 ; By default the tray container will use the bar
 ; background color.
 tray-background = ${root.background}
+
+; Foreground color for the tray icons
+; This only gives a hint to the tray icon for its color, it will probably only
+; work for GTK3 icons (if at all) because it targets a non-standard part of the
+; system tray protocol by setting the _NET_SYSTEM_TRAY_COLORS atom on the tray
+; window.
+; New in version 3.6.0
+tray-foreground = ${root.foreground}
 
 ; Tray offset defined as pixel value (e.g. 35) or percentage (e.g. 50%)
 tray-offset-x = 0
@@ -325,9 +343,12 @@ tray-scale = 1.0
 ; Fixes the issue where the bar is being drawn
 ; on top of fullscreen window's
 ;
-; Currently supported WM's:
+; Currently supported values:
+;   generic (Moves the bar window above the first window in the window stack.
+;            Works in xmonad, may not work on other WMs)
+;           (New in version 3.6.0)
 ;   bspwm
-;   i3 (requires: `override-redirect = true`)
+;   i3 (requires `override-redirect = true`)
 ; wm-restack =
 
 ; Set a DPI values used when rendering text
@@ -351,6 +372,11 @@ scroll-down =
 double-click-left =
 double-click-middle =
 double-click-right =
+
+; If two clicks are received within this interval (ms), they are recognized as
+; a double click.
+; New in version 3.6.0
+double-click-interval = 400
 
 ; Requires polybar to be built with xcursor support (xcb-util-cursor)
 ; Possible values are:
@@ -408,4 +434,22 @@ format-offset =
 ; Enables pseudo-transparency for the bar
 ; If set to true the bar can be transparent without a compositor.
 pseudo-transparency = false
+```
+
+## Module Settings
+
+A module is defined as a config section that begins with `module/` and is
+followed by the name of the module (this can be different from the module type).
+
+```dosini
+; Defines a module named 'mymodule'
+[module/mymodule]
+; The type of this module
+; The wiki pages for the individual modules show the correct value for that module.
+type = ...
+
+; Hide the module by default
+; Default: false
+; New in version 3.6.0
+hidden = true
 ```

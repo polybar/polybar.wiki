@@ -1,7 +1,7 @@
 This module shows information about the specified network interface.
 
 **NOTE:** If you use both a wired and a wireless network, you need two module 
-definitions if you want both to be displayed.  For example:
+definitions if you want both to be displayed. For example:
 
 > ```ini
 > [module/wired-network]
@@ -21,6 +21,13 @@ type = internal/network
 ; interfaces on your machine with `ip link`
 ; Wireless interfaces often start with `wl` and ethernet interface with `eno` or `eth`
 interface = wlan1
+
+; If no interface is specified, polybar can detect an interface of the given type.
+; If multiple are found, it will prefer running interfaces and otherwise just
+; use the first one found.
+; Either 'wired' or 'wireless'
+; New in version 3.6.0
+interface-type = wireless
 
 ; Seconds to sleep between updates
 ; Default: 1
@@ -47,6 +54,12 @@ accumulate-stats = true
 ; an unknown state, even when they're running
 ; Default: false
 unknown-as-up = true
+
+; The unit used for displaying network speeds
+; For example if set to the empty string, a speed of 5 KB/s is displayed as 5 K
+; Default: B/s
+; New in version 3.6.0
+speed-unit = ''
 ```
 
 ### Additional formatting
@@ -74,7 +87,9 @@ format-packetloss = <animation-packetloss> <label-connected>
 ;   %signal%    [wireless]
 ;   %upspeed%   [wireless+wired]
 ;   %downspeed% [wireless+wired]
+;   %netspeed%  [wireless+wired] (%upspeed% + %downspeed%) (New in version 3.6.0)
 ;   %linkspeed% [wired]
+;   %mac%       [wireless+wired] (New in version 3.6.0)
 
 ; Default: %ifname% %local_ip%
 label-connected = %essid% %downspeed:9%

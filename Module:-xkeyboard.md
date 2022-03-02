@@ -25,7 +25,7 @@ format-spacing = 0
 ;   %name%
 ;   %number%
 ;   %icon%
-;   %variant%
+;   %variant% (New in version 3.6.0)
 ; Default: %layout%
 label-layout = %name%
 label-layout-padding = 2
@@ -39,8 +39,21 @@ label-layout-foreground = #000
 label-indicator = %name%
 
 ; layout-icon-[0-9]+ = layout;icon
+; layout-icon-[0-9]+ = layout;variant;icon (New in version 3.6.0)
 ; Assign each layout an icon that will be available as %icon% token for the
-; <label-layout> tag. The part before ';' will try to match %layout% value.
+; <label-layout> tag.
+; In the first configuration form, the `layout` will try to match %layout%
+; value ignoring the variant
+; In the second configuration form, 
+;     the `layout` will try to match %layout% value and the `variant` matches %variant%.
+;     the `variant` can be empty (layout;;icon) to match against a %layout%
+;                   with an empty %variant%
+;     the `variant` can be the wildcard '_' to match a %layout% and any variant. 
+;         This is equivalent to the first configuration form
+;     the `layout` cannot be empty (;variant;icon)
+;     the `layout` can be the wildcard '_' to match any %layout% with a
+;                  specific %variant%
+;     Do not use the wildcard '_' for both `layout` and `variant`
 layout-icon-default = some-icon
 layout-icon-0 = ch;C
 layout-icon-1 = us;U

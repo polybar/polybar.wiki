@@ -8,6 +8,10 @@ type = internal/memory
 ; Seconds to sleep between updates
 ; Default: 1
 interval = 3
+
+; Default: 90
+; New in version 3.6.0
+warn-percentage = 95
 ```
 
 ### Additional formatting
@@ -24,12 +28,27 @@ interval = 3
 ;   <ramp-swap-free>
 format = <label> <bar-used>
 
+; Format used when RAM reaches warn-percentage
+; If not defined, format is used instead.
+; Available tags:
+;   <label-warn>
+;   <bar-used>
+;   <bar-free>
+;   <ramp-used>
+;   <ramp-free>
+;   <bar-swap-used>
+;   <bar-swap-free>
+;   <ramp-swap-used>
+;   <ramp-swap-free>
+; New in version 3.6.0
+;format-warn = <label-warn>
+
 ; Available tokens:
 ;   %percentage_used% (default)
 ;   %percentage_free%
-;   %used%
-;   %free%
-;   %total%
+;   %used% (Switches between KiB, MiB, and GiB) (New in version 3.6.0)
+;   %free% (Switches between KiB, MiB, and GiB) (New in version 3.6.0)
+;   %total% (Switches between KiB, MiB, and GiB) (New in version 3.6.0)
 ;   %gb_used%
 ;   %gb_free%
 ;   %gb_total%
@@ -38,9 +57,9 @@ format = <label> <bar-used>
 ;   %mb_total%
 ;   %percentage_swap_used%
 ;   %percentage_swap_free%
-;   %swap_total%
-;   %swap_free%
-;   %swap_used%
+;   %swap_total% (Switches between KiB, MiB, and GiB) (New in version 3.6.0)
+;   %swap_free% (Switches between KiB, MiB, and GiB) (New in version 3.6.0)
+;   %swap_used% (Switches between KiB, MiB, and GiB) (New in version 3.6.0)
 ;   %gb_swap_total%
 ;   %gb_swap_free%
 ;   %gb_swap_used%
@@ -48,6 +67,32 @@ format = <label> <bar-used>
 ;   %mb_swap_free%
 ;   %mb_swap_used%
 label = RAM %gb_used%/%gb_free%
+
+; Available tokens:
+;   %percentage_used% (default)
+;   %percentage_free%
+;   %used% (Switches between KiB, MiB, and GiB) (New in version 3.6.0)
+;   %free% (Switches between KiB, MiB, and GiB) (New in version 3.6.0)
+;   %total% (Switches between KiB, MiB, and GiB) (New in version 3.6.0)
+;   %gb_used%
+;   %gb_free%
+;   %gb_total%
+;   %mb_used%
+;   %mb_free%
+;   %mb_total%
+;   %percentage_swap_used%
+;   %percentage_swap_free%
+;   %swap_total% (Switches between KiB, MiB, and GiB) (New in version 3.6.0)
+;   %swap_free% (Switches between KiB, MiB, and GiB) (New in version 3.6.0)
+;   %swap_used% (Switches between KiB, MiB, and GiB) (New in version 3.6.0)
+;   %gb_swap_total%
+;   %gb_swap_free%
+;   %gb_swap_used%
+;   %mb_swap_total%
+;   %mb_swap_free%
+;   %mb_swap_used%
+; New in version 3.6.0
+label-warn = RAM %gb_used%/%gb_free%
 
 ; Only applies if <bar-used> is used
 bar-used-indicator =

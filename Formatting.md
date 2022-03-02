@@ -124,12 +124,19 @@ bar-NAME-empty = x
 ```
 
 ### Ramp
-_TODO: Improve section_
+
+Ramps are used to display different things depending on some value reported by the module (e.g. volume):
+
 ```dosini
-ramp-NAME-0 = 🔈
-ramp-NAME-1 = 🔉
-ramp-NAME-2 = 🔊
+ramp-NAME-0 = A
+ramp-NAME-1 = B
+ramp-NAME-2 = C
 ```
+
+The first and last element are responsible for the edges of the range of values.
+For example if a module provides a percentage, `ramp-NAME-0 = A` will be displayed if that percentage is 0 (or lower if that is supported)
+and `ramp-NAME-2 = C` is used for values >= 100.
+The inside of the range is evenly distributed between the remaining ramp elements.
 
 Ramp entries are based on labels which means that you can define all properties that are available for a `<label>`, for example:
 ```dosini
@@ -148,20 +155,25 @@ ramp-NAME-1 = B
 ramp-NAME-2 = C
 ```
 
+#### Ramp Weights
+
+*New in version 3.6.0*
+
 Each ramp element also has a weight associated with it (defaults to `1`) which
 defines how much of the overall range, the element is assigned to:
 
 ```dosini
 ramp-NAME-0 = A
 ramp-NAME-1 = B
-ramp-NAME-1-weight = 8
-ramp-NAME-2 = C
+ramp-NAME-1-weight = 9
+ramp-NAME-2 = B
+ramp-NAME-3 = D
 ```
 
-Here, the first and last element have the default weight of `1` while the second element has weight `8`.
-This means for the first 10% of the ramp range, the first element is used, for
-the next 80%, the second element is used and for the last 10%, the last ramp
-element is used.
+Here, the first and last element are again responsible for the edges of the
+range. The second element has weight `9` and the third has the default weight
+`1`. This means for the first 90% of the ramp range the second element is used
+and for the remaining 10%, the third element is used.
 
 ### Animation
 _TODO: Improve section_

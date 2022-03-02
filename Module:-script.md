@@ -31,6 +31,7 @@ tail = true
 interval = 90
 
 ; Set environment variables in the 'exec' script
+; New in version 3.6.0
 ; env-NAME = VALUE
 ; env-FOO = BAR
 ```
@@ -38,17 +39,30 @@ interval = 90
 ### Additional formatting
 ```ini
 ; Available tags:
-;   <output> - deprecated
 ;   <label> (default)
 format = <label>
 format-background = #999
 format-foreground = #000
 format-padding = 4
 
+; Format used when the `exec` command returns with a non-zero exit code 
+; Only used with `tail = false`
+; If not defined, format is used instead.
+; Available tags:
+;   <label-fail>
+; New in version 3.6.0
+; format-fail = <label-fail>
+
 ; Available tokens:
 ;   %output%
 ; Default: %output%
 label = %output:0:15:...%
+
+; Available tokens:
+;   %output%
+; Default: %output%
+; New in version 3.6.0
+label-fail = %output:0:15:...%
 
 ; Available tokens:
 ;   %counter%

@@ -6,7 +6,13 @@ This module shows information about the battery.
 type = internal/battery
 
 ; This is useful in case the battery never reports 100% charge
+; Default: 100
 full-at = 99
+
+; format-low once this charge percentage is reached
+; Default: 10
+; New in version 3.6.0
+low-at = 5
 
 ; Use the following command to list batteries and adapters:
 ; $ ls -1 /sys/class/power_supply/
@@ -52,6 +58,16 @@ format-discharging = <ramp-capacity> <label-discharging>
 ;   <ramp-capacity>
 ;format-full = <ramp-capacity> <label-full>
 
+; Format used when battery level drops to low-at
+; If not defined, format-discharging is used instead.
+; Available tags:
+;   <label-low>
+;   <animation-low>
+;   <bar-capacity>
+;   <ramp-capacity>
+; New in version 3.6.0
+;format-low = <label-low> <animation-low>
+
 ; Available tokens:
 ;   %percentage% (default) - is set to 100 if full-at is reached
 ;   %percentage_raw%
@@ -70,6 +86,14 @@ label-discharging = Discharging %percentage%%
 ;   %percentage% (default) - is set to 100 if full-at is reached
 ;   %percentage_raw%
 label-full = Fully charged
+
+; Available tokens:
+;   %percentage% (default) - is set to 100 if full-at is reached
+;   %percentage_raw%
+;   %time%
+;   %consumption% (shows current discharge rate in watts)
+; New in version 3.6.0
+label-low = BATTERY LOW
 
 ; Only applies if <ramp-capacity> is used
 ramp-capacity-0 = 
@@ -98,6 +122,13 @@ animation-discharging-3 = 
 animation-discharging-4 = 
 ; Framerate in milliseconds
 animation-discharging-framerate = 500
+
+; Only applies if <animation-low> is used
+; New in version 3.6.0
+animation-low-0 = !
+animation-low-1 = 
+; Framerate in milliseconds
+animation-discharging-framerate = 200
 ```
 
 

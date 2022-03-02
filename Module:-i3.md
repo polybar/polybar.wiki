@@ -34,6 +34,13 @@ type = internal/i3
 ; Default: false
 pin-workspaces = true
 
+; Show urgent workspaces regardless of whether the workspace is actuall hidden 
+; by pin-workspaces.
+;
+; Default: false
+; New in version 3.6.0
+show-urgent = true
+
 ; This will split the workspace name on ':'
 ; Default: false
 strip-wsnumbers = true

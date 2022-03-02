@@ -193,3 +193,22 @@ If you have installed polybar using a package manager, the package manager will 
 If you have manually compiled and installed polybar, go into the `build` folder where you originally ran `make install`. There you can run `sudo make uninstall` to remove all installed files from your system.
 
 **Warning:** `make uninstall` will try to delete all files listed in the `install_manifest.txt` file inside your `build` folder. Make sure you first check that it won't delete any important files.
+
+## CMake Options
+
+*New in version 3.6.0*
+
+Polybar provides a bunch of cmake options to configure which and how components are compiled.
+
+| Flag                | Default     | Effect |
+|:--------------------|:------------|:-------|
+| `BUILD_POLYBAR`     | `ON`        | Builds the `polybar` executable |
+| `BUILD_POLYBAR_MSG` | `ON`        | Builds the `polybar-msg` executable |
+| `BUILD_TESTS`       | `OFF`       | Builds the test suite |
+| `BUILD_DOC`         | `ON`        | Builds the documentation |
+| `BUILD_DOC_HTML`    | `BUILD_DOC` | Builds the html documentation (depends on `BUILD_DOC`) |
+| `BUILD_DOC_MAN`     | `BUILD_DOC` | Builds the manpages (depends on `BUILD_DOC`) |
+| `BUILD_CONFIG`      | `ON`        | Generates the default config |
+| `BUILD_SHELL`       | `ON`        | Generates shell completion files |
+| `DISABLE_ALL`       | `OFF`       | Disables all above targets by default. Individual targets can still be enabled explicitly |
+| `POLYBAR_FLAGS`     | `''`        | Pass additional flags to the compiler and linker |

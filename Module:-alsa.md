@@ -89,4 +89,9 @@ ramp-volume-2 = 🔊
 ; Only applies if <ramp-volume> is used
 ramp-headphones-0 = 
 ramp-headphones-1 = 
+
+; Right and Middle click
+; New in version 3.6.0
+; click-right =
+; click-middle = 
 ```

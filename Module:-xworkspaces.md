@@ -6,7 +6,7 @@ Things to be done:
 
 This module displays EWMH desktops configured by the window manager.
 
-**NOTE**: Requires a EWMH compatible window manager.
+**NOTE**: Requires a [EWMH](https://specifications.freedesktop.org/wm-spec/wm-spec-latest.html) compatible window manager.
 In particular, certain atoms need to be available on your root window (you can check this with `xprop -root <ATOM>`).
 Not all atoms are required, but functionality may be limited if some of them are not supported:
 
@@ -36,6 +36,11 @@ enable-click = false
 ; Create scroll handlers used to cycle desktops
 ; Default: true
 enable-scroll = false
+
+; Reverse the scroll direction
+; Default: false
+; New in version 3.6.0
+reverse-scroll = true
 ```
 
 ### Additional formatting
@@ -67,6 +72,7 @@ label-monitor = %name%
 ;   %name%
 ;   %icon%
 ;   %index%
+;   %nwin% (New in version 3.6.0)
 ; Default: %icon% %name%
 label-active = %icon% %name%
 label-active-foreground = #ffffff
@@ -78,6 +84,7 @@ label-active-padding = 4
 ;   %name%
 ;   %icon%
 ;   %index%
+;   %nwin% (New in version 3.6.0)
 ; Default: %icon% %name%
 label-occupied = %icon%
 label-occupied-underline = #555555
@@ -86,6 +93,7 @@ label-occupied-underline = #555555
 ;   %name%
 ;   %icon%
 ;   %index%
+;   %nwin% (New in version 3.6.0)
 ; Default: %icon% %name%
 label-urgent = %icon%
 label-urgent-foreground = #000000
@@ -97,6 +105,7 @@ label-urgent-padding = 4
 ;   %name%
 ;   %icon%
 ;   %index%
+;   %nwin% (New in version 3.6.0)
 ; Default: %icon% %name%
 label-empty = %icon%
 label-empty-foreground = #55

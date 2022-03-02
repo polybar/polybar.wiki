@@ -8,6 +8,10 @@ type = internal/cpu
 ; Seconds to sleep between updates
 ; Default: 1
 interval = 0.5
+
+; Default: 80
+; New in version 3.6.0
+warn-percentage = 95
 ```
 
 ### Additional formatting
@@ -19,12 +23,30 @@ interval = 0.5
 ;   <ramp-coreload>
 format = <label> <ramp-coreload>
 
+; Format used when average CPU load (same as %percentage%) reaches warn-percentage
+; If not defined, format is used instead.
+; Available tags:
+;   <label-warn>
+;   <bar-load>
+;   <ramp-load>
+;   <ramp-coreload>
+; New in version 3.6.0
+; format-warn = <label-warn>
+
 ; Available tokens:
 ;   %percentage% (default) - total cpu load averaged over all cores
 ;   %percentage-sum% - Cumulative load on all cores
 ;   %percentage-cores% - load percentage for each core
 ;   %percentage-core[1-9]% - load percentage for specific core
 label = CPU %percentage%%
+
+; Available tokens:
+;   %percentage% (default) - total cpu load averaged over all cores
+;   %percentage-sum% - Cumulative load on all cores
+;   %percentage-cores% - load percentage for each core
+;   %percentage-core[1-9]% - load percentage for specific core
+; New in version 3.6.0
+label-warn = CPU %percentage%%
 
 ; Spacing between individual per-core ramps
 ramp-coreload-spacing = 1

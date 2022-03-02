@@ -1,11 +1,5 @@
 Make sure you read the [Configuration wiki page](/polybar/polybar/wiki/Configuration) on how to define the list of fonts to use.
 
-The sample config shipped with polybar uses the the following fonts by default: xorg's misc-fixed, [Unifont](https://unifoundry.com/unifont/index.html), and [siji](https://github.com/stark/siji).
-Siji on debian-based system won't work right away after you install it with their script, you need to make sure to run `sudo dpkg-reconfigure fontconfig-config` and enable bitmap fonts.
-On Ubuntu even that command doesn't work and you have to manually `sudo rm /etc/fonts/conf.d/70-no-bitmaps.conf && fc-cache`.
-
-In the example configurations in this wiki we try to use icons from siji or unifont or we use emojis (provided by for example Noto Color Emoji). If you find icons that are neither emojis nor from these fonts, please let us know.
-
 ## Fonts
 If you don't explicitly set the font-index for a tag, the bar will iterate the font list and pick the first one that is able to draw the character. [Read more on the wiki page about Formatting](https://github.com/polybar/polybar/wiki/Formatting) and about what tags allow you to define a specific font index.
 
@@ -107,6 +101,23 @@ You might get better results for some fonts if you turn off antialiasing:
 ```dosini
 font-0 = "myfont:antialias=false"
 ```
+
+### Bitmap Fonts
+
+Some icon fonts are bitmap fonts, which may be disabled in your distro (e.g.
+Debian-based distros).
+
+On Debian-based systems, bitmap fonts can be enabled by running
+
+```sh
+sudo dpkg-reconfigure fontconfig-config
+```
+
+And enabling bitmap fonts in the dialog.
+
+If that doesn't work or on other distros by deleting the file
+`/etc/fonts/conf.d/70-no-bitmaps.conf` and running `fc-cache` afterwards to
+reload the font cache.
 
 ### Icon Fonts
 Icons can be provided in the form of text characters. Popular icon fonts include:

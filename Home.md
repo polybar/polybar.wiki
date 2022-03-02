@@ -1,33 +1,39 @@
 ## Where to start
 
-To get started, you need to create a configuration file in 
-`~/.config/polybar/config.ini`.
+For a normal installation, polybar will install the default config to
+`/etc/polybar/config.ini`.
+This config file should be usable out-of-the-box by simply running in your terminal:
 
-The config file requires a [bar section](https://github.com/polybar/polybar/wiki/Configuration#bar-settings) for each
-bar you want to define.
-Each module also has its own section and can be added to `modules-left`,
-`modules-center` or `modules-right` in the bar section to have it display on
-that bar.
+```sh
+polybar
+```
 
-See the [Configuration wiki page](https://github.com/polybar/polybar/wiki/Configuration) for more details on how to configure the bar.
+[![](https://raw.githubusercontent.com/polybar/polybar/master/doc/_static/default.png)](https://raw.githubusercontent.com/polybar/polybar/master/doc/_static/default.png)
 
-Polybar also installs a sample configuration file either at 
-`/usr/share/doc/polybar/examples/config.ini` or `/usr/local/share/doc/polybar/examples/config.ini`.
-It showcases many of polybar's built-in modules and configuration options.
-The name of the bar in that file is `example`.
+**Note:** If you have already created your own config in your home directory,
+polybar will load that.
 
-The sample configuration will likely not be completely functional out of the
-box. 
-It requires very specific [fonts](Fonts) and it may not have the right names for
-your network interfaces or battery.
-It is meant to be a starting point and to showcase the different configuration
-options, not as a ready to use config.
+To get started with your own customization, you need to create a configuration
+file in `~/.config/polybar/config.ini`.
 
-[![](https://u.teknik.io/x32YI.png)](https://u.teknik.io/x32YI.png)
+You can copy the default config from `/etc/polybar/config.ini` or start from
+scratch.
+
+The config file requires a [bar
+section](https://github.com/polybar/polybar/wiki/Configuration#bar-settings)
+for each bar you want to define.
+Each module also has its own [module
+section](https://github.com/polybar/polybar/wiki/Configuration#module-settings)
+and can be added to `modules-left`, `modules-center` or `modules-right` in the
+bar section to have it display on that bar.
+
+See the [Configuration wiki
+page](https://github.com/polybar/polybar/wiki/Configuration) for more details
+on how to configure the bar.
 
 ## Running the app
 ```
-Usage: polybar [OPTION]... BAR
+Usage: polybar [OPTION]... [BAR]
 
   -h, --help                   Display this help and exit
   -v, --version                Display build details and exit
@@ -44,12 +50,21 @@ Usage: polybar [OPTION]... BAR
   -p, --png=FILE               Save png snapshot to FILE after running for 3 seconds
 ```
 
-By default polybar will load the config file from `~/.config/polybar/config.ini`, so the following command will load the bar defined in the `[bar/example]` section:
+*Also see `man 1 polybar`.*
 
-```
-polybar example
-```
+By default, polybar will load the config file from
+`~/.config/polybar/config.ini`, `/etc/xdg/polybar/config.ini`, or
+`/etc/polybar/config.ini` depending on which it finds first.
 
+If you do not specify the name of the bar and your config file only contains a
+single bar, polybar will display that bar.
+Otherwise you have to explicitly specify bar name.
+For example the following command is used to display the bar defined in the
+`[bar/mybar]` section in the config.
+
+```sh
+polybar mybar
+```
 
 ## Launching the bar in your wm's bootstrap routine
 
@@ -58,9 +73,10 @@ Create an executable file containing the startup logic, for example `$HOME/.conf
 #!/usr/bin/env bash
 
 # Terminate already running bar instances
-killall -q polybar
-# If all your bars have ipc enabled, you can also use 
-# polybar-msg cmd quit
+# If all your bars have ipc enabled, you can use 
+polybar-msg cmd quit
+# Otherwise you can use the nuclear option:
+# killall -q polybar
 
 # Launch bar1 and bar2
 echo "---" | tee -a /tmp/polybar1.log /tmp/polybar2.log
