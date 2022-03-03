@@ -34,7 +34,7 @@ type = internal/i3
 ; Default: false
 pin-workspaces = true
 
-; Show urgent workspaces regardless of whether the workspace is actuall hidden 
+; Show urgent workspaces regardless of whether the workspace is actually hidden 
 ; by pin-workspaces.
 ;
 ; Default: false
