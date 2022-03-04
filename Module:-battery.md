@@ -127,8 +127,6 @@ animation-discharging-framerate = 500
 ; New in version 3.6.0
 animation-low-0 = !
 animation-low-1 = 
-; Framerate in milliseconds
-animation-discharging-framerate = 200
 ```
 
 
