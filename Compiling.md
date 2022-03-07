@@ -1,4 +1,4 @@
-Please [report any problems](https://github.com/polybar/polybar/issues/new?template=build.md) 
+Please [report any problems](https://github.com/polybar/polybar/discussions/categories/build-support) 
 you run into when building the project.
 
 Click [here](/polybar/polybar#getting-started) to check if polybar was already 
