@@ -1,6 +1,3 @@
-Inter-process-messaging
-=======================
-
 Polybar supports controlling parts of the bar and its modules from the outside
 through inter-process-messaging (IPC).
 
