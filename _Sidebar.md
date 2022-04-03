@@ -9,10 +9,11 @@
 - 💬 [Inter process messaging](https://polybar.readthedocs.io/en/stable/user/ipc.html)
 - 🤫 [Known Issues](./Known-Issues)
 - 📦 [Packaging Polybar](https://polybar.readthedocs.io/en/latest/dev/packaging.html)
-- For Developers:
+- [For Developers](https://polybar.readthedocs.io/en/latest/dev/getting-started.html):
     * 📚 [Release Guidelines](https://polybar.readthedocs.io/en/latest/dev/release-workflow.html)
-    * 🎨 [Style Guide](./Style-Guide)
-    * 🧪 [Testing](./Testing)
+    * 🎨 [Style Guide](https://polybar.readthedocs.io/en/latest/dev/style-guide.html)
+    * 🧪 [Testing](https://polybar.readthedocs.io/en/latest/dev/testing.html)
+    * 🐧 [Distro Specific Setup](./Distro-Specific-Setup)
 - Modules:
     * [alsa](./Module:-alsa)
     * [backlight](./Module:-backlight)
