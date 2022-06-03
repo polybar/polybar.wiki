@@ -186,7 +186,7 @@ fixed-center = true
 ; Width and height of the bar window.
 ; Supports any percentage with offset.
 ; For 'width', the percentage is relative to the monitor width and for 'height'
-relative to the monitor height
+; relative to the monitor height
 width =
 height =
 
