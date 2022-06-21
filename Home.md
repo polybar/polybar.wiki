@@ -2,7 +2,7 @@
 
 For a normal installation, polybar will install the default config to
 `/etc/polybar/config.ini`.
-This config file should be usable out-of-the-box by simply running in your terminal:
+This config file should be usable out-of-the-box by simply running in your terminal::::
 
 ```sh
 polybar
