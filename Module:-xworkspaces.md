@@ -16,6 +16,8 @@ Not all atoms are required, but functionality may be limited if some of them are
 * `_NET_DESKTOP_NAMES`: `%name%`
 * `_NET_DESKTOP_VIEWPORT`: `pin-workspaces = true`
 
+In addition, for `label-occupied`, the `_NET_WM_DESKTOP` atom needs to be set on all windows.
+
 You can check which atoms your window manager supports by running `xprop -root _NET_SUPPORTED`.
 
 ### Basic settings
