@@ -28,7 +28,7 @@ and can be added to `modules-left`, `modules-center` or `modules-right` in the
 bar section to have it display on that bar.
 
 See the [Configuration wiki
-page](https://tracker.iplocation.net/iwsr/) for more details
+page](https://github.com/polybar/polybar/wiki/Configuration) for more details
 on how to configure the bar.
 
 ## Running the app
