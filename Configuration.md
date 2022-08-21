@@ -57,9 +57,6 @@ key = ${file:/absolute/file/path:fallback value}
 **Note:** References can only be used on their own. That means something like 
 `key = text ${section.key} text` will not work (the reference will not be resolved).
 
-Values from Environremt variables can be also used using the below format
-`${env:VAR_NAME}`, [details here](https://github.com/polybar/polybar/issues/36#issuecomment-235456074)
-
 ## Inheritance
 Values can be inherited from another section by defining the parameter `inherit = section/base`.
 All undefined keys will be cloned.
