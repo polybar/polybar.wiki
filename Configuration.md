@@ -148,6 +148,7 @@ followed by the name of the bar.
 ***Note*** For configuring multiple monitors automatically see https://github.com/polybar/polybar/issues/763
 
 ```dosini
+; Defines a bar called 'mybar'
 [bar/mybar]
 ; Use either of the following command to list available outputs:
 ; $ polybar -M | cut -d ':' -f 1
@@ -446,11 +447,13 @@ pseudo-transparency = false
 A module is defined as a config section that begins with `module/` and is
 followed by the name of the module (this can be different from the module type).
 
+For a module to show up on your bar, you need to place it by adding its name to the `modules-left`, `modules-center`, or `modules-right` settings in the bar section.
+
 ```dosini
 ; Defines a module named 'mymodule'
 [module/mymodule]
 ; The type of this module
-; The wiki pages for the individual modules show the correct value for that module.
+; The wiki pages for the individual modules show the correct values for each module.
 type = ...
 
 ; Hide the module by default
