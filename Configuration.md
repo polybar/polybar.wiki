@@ -1,6 +1,7 @@
-The parameters below are using the default values unless stated otherwise. If the key is undefined (commented out) or its value is empty, it means there is no default value for the given parameter.
+The parameters on **this page** are using the default values unless stated otherwise.
+If the key is undefined (commented out) or its value is empty, it means there is no default value for the given parameter.
 
-## Syntax and Domain Specific Language
+## Configuration Syntax
 The configuration uses the [INI file
 format](https://en.wikipedia.org/wiki/INI_file), the full specification can be
 found [here](https://polybar.readthedocs.io/en/stable/man/polybar.5.html).
@@ -393,6 +394,11 @@ cursor-scroll =
 
 
 ## Global WM settings
+
+Tells the window manager to add extra space below (with `margin-bottom` for top
+bars) or above (with `margin-top` for bottom bars) the bar window.
+Whether these settings do anything, heavily depends on your window manager.
+
 ```dosini
 [global/wm]
 ; Adjust the _NET_WM_STRUT_PARTIAL top value
@@ -416,7 +422,7 @@ throttle-output-for = 10
 ; @deprecated The setting is ignored since 3.5.0
 throttle-input-for = 30
 
-; Reload upon receiving XCB_RANDR_SCREEN_CHANGE_NOTIFY events
+; Reload when the screen configuration changes (XCB_RANDR_SCREEN_CHANGE_NOTIFY event)
 screenchange-reload = false
 
 ; Compositing operators
