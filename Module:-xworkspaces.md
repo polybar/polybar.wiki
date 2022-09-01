@@ -50,10 +50,11 @@ reverse-scroll = true
 ### Additional formatting
 ```ini
 ; icon-[0-9]+ = <desktop-name>;<icon>
+; Map desktop names to some icon. The icon is then available in the %icon% token
 ; NOTE: The desktop name needs to match the name configured by the WM
-; You can get a list of the defined desktops using:
+; You can get a list of the defined desktop names using:
 ; $ xprop -root _NET_DESKTOP_NAMES
-; Note: Neither <desktop-name> nor <icon> can contain a semicolon (;)
+; NOTE: Neither <desktop-name> nor <icon> can contain a semicolon (;)
 icon-0 = code;♚
 icon-1 = office;♛
 icon-2 = graphics;♜
