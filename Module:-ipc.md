@@ -59,7 +59,7 @@ hook-0 = echo foobar
 hook-1 = date +%s
 hook-2 = whoami
 initial = 1
-click-left = "#demo.hook.0"
-click-right = "#demo.hook.1"
-double-click-left = "#demo.hook.2"
+click-left = "#demo.hook.1"
+click-right = "#demo.hook.2"
+double-click-left = "#demo.hook.3"
 ```
