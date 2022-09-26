@@ -38,7 +38,7 @@ format = <label>
 
 ; Available tokens:
 ;   %percentage% (default)
-label = %percentage%
+label = %percentage%%
 
 ; Only applies if <ramp> is used
 ramp-0 = 🌕
