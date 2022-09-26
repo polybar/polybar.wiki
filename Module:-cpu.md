@@ -38,7 +38,7 @@ format = <label> <ramp-coreload>
 ;   %percentage-sum% - Cumulative load on all cores
 ;   %percentage-cores% - load percentage for each core
 ;   %percentage-core[1-9]% - load percentage for specific core
-label = CPU %percentage%%
+label = CPU %percentage%
 
 ; Available tokens:
 ;   %percentage% (default) - total cpu load averaged over all cores
@@ -46,7 +46,7 @@ label = CPU %percentage%%
 ;   %percentage-cores% - load percentage for each core
 ;   %percentage-core[1-9]% - load percentage for specific core
 ; New in version 3.6.0
-label-warn = CPU %percentage%%
+label-warn = CPU %percentage%
 
 ; Spacing (number of spaces, pixels, points) between individual per-core ramps
 ramp-coreload-spacing = 1
