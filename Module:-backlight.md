@@ -1,4 +1,15 @@
-This module shows information about the current monitor backlight setting.
+This module shows information about the current monitor brightness setting.
+
+The values for that are read from files in the `/sys/class/backlight/` folder.
+Every folder in `/sys/class/backlight/` represents one backlight in your system
+(many desktops will have no backlights at all) and in that subfolder, the
+module will use the files `brightness`, `actual_brightness`, and
+`max_brightness` to determine the current brightness.
+
+Depending on your device, you may have better results using either the
+`brightness` or `actual_brightness` file over the other.
+It may even be the case that one of the two never holds the correct values.
+This can be controlled using the `use-actual-brightness` setting.
 
 ### Basic settings
 ```ini
@@ -53,3 +64,7 @@ bar-indicator = |
 bar-fill = ─
 bar-empty = ─
 ```
+
+### References
+
+* [Kernel Documentation for `/sys/class/backlight/`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/Documentation/ABI/stable/sysfs-class-backlight)
