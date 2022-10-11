@@ -93,11 +93,11 @@ format-packetloss = <animation-packetloss> <label-connected>
 
 ; Default: %ifname% %local_ip%
 label-connected = %essid% %downspeed:9%
-label-connected-foreground = #eefafafa
+label-connected-foreground = #eefafa
 
 ; Default: (none)
 label-disconnected = not connected
-label-disconnected-foreground = #66ffffff
+label-disconnected-foreground = #66ffff
 
 ; Default: (none)
 ;label-packetloss = %essid%
