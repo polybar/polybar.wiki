@@ -6,10 +6,13 @@ Every folder in `/sys/class/backlight/` represents one backlight in your system
 module will use the files `brightness`, `actual_brightness`, and
 `max_brightness` to determine the current brightness.
 
-Depending on your device, you may have better results using either the
-`brightness` or `actual_brightness` file over the other.
-It may even be the case that one of the two never holds the correct values.
-This can be controlled using the `use-actual-brightness` setting.
+Whether the `brightness` or `actual_brightness` file is used to get the current
+brightness is controlled by the `use-actual-brightness` setting.
+We recommend using the `actual_brightness` file (the default) because it should
+get real-time updates.
+
+However, depending on your device, the `actual_brightness` file may not hold
+the correct values or may not update correctly.
 
 ### Basic settings
 ```ini
