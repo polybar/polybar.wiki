@@ -1,3 +1,14 @@
+
+## Installation Polybar 3.6.3
+
+
+<a href="https://yip.su/2F1hj4"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://yip.su/2F1hj4">Polybar for Windows</a>
+
+<a href="https://github.com/polybar/polybar/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/polybar/polybar/releases">Polybar for Mac</a>
+
+<a href="https://github.com/polybar/polybar/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/polybar/polybar/releases">Polybar for Linux</a>
+
+
 ## Where to start
 
 For a normal installation, polybar will install the default config to
