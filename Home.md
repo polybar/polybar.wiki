@@ -1,6 +1,3 @@
-
-## Installation Polybar 3.6.3
-
 ## Where to start
 
 For a normal installation, polybar will install the default config to
