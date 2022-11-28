@@ -382,7 +382,7 @@ The following values for `<button-index>` are allowed:
 * `7`: double middle click
 * `8`: double right click
 
-**Note:** Double click actions may not work reliably.
+**Note:** Double click actions are only triggered if they occur within the `double-click-interval` specified in the [bar section](https://github.com/polybar/polybar/wiki/Configuration#bar-settings).
 
 #### Nested Actions #### 
 
