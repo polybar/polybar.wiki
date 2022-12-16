@@ -73,6 +73,7 @@ format = <label-state>
 ; Default: %name%
 label-monitor = %name%
 
+; Used for the currently selected workspaces
 ; Available tokens:
 ;   %name%
 ;   %icon%
@@ -85,6 +86,7 @@ label-active-background = #3f3f3f
 label-active-underline = #fba922
 label-active-padding = 4
 
+; Used for workspaces at least one window
 ; Available tokens:
 ;   %name%
 ;   %icon%
@@ -94,6 +96,8 @@ label-active-padding = 4
 label-occupied = %icon%
 label-occupied-underline = #555555
 
+; Used for workspaces containing a window that is demanding attention (has the
+; urgent bit set)
 ; Available tokens:
 ;   %name%
 ;   %icon%
@@ -106,6 +110,7 @@ label-urgent-background = #bd2c40
 label-urgent-underline = #9b0a20
 label-urgent-padding = 4
 
+; Used for workspaces without windows
 ; Available tokens:
 ;   %name%
 ;   %icon%
