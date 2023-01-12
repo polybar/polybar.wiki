@@ -82,7 +82,7 @@ label-unmounted-foreground = #55
 ;   %used%
 ; Default: %mountpoint% %percentage_free%%
 ; New in version 3.6.0
-label-warn = %mountpoint%: WARNING
+; label-warn = %mountpoint%: WARNING
 ```
 
 If you want different customization per mountpoint, we suggest creating
