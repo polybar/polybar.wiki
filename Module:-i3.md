@@ -1,6 +1,7 @@
 This module uses the i3 ipc to display information about workspaces and active mode.
 
-**NOTE**: Requires the project to be built with i3 support; Check for `+i3` in `polybar -vvv`
+**NOTE**: Requires the project to be built with i3 support; Check for `+i3` in `polybar -vvv`.
+The module also requires the `i3` executable to be on the `PATH`.
 
 ### Accessible workspace cycling
 
