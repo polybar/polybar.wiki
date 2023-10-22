@@ -1,4 +1,4 @@
-This module lets you define hooks to be triggered when a matching ipc [action](https://polybar.readthedocs.io/en/stable/user/actions.html#custom-ipc) is received.
+This module lets you define hooks to be triggered when a matching ipc [action](https://polybar.readthedocs.io/user/actions.html#custom-ipc) is received.
 The hook will execute its defined shell command and the output from it will be printed as the module content.
 
 ```sh

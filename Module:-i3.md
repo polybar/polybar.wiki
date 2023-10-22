@@ -7,7 +7,7 @@ The module also requires the `i3` executable to be on the `PATH`.
 
 You are able to define fallback click handlers for the whole bar window. Using those you could cycle your workspaces by scrolling anywhere on the bar (except existing areas setup for the same button). You should probably disable scrolling for the module (`enable-scroll = false`) if you are using this method.
 
-The i3 module supports the `next` and `prev` [actions](https://polybar.readthedocs.io/en/stable/user/actions.html) and will send the correct commands to i3 to change the current workspace. 
+The i3 module supports the `next` and `prev` [actions](https://polybar.readthedocs.io/user/actions.html) and will send the correct commands to i3 to change the current workspace. 
 
 **Note:** You will need to have an i3 module in your bar for this to work.
 

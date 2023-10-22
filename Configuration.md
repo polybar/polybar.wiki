@@ -4,7 +4,7 @@ If the key is undefined (commented out) or its value is empty, it means there is
 ## Configuration Syntax
 The configuration uses the [INI file
 format](https://en.wikipedia.org/wiki/INI_file), the full specification can be
-found [here](https://polybar.readthedocs.io/en/stable/man/polybar.5.html).
+found [here](https://polybar.readthedocs.io/man/polybar.5.html).
 
 ```dosini
 [section/name]

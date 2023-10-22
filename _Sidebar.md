@@ -3,10 +3,10 @@
     * ⚙️ [Configuration](./Configuration)
     * 🎨 [Formatting](./Formatting)
     * 🗛 [Fonts](./Fonts)
-    * 💥 [Actions](https://polybar.readthedocs.io/en/stable/user/actions.html)
+    * 💥 [Actions](https://polybar.readthedocs.io/user/actions.html)
     * 🏗️ [Compiling](./Compiling)
     * 🔧 [Debugging your Config](./Debugging-your-Config)
-- 💬 [Inter process messaging](https://polybar.readthedocs.io/en/stable/user/ipc.html)
+- 💬 [Inter process messaging](https://polybar.readthedocs.io/user/ipc.html)
 - 🤫 [Known Issues](./Known-Issues)
 - 📦 [Packaging Polybar](https://polybar.readthedocs.io/en/latest/dev/packaging.html)
 - [For Developers](https://polybar.readthedocs.io/en/latest/dev/getting-started.html):
