@@ -164,7 +164,7 @@ mkdir build
 cd build
 cmake ..
 make -j$(nproc)
-# Optional. This will install the polybar executable in /usr/local/bin
+# Optional. This will install the polybar executable in /usr/bin
 sudo make install
 ```
 

@@ -146,6 +146,9 @@ Each bar you want to display needs a so called "bar section".
 The bar section is defined as a config section that begins with `bar/` and is
 followed by the name of the bar.
 
+Configuring the tray through the bar section is deprecated in favor of the new
+[tray module](https://polybar.readthedocs.io/user/modules/tray.html).
+
 ***Note*** For configuring multiple monitors automatically see https://github.com/polybar/polybar/issues/763
 
 ```dosini
@@ -291,6 +294,7 @@ wm-name =
 ; Expects a valid libc locale, for example: sv_SE.UTF-8
 locale = 
 
+; @deprecated in favor of new tray module since version 3.7.0
 ; Position of the system tray window
 ; If empty or undefined, tray support will be disabled
 ; NOTE: A center aligned tray will cover center aligned modules
@@ -302,10 +306,12 @@ locale =
 ;   none
 tray-position =
 
+; @deprecated in favor of new tray module since version 3.7.0
 ; If true, the bar will not shift its
 ; contents when the tray changes
 tray-detached = false
 
+; @deprecated in favor of new tray module since version 3.7.0
 ; Tray icon max size
 tray-maxsize = 16
 
@@ -315,12 +321,14 @@ tray-maxsize = 16
 ; background color is defined using `tray-background`
 tray-transparent = false
 
+; @deprecated in favor of new tray module since version 3.7.0
 ; Background color for the tray container 
 ; ARGB color (e.g. #f00, #ff992a, #ddff1023)
 ; By default the tray container will use the bar
 ; background color.
 tray-background = ${root.background}
 
+; @deprecated in favor of new tray module since version 3.7.0
 ; Foreground color for the tray icons
 ; This only gives a hint to the tray icon for its color, it will probably only
 ; work for GTK3 icons (if at all) because it targets a non-standard part of the
@@ -329,6 +337,7 @@ tray-background = ${root.background}
 ; New in version 3.6.0
 tray-foreground = ${root.foreground}
 
+; @deprecated in favor of new tray module since version 3.7.0
 ; Offset the tray in the x and/or y direction
 ; Supports any percentage with offset
 ; Percentages are relative to the monitor width or height for detached trays
@@ -336,9 +345,11 @@ tray-foreground = ${root.foreground}
 tray-offset-x = 0
 tray-offset-y = 0
 
+; @deprecated in favor of new tray module since version 3.7.0
 ; Pad the sides of each tray icon
 tray-padding = 0
 
+; @deprecated in favor of new tray module since version 3.7.0
 ; Scale factor for tray clients
 tray-scale = 1.0
 
@@ -349,12 +360,26 @@ tray-scale = 1.0
 ; on top of fullscreen window's
 ;
 ; Currently supported values:
-;   generic (Moves the bar window above the first window in the window stack.
-;            Works in xmonad, may not work on other WMs)
+;   generic (Tries the ewmh strategy and falls back
+;            to the bottom strategy.
+;            This is a best-effort strategy and may change and be tweaked in
+;            the future, the individual strategies are available on their own)
 ;           (New in version 3.6.0)
-;   bspwm
+;           (Changed in version 3.7.0: Tries the ewmh strategy instead of just
+;            the bottom strategy)
+;   bspwm   (Moves the bar window above all bspwm root windows)
+;   bottom  (Moves the bar window above the first window in the window stack.
+;            Works in xmonad, may not work on other WMs
+;            New in version 3.7.0)
+;   ewmh    (Moves the bar above the window specified in _NET_SUPPORTING_WM_CHECK,
+;            if it is set
+;            New in version 3.7.0)
 ;   i3 (requires `override-redirect = true`)
 ; wm-restack =
+
+; Whether polybar defines struts (_NET_WM_STRUT_PARTIAL and _NET_WM_STRUT)
+; New in version 3.7.0
+enable-struts = true
 
 ; Set a DPI values used when rendering text
 ; This only affects scalable fonts

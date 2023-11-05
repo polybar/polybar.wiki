@@ -9,6 +9,7 @@ This module shows information about mounted filesystems.
 type = internal/fs
 
 ; Mountpoints to display
+; Default: / (new in version 3.7.0)
 mount-0 = /
 mount-1 = /home
 mount-2 = /var

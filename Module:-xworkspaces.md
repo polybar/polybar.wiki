@@ -33,6 +33,13 @@ type = internal/xworkspaces
 ; Default: false
 pin-workspaces = true
 
+; Groups workspaces by monitor. If set to false, workspaces are not grouped and
+; appear in the order provided by the WM
+; If set to false, cannot be used together with label-monitor
+; New in version 3.7.0
+; Default: true
+group-by-monitor = false
+
 ; Create click handler used to focus desktop
 ; Default: true
 enable-click = false
@@ -68,6 +75,7 @@ icon-default = ♟
 ; Default: <label-state>
 format = <label-state>
 
+; Cannot be used if group-by-monitor is false
 ; Available tokens:
 ;   %name%
 ; Default: %name%

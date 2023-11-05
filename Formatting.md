@@ -66,7 +66,11 @@ For example in the [`internal/date`](https://github.com/polybar/polybar/wiki/Mod
 label = %token%
 
 ; Set value min width
-; If the min-width begins with a `0`, the string will be zero-padded
+; By default, the text is padded to the left, if the min-width is negative, it
+; will be right-padded.
+; If the min-width begins with a `0`, the string will be zero-padded (only for
+; left-padding).
+; Changed in version 3.7.0: Negative min-width causes right padding
 label = %token:3%
 
 ; Set value max width

@@ -126,6 +126,9 @@ Icons can be provided in the form of text characters. Popular icon fonts include
 - [IcoMoon](https://icomoon.io/app/#/select/library) - Custom/Mixed Licenses
 - [Nerd Patched Fonts](https://github.com/ryanoasis/nerd-fonts) - Mixed Licenses
 
+Some issues around rendering issues with Nerd Fonts are described
+[here](https://polybar.readthedocs.io/user/fonts/nerd-fonts.html).
+
 Most icon fonts make use of the Private Use Area unicode block and can conflict. 
 After defining a font as explained above, [formatting tags](https://github.com/polybar/polybar/wiki/Formatting#format-tags) can be used. 
 Order of font definitions can also affect precedence.

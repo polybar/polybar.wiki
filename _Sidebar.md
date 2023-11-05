@@ -33,6 +33,7 @@
     * [script](./Module:-script)
     * [temperature](./Module:-temperature)
     * [text](./Module:-text)
+    * [tray](https://polybar.readthedocs.io/user/modules/tray.html)
     * [xbacklight](./Module:-xbacklight)
     * [xkeyboard](./Module:-xkeyboard)
     * [xwindow](./Module:-xwindow)
