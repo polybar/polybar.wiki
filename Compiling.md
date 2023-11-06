@@ -22,7 +22,7 @@ Here is a quick rundown of packages polybar needs to build and run correctly.
 See further below for more details and concrete package names for different
 distros.
 
-A compiler with C++14 support ([clang-3.4+](https://llvm.org/releases/download.html), [gcc-5.1+](https://gcc.gnu.org/releases.html)), [cmake 3.5+](https://cmake.org/download/), [git](https://git-scm.com/downloads)
+A compiler with C++17 support ([clang-7+](https://llvm.org/releases/download.html), [gcc-8+](https://gcc.gnu.org/releases.html)), [cmake 3.5+](https://cmake.org/download/), [git](https://git-scm.com/downloads)
 - `pkg-config`
 - `libuv`
 - `cairo`
@@ -52,8 +52,8 @@ The following dependencies are only needed during compilation, you can remove th
 
 | Build Dependency | apt-get | Fedora | openSUSE |
 | ---------- | ------- | ------ | -------- |
-| gcc >= 5.1 | `build-essential` | `gcc-c++` | `gcc` |
-| clang >= 3.4 | `clang-5.0` or <br /> `clang-6.0` or <br /> `clang-7.0` | `clang` | `clang` |
+| gcc/g++ >= 8 | `g++` | `gcc-c++` | `gcc` |
+| clang >= 7 | `clang` | `clang` | `clang` |
 | git<sup>1</sup> | `git` | `git` | `git` |
 | cmake >= 3.5 | `cmake`  <br />`cmake-data` | `cmake` <br />`@development-tools` | `cmake` |
 | pkg-config | `pkg-config` | - | - |
