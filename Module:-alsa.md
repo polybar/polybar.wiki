@@ -1,7 +1,8 @@
 This module shows volume and mute state for ALSA mixers. 
 Most of the module functionality should work as long as you are using an alsa backend.
 
-**Do not use this module if you are using pulseaudio ❗️**
+> [!IMPORTANT]
+> **Do not use this module if you are using pulseaudio**
 
 If you use `pulseaudio` use the
 [`internal/pulseaudio`](https://github.com/polybar/polybar/wiki/Module:-pulseaudio)
